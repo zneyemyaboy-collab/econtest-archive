@@ -1,0 +1,269 @@
+﻿附件,恢复路径,字节,SHA256
+traces-01.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_first_phi+00.0.npz,3765981,aca27410f00affcc04c9092c83c8163816d7c52e320d09f9656c60bba583a4ce
+traces-01.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_orig_compare_step10_phi+00.0.npz,5699385,e0f69de92a6f9b0671dc1d53e22b26a42586ccc79e22c2e23efa155f0ce4443b
+traces-01.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_orig_compare_step10_phi+30.0.npz,5686700,510f27e3b83ca6cb0efd0fd389f661746b570312b95009d2e2c08604f30d0373
+traces-01.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_orig_compare_step10_phi-30.0.npz,5646662,eab6193bd588e2a539fdc26d3031daa147bd02fe8b6ea6ada1dbbee19c98a315
+traces-01.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_orig_step10_phi+00.0.npz,5699385,e0f69de92a6f9b0671dc1d53e22b26a42586ccc79e22c2e23efa155f0ce4443b
+traces-01.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_orig_step5_phi+00.0.npz,9940086,93a2f0d1b997c236ec7c513acfeacedceff015520ad568c8258983860837c459
+traces-01.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_qpr_delivered_phi+00.0.npz,5737019,c7f9281119cca5fff406b4ccc6f7339237f5a529677c30b7d3bf80d271312f9e
+traces-01.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_qpr_delivered_phi+30.0.npz,5731252,b1f28c8079ae2bd7f8c7e25b40d708c796d5239c806123a2d5246c3f4e1cdc74
+traces-01.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_qpr_delivered_phi-30.0.npz,5731229,61f756ce87dd734240f1e0ba49329acc55fb0ded3ea3702884a192d86138e4e8
+traces-01.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_qpr_final_sweep_phi+00.0.npz,3808316,ce5059ceb839b0ec61618d5a85a1c9311f19ee9b31e4e24678c51084d1a20bcd
+traces-01.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_qpr_final_sweep_phi+30.0.npz,3760060,c16a6336bd4103cd7a7b5f918e0a837fb1eac419cf9bd29ae55e80dac9bf2b3a
+traces-01.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_qpr_final_sweep_phi-30.0.npz,3833320,28a57805980038c82d5460824244f1c38e8ac328f81f9fbdac1bd530ac113e60
+traces-01.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_qpr_initial_phi+00.0.npz,3808316,ce5059ceb839b0ec61618d5a85a1c9311f19ee9b31e4e24678c51084d1a20bcd
+traces-01.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_qpr_k50_r400_w5_t50_phi+00.0.npz,3806651,63e9cf4e3b17e01ad78ca0876c8648887b4634d4915574012dae6e304c8dd5b0
+traces-01.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_qpr_k60_r1200_w5_t50_phi+00.0.npz,3806323,acd183984ad395cbe9bdcae42641e3946a2a97909458a27b71cd3b0f5d3950af
+traces-01.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_qpr_k60_r2000_w5_t50_phi+00.0.npz,3807448,c482d77d8cddcf59650ca90696b7ba15c70d080307825d2ef1a08deb66005f1d
+traces-01.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_qpr_k60_r200_w10_t50_phi+00.0.npz,3810125,a9a04f4415473c13360cbffd61c163adb38ab519836e62f08a20d01b9039b341
+traces-01.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_qpr_k60_r300_w5_t50_phi+00.0.npz,3813952,3047aafce19faec4e8da06d3cd0d53d9865cec3c0e13c282be9c4af6b91c8140
+traces-01.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_qpr_k60_r4000_w5_t50_phi+00.0.npz,3805124,6b290ba49de833775d4fab61cd688a6f25404e6719f36a398bb4f417b89d19bf
+traces-01.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_qpr_k60_r400_w5_t100_phi+00.0.npz,3768432,8f70417fe0f74e8795e22a0d9a08bb6e1992d863ff1387fed42aae41ee9a4c7a
+traces-01.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_qpr_k60_r500_w5_t50_phi+00.0.npz,3810600,9a17150d9a793fd240efef3e6eb4a64ed209a6b0e1f7c822fe0c2ad3a64db9eb
+traces-01.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_qpr_k60_r600_w5_t50_phi+00.0.npz,3811816,8ff0e627f2c9d06845a4d4aa416f6ec25b6d4801ba5a944b1bd258cd8b8c6e48
+traces-01.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_qpr_k60_r667_w3_t50_phi+00.0.npz,3806818,898d91be6a9562ea956dfb0c4e751f4e1ea4dabfaf956100323e08aa77df54e2
+traces-02.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_qpr_k60_r800_w5_t50_phi+00.0.npz,3805432,cbb5154dd7aab7a54bb709107b5043c90b1ea0734bdb9859e7d1a3523859a929
+traces-02.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_qpr_k70_r400_w5_t50_phi+00.0.npz,3812789,de491ec87d574ad6a0101f25f1df1d2ea1d2e6fc53275fed1b44825ca5824415
+traces-02.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_qpr_r1200_pfcheck_phi+30.0.npz,3762455,47b775c6958db4ba808a21d2594207ebaa38efd8003ef3ea9d6723e3fddeb577
+traces-02.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_qpr_r1200_pfcheck_phi-30.0.npz,3830036,4a83c4b1db85396d0a26dab34443c74832eb251e3867537f0b6338dddee5435c
+traces-02.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_qpr_r800_pfcheck_phi+30.0.npz,3753546,845d9c20dfa7337861fcebb15fed0147b9b033ee9cc169595d88f56c13dceaea
+traces-02.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_qpr_r800_pfcheck_phi-30.0.npz,3836235,b68c073e29166a039e54f9f91d3fb77c5cb5f524e13f42d688dfbd8f35e61904
+traces-02.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_qpr_r800_step10_phi+00.0.npz,5737019,c7f9281119cca5fff406b4ccc6f7339237f5a529677c30b7d3bf80d271312f9e
+traces-02.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_qpr_r800_step5_phi+00.0.npz,9889508,478dddfbfadb4f5926c20793a873329079d24b23f476955a2012fd9bb126f835
+traces-02.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_sweep_phi+00.0.npz,3765981,aca27410f00affcc04c9092c83c8163816d7c52e320d09f9656c60bba583a4ce
+traces-02.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_sweep_phi+15.0.npz,3750119,58d31a8cc70ce233e2d674de015feeaeff138306f0b22b4c9d49ecb1015f0889
+traces-02.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_sweep_phi+30.0.npz,3707570,4c422e5e62db04e9bca85a9f80041e4bdf39259b68dc6fdc57413472412c64d0
+traces-02.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_sweep_phi+45.0.npz,3620614,6204a43b502a748e2503d9356f0a25ddc0a88a5775f3c0e604bb34e17bd31b91
+traces-02.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_sweep_phi+60.0.npz,3634841,7479812560a4e02de74f5ffe5ca290551e48a89d1c2b1825d8763aca4358812f
+traces-02.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_sweep_phi-30.0.npz,3769718,26623996755fbed122f06a1f1a6bf3611ac98f3e1c43bacc19ae200e1c7c149a
+traces-02.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_sweep_phi-45.0.npz,3808514,b0933f9adea68af0224cfcbcd01c22478646ebac3c7f804b286756d2bbc2b63d
+traces-02.zip,电力电子主拓扑仿真/work/pwm_rect_iloop/raw_v2check_phi+30.0.npz,3707584,eca1d5c26fe5eb0a92ad6b40edb6ffa9cd1d684d57d7d50d2748850833306ea9
+boards-01.zip,电源资料/21.0电源题规划及积累汇总/7、电源类/8.10-8.13主拓扑/AC-AC（单相全桥改良）.eprj_backup,3571712,963716ed0b797925e10bac5859d18603f9611aaae55420f48b7074984f14b8ad
+boards-01.zip,电源资料/21.0电源题规划及积累汇总/7、电源类/8.10-8.13主拓扑/三相全桥.eprj_backup,4386816,c2bc5cb9c15dbfd80575e7d069485cc2de74f8087863e7cd6048beecf1c1084b
+boards-01.zip,电源资料/21.0电源题规划及积累汇总/7、电源类/8.10-8.13主拓扑/单相全桥_2024-04-16_19-05-00(1).eprj_backup,2134016,2571995ed2baf652f6f65b017704e81d642f6b6f3ac47b2ab674addad3f74bb9
+boards-01.zip,电源资料/21.0电源题规划及积累汇总/7、电源类/8.14-8.15采样/INA282.eprj_backup,2207744,f2ba66e8aa98ccf9cfafc9a578910b4eea560605fefe52b8f02bf88a9dc81a5f
+boards-01.zip,电源资料/21.0电源题规划及积累汇总/7、电源类/8.16-8.21 辅助电源/辅助电源.eprj_backup,1626112,7fdfdfd1635c7286aba4a8e7c5960e99740ea62941d3c6a7b8668fc81858d443
+power-01.zip,电源资料/21.0电源题规划及积累汇总/7、电源类/8.16-8.21 辅助电源/8.19 SCT2A10(BUCK)/设计文件/SCT2A10STER PCB(AD文件)/DCDC分压电阻计算器.rar,82880,bd9888cdcb65cf2baf6e18b5e2bd7bce8f06726275985fc0d54ab359384bedb3
+power-01.zip,电源资料/21.0电源题规划及积累汇总/7、电源类/8.16-8.21 辅助电源/8.19 SCT2A10(BUCK)/设计文档/SCT2A10STER PCB.rar,1779162,d91e49c53180864f42d1d71fa240442acd0231d38db7d54dbb537e927160f62f
+power-01.zip,电源资料/21.0电源题规划及积累汇总/7、电源类/8.16-8.21 辅助电源/8.19 SCT2A10(BUCK)/设计文档/SCT2A10STER PCB/DCDC分压电阻计算器.rar,82880,bd9888cdcb65cf2baf6e18b5e2bd7bce8f06726275985fc0d54ab359384bedb3
+boards-01.zip,电源资料/21.0电源题规划及积累汇总/7、电源类/8.4-8.9驱动/IR2113驱动电路（带光耦HCPL2630SD隔离）.eprj_backup,2699264,a8db4e6ed6ec4748581fa67cea695b573d436ea73e147a598036e9062d976f74
+boards-01.zip,电源资料/21.0电源题规划及积累汇总/7、电源类/8.4-8.9驱动/推挽驱动（UCC27324D，双低驱动）.eprj_backup,1937408,3a9f1a9eb6632c84436051dffbc5d02827e359904b5a5ede645cba8c90437914
+power-01.zip,电源资料/21.0电源题规划及积累汇总/7、电源类/电源题的规划（前期规划，3个多月全部实现）/最小系统板设计.rar,1914385,2128500771e56945951bc172af0a16a1150cf7af2b9de8eaa3e06296b886a514
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/8、电源题项目资料（周振威、房利军、杨欢等）/三相逆变+整流/软件/三相整流/Output/atk_h743.hex,109071,9ce19c30f37dc208d7ae3446f2174253b6a1b7af99461941d8558e932f12f4b4
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/8、电源题项目资料（周振威、房利军、杨欢等）/三相逆变+整流/软件/三相整流/Output/project.hex,134585,a4316295a3a39f6459f273cbbbc25a0e21080100e840a84fb9b20bf5b5c26602
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/8、电源题项目资料（周振威、房利军、杨欢等）/三相逆变+整流/软件/三相逆变/Output/atk_h743.hex,109071,9ce19c30f37dc208d7ae3446f2174253b6a1b7af99461941d8558e932f12f4b4
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/8、电源题项目资料（周振威、房利军、杨欢等）/三相逆变+整流/软件/三相逆变/Output/project.hex,134585,a4316295a3a39f6459f273cbbbc25a0e21080100e840a84fb9b20bf5b5c26602
+power-01.zip,电源资料/21.0电源题规划及积累汇总/8、电源题项目资料（周振威、房利军、杨欢等）/交流调压/2024年省赛AC-AC/单项逆变器并网/b5-3/代码/A题H7版本.zip,7062703,9044066628bca0ba72c6ef65f907264c5f9e53ee7915d51e11503d02f82cbd5a
+power-01.zip,电源资料/21.0电源题规划及积累汇总/8、电源题项目资料（周振威、房利军、杨欢等）/交流调压/2024年省赛AC-AC/单项逆变器并网/b5-3/代码/b5逆变器(F4版本).zip,22329512,7daf40d158b3bb759e43bee6c9b5861a246c892931b52e344ba121dff6e8e1d8
+power-01.zip,电源资料/21.0电源题规划及积累汇总/8、电源题项目资料（周振威、房利军、杨欢等）/交流调压/2024年省赛AC-AC/软件/AC-AC主机.zip,12211151,d325e07c5f6d193cccd442afc4cc84ef9bf57d0842f851d11fa55864101c6290
+power-01.zip,电源资料/21.0电源题规划及积累汇总/8、电源题项目资料（周振威、房利军、杨欢等）/交流调压/2024年省赛AC-AC/软件/AC-AC从机.zip,12202616,45ff748ecd4e809f62c3e2f203073039eee528e415e1e06a4cfb81fd02cc4a6c
+power-01.zip,电源资料/21.0电源题规划及积累汇总/8、电源题项目资料（周振威、房利军、杨欢等）/交流调压/2024年省赛AC-AC/软件/matlab仿真.zip,185852,3ee9a07bdadff7d1723fee0a5067f13629d6be2aeaf0471eed7af6a3a53b3ffb
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/8、电源题项目资料（周振威、房利军、杨欢等）/单相逆变+整流/软件/stm32F4/三相PWM整流程序V1.9(F4)/OBJ/Template.hex,101608,b8d493b067890214277807d3008f130204bfa0d5e1493538cd170b7357f6ec8e
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/8、电源题项目资料（周振威、房利军、杨欢等）/单相逆变+整流/软件/stm32F4/整流/OBJ/PFC.hex,91782,4e05db1832fea5a61f17211196087ee0f3d2f399a885240f4c98918bc2914bf1
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/8、电源题项目资料（周振威、房利军、杨欢等）/单相逆变+整流/软件/stm32F4/整流+三相逆变/OBJ/PFC.hex,116757,67d62a950589c57f68ca6680fca98de890f48d7519cba7152fbe876f64c8c0b4
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/8、电源题项目资料（周振威、房利军、杨欢等）/单相逆变+整流/软件/stm32F4/整流+逆变/OBJ/PFC.hex,108612,aba7421e85c3b37e15139b4a15699027fda1552f4b454bbd64cdf3e55e9e93b1
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/8、电源题项目资料（周振威、房利军、杨欢等）/单相逆变+整流/软件/stm32F4/整流OLED/OBJ/PFC.hex,83481,dfb312f50d905c3bdd58caa1dabe8c6575eb28d456960d376859f084d22f8f50
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/8、电源题项目资料（周振威、房利军、杨欢等）/单相逆变+整流/软件/stm32F4/逆变/OBJ/PFC.hex,69118,b2a8ee89065d2a6440188ac021252d80d8d6439dd28f640dd812dfc755175b6b
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/8、电源题项目资料（周振威、房利军、杨欢等）/单相逆变+整流/软件/stm32H7/SOGI锁相环/Output/atk_h743.hex,132818,005174f3a493802390941a41efa9c7a9e6ceaa8be6c2be30b2cdb75dfdc6a0bb
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/8、电源题项目资料（周振威、房利军、杨欢等）/单相逆变+整流/软件/stm32H7/SOGI锁相环/Output/project.hex,134585,a4316295a3a39f6459f273cbbbc25a0e21080100e840a84fb9b20bf5b5c26602
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/8、电源题项目资料（周振威、房利军、杨欢等）/单相逆变+整流/软件/stm32H7/单相+三相/Output/atk_h743.hex,148732,56cd7e4cee152c4ed40fc4a79f572fdd32d44dc66bb1a16a64322f5df55a17d5
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/8、电源题项目资料（周振威、房利军、杨欢等）/单相逆变+整流/软件/stm32H7/单相+三相/Output/project.hex,134585,a4316295a3a39f6459f273cbbbc25a0e21080100e840a84fb9b20bf5b5c26602
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/8、电源题项目资料（周振威、房利军、杨欢等）/单相逆变+整流/软件/stm32H7/单相整流 （dq）/Output/atk_h743.hex,141553,abc9b634fa2542db575d981168b418721297ad518473f210c6cae18ca26b1060
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/8、电源题项目资料（周振威、房利军、杨欢等）/单相逆变+整流/软件/stm32H7/单相整流 （dq）/Output/project.hex,134585,a4316295a3a39f6459f273cbbbc25a0e21080100e840a84fb9b20bf5b5c26602
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/8、电源题项目资料（周振威、房利军、杨欢等）/单相逆变+整流/软件/stm32H7/单相整流 （dq）增量式/Output/atk_h743.hex,140436,2ef2e4670f4dcc9e773bbc5e0ebedba7a96d24e697793a9fa2bfebd7e465bd02
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/8、电源题项目资料（周振威、房利军、杨欢等）/单相逆变+整流/软件/stm32H7/单相整流 （dq）增量式/Output/project.hex,134585,a4316295a3a39f6459f273cbbbc25a0e21080100e840a84fb9b20bf5b5c26602
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/8、电源题项目资料（周振威、房利军、杨欢等）/单相逆变+整流/软件/stm32H7/单相整流+逆变/Output/atk_h743.hex,146588,ab7ca1d272fc23ca6ae43e16949a78fb8b00dd2371237c00022d3769e4cc329c
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/8、电源题项目资料（周振威、房利军、杨欢等）/单相逆变+整流/软件/stm32H7/单相整流+逆变/Output/project.hex,134585,a4316295a3a39f6459f273cbbbc25a0e21080100e840a84fb9b20bf5b5c26602
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/8、电源题项目资料（周振威、房利军、杨欢等）/单相逆变+整流/软件/stm32H7/单相逆变（变频版）/Output/atk_h743.hex,143475,148fa24cb5e08f5eba33c5932c395a15530aa865f3df60f9564aa0872c617a6d
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/8、电源题项目资料（周振威、房利军、杨欢等）/单相逆变+整流/软件/stm32H7/单相逆变（变频版）/Output/project.hex,134585,a4316295a3a39f6459f273cbbbc25a0e21080100e840a84fb9b20bf5b5c26602
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/8、电源题项目资料（周振威、房利军、杨欢等）/单相逆变+整流/软件/stm32H7/单相逆变（锁相版）/Output/atk_h743.hex,114381,376f8c5fc188f2eb68f3d830b8ab7760f0c23438540a2b1dcfd8a009893dd1df
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/8、电源题项目资料（周振威、房利军、杨欢等）/单相逆变+整流/软件/stm32H7/单相逆变（锁相版）/Output/project.hex,134585,a4316295a3a39f6459f273cbbbc25a0e21080100e840a84fb9b20bf5b5c26602
+power-02.zip,电源资料/21.0电源题规划及积累汇总/WiFi+上位机/qt-project（实现了简单的tcp通信，以及波形绘制，自己移植到stm32平台上用串口驱动esp8266）.zip,33004770,d2facdc05441b671ab2865a34437d85752a63b2441c4d9eb5967167a7f82bae9
+power-02.zip,电源资料/21.0电源题规划及积累汇总/电源PCB/主拓扑/ACAC-buckboost_backup/ACAC-buckboost_v272_2025-07-21-14-53.zip,1202064,1a62f3d32d51763e5135a2fd3eed8ca949ee46f8f1ede1134930411a68af1dd1
+power-02.zip,电源资料/21.0电源题规划及积累汇总/电源PCB/主拓扑/ACAC-buckboost_backup/88a7639d10ce43b7a380b85b6fbe238f/ACAC-buckboost_2026-04-08-21-31.zip,96902,bb4cd9eb56cabc4a430f2e03e6eaa47de7aa39810eb6b8ca89699f1556ca892c
+power-02.zip,电源资料/21.0电源题规划及积累汇总/电源PCB/主拓扑/ACAC-buckboost_backup/88a7639d10ce43b7a380b85b6fbe238f/ACAC-buckboost_2026-04-14-22-10.zip,96950,d19665bf149586530eb9ba97a0fa6e0d02e7d313d4a2b0bfb486b422c46c41c4
+power-02.zip,电源资料/21.0电源题规划及积累汇总/电源PCB/主拓扑/BUCK-BOOST_backup/297fd16e74c64effa732fe47968d3ac4/BUCK-BOOST_2026-04-02-19-04.zip,200615,6780719d95e5b144582e26b75bfd9add7d61cb4df72d02bf1f40f8dbcaf39af2
+power-02.zip,电源资料/21.0电源题规划及积累汇总/电源PCB/主拓扑/BUCK-BOOST_backup/297fd16e74c64effa732fe47968d3ac4/BUCK-BOOST_2026-04-02-20-04.zip,211248,4c92582041170bdb8633c8323fa049550154243db636a868cb7f14ada8e935c2
+power-02.zip,电源资料/21.0电源题规划及积累汇总/电源PCB/主拓扑/BUCK-BOOST_backup/297fd16e74c64effa732fe47968d3ac4/BUCK-BOOST_2026-04-02-21-04.zip,212937,d08521160f04dbb66243b945824a4fb06e0f8e334e26353cd05e323cd0e41d11
+power-02.zip,电源资料/21.0电源题规划及积累汇总/电源PCB/主拓扑/单相全桥_2024-04-16_19-05-00(1)_backup/单相全桥_2024-04-16_19-05-00(1)_v211_2025-04-14-22-06.zip,142091,256993cb984bc1764d739ffc9534df23d92104d0aed345f6b5bd672f40635f28
+power-02.zip,电源资料/21.0电源题规划及积累汇总/电源PCB/主拓扑/单相全桥_2024-04-16_19-05-00(1)_backup/dd69195d26434a699280d0acddd95793/单相全桥_2024-04-16_19-05-00(1)_2026-03-23-14-38.zip,146517,bc9113a5ffcef93aaa1eef7fd30d7226958c674377866b79c80ade56ee9e77f9
+power-02.zip,电源资料/21.0电源题规划及积累汇总/电源PCB/主拓扑/单相全桥_2024-04-16_19-05-00(1)_backup/dd69195d26434a699280d0acddd95793/单相全桥_2024-04-16_19-05-00(1)_2026-04-03-21-56.zip,146509,f892bdab107955bd849d1342db4ac44c60746e69ffbd0568f506332442f5b9d3
+boards-01.zip,电源资料/21.0电源题规划及积累汇总/电源PCB/主控板/F1底板.eprj_backup,2449408,6a8eed4756c35eb76ad953f12d47da40b4703cfd95bcff938f2b605aaabe0df3
+boards-01.zip,电源资料/21.0电源题规划及积累汇总/电源PCB/主控板/H7核心板（新）.eprj_backup,1269760,41b6879a7dcab7a9c44dd115c1dd9adaf4df332755336d9b8d7fb0af134687f1
+power-02.zip,电源资料/21.0电源题规划及积累汇总/电源PCB/主控板/F1系统板_backup/F1系统板_v52_2025-05-04-19-42.zip,60262,ad05e355b0e9bf4126d7767dc82d430e8df894ff6778a24b772a224af4b49b49
+power-02.zip,电源资料/21.0电源题规划及积累汇总/电源PCB/主控板/F1系统板_backup/F1系统板_v68_2025-05-05-16-22.zip,83553,723964c8277588ede60e95b61b1b9870c1e708a903ececc6f6f9bb031f042b08
+power-02.zip,电源资料/21.0电源题规划及积累汇总/电源PCB/主控板/F1系统板_backup/F1系统板_v78_2025-05-11-18-43.zip,136046,5a805b02f9fd7ad3e1091dedf14d6f8b30a9d8c2f452d3fd62f6ccb7d29623a5
+power-02.zip,电源资料/21.0电源题规划及积累汇总/电源PCB/主控板/F1系统板_backup/F1系统板_v78_2025-05-11-20-43.zip,135992,3e7786e8ef01ea0f57e7d016df5c78ef08d1d1c436b5bbcb5e243dded8e76795
+power-02.zip,电源资料/21.0电源题规划及积累汇总/电源PCB/主控板/F4电源底板_backup/F4电源底板_v236_2025-07-29-20-12.zip,1069116,3165961a572bbd2deb5d27a1a507a2bb1cd1d6fdf76f331f6b2e0d1ead318fca
+power-02.zip,电源资料/21.0电源题规划及积累汇总/电源PCB/主控板/H7单片机_backup/H7单片机_v250_2025-02-27-20-04.zip,269033,29737d7ec7d428d6e9a4cd6bda67765482b4aebd66101d44973e676a61c38f66
+power-02.zip,电源资料/21.0电源题规划及积累汇总/电源PCB/主控板/H7电源底板_backup/H7电源底板_v204_2025-03-02-15-46.zip,338789,f22a3107f1011e7e8dfd14b601cad2a27f0d67d6277e3bee2a7af4cdc7242980
+power-02.zip,电源资料/21.0电源题规划及积累汇总/电源PCB/主控板/H7电源底板_backup/H7电源底板_v204_2025-03-02-16-46.zip,338788,cb25766270ee97938d915fa4f9784b80408444e380fb6bb44e8ccafdfbbee86d
+power-02.zip,电源资料/21.0电源题规划及积累汇总/电源PCB/采样/霍尔采样（电压+电流）.zip,596980,e09a92d8157024df3449a12fab18cf5bac262403c815bf88f6e794c138651b31
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(全生软件总结)/2021-C题-三端口DCDC/OBJ/PFC.hex,62781,c8eea5fc3cf17f66c5e2127590aa5cd16168019a97c192efac6a6f5796e8c43b
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(全生软件总结)/2021-C题-三端口DCDC/OBJ/test.hex,114155,19914bbc5e1e6b96fc484b073dedb66b966cc36deb381b16cb4723b175e3ee49
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(全生软件总结)/2022-A题-单相交流电子负载/OBJ/PFC.hex,62781,c8eea5fc3cf17f66c5e2127590aa5cd16168019a97c192efac6a6f5796e8c43b
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(全生软件总结)/2022-A题-单相交流电子负载/OBJ/test.hex,131721,b716de33f20011bf7cd5a6213c8e3e4a7eb0c843acff531ff80f60af7aea18df
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(全生软件总结)/2025-B5题-ACAC校赛/ACAC变换器1/OBJ/PFC.hex,62781,c8eea5fc3cf17f66c5e2127590aa5cd16168019a97c192efac6a6f5796e8c43b
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(全生软件总结)/2025-B5题-ACAC校赛/ACAC变换器1/OBJ/test.hex,120942,6733d9afe188aae3a6f3fc5492a4ed890e9ce806a82954e3179049eaf5cc1989
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(全生软件总结)/2025-B5题-ACAC校赛/ACAC变换器2/OBJ/PFC.hex,62781,c8eea5fc3cf17f66c5e2127590aa5cd16168019a97c192efac6a6f5796e8c43b
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(全生软件总结)/2025-B5题-ACAC校赛/ACAC变换器2/OBJ/test.hex,112101,c181de8096e77d35d40ac549293e3a1e45014bdce918260c0d2fe32c83998d8c
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(全生软件总结)/2025-B5题-ACAC校赛/错误方案/ACAC控制电压！/OBJ/PFC.hex,62781,c8eea5fc3cf17f66c5e2127590aa5cd16168019a97c192efac6a6f5796e8c43b
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(全生软件总结)/2025-B5题-ACAC校赛/错误方案/ACAC控制电压！/OBJ/test.hex,111275,c47fbbbd894b6c3d2c7c5cff3f18c9e4c6593a10973f628f22c478c0ada4a012
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(全生软件总结)/2025-B5题-ACAC校赛/错误方案/ACAC控制电流-稳定版本/OBJ/PFC.hex,62781,c8eea5fc3cf17f66c5e2127590aa5cd16168019a97c192efac6a6f5796e8c43b
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(全生软件总结)/2025-B5题-ACAC校赛/错误方案/ACAC控制电流-稳定版本/OBJ/test.hex,119833,ec68bab058069e7b3e3e60e87c3cf3d3f335c50b7301e93b2e575c6dbea8554a
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(全生软件总结)/三相国赛整流开环12W 中断查表/OBJ/PFC.hex,62781,c8eea5fc3cf17f66c5e2127590aa5cd16168019a97c192efac6a6f5796e8c43b
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(全生软件总结)/三相国赛整流开环12W 中断查表/OBJ/test.hex,127467,b9599e743935e6ee942329eec6a6d6ec0f9f679ee42d6cbb4142810286497ecd
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(全生软件总结)/自生成相位逆变闭环/OBJ/PFC.hex,62781,c8eea5fc3cf17f66c5e2127590aa5cd16168019a97c192efac6a6f5796e8c43b
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(全生软件总结)/自生成相位逆变闭环/OBJ/test.hex,123838,6e752197841aa5f39be09582f475ad88ac5d7ccacac514d95ee0e7201595a203
+power-02.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(周振威软件总结)/电赛电源题(软件总结)/代码/stm32F4/逆变.rar,6956817,e2ab96b01321bf348e6dc3670e3d2d8eb44e6ea36f7b767906d2275e9751aa71
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(周振威软件总结)/电赛电源题(软件总结)/代码/stm32F4/三相PWM整流程序V1.9(F4)/OBJ/Template.hex,101608,b8d493b067890214277807d3008f130204bfa0d5e1493538cd170b7357f6ec8e
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(周振威软件总结)/电赛电源题(软件总结)/代码/stm32F4/整流+三相逆变/OBJ/PFC.hex,102058,69f30627406cc511bafa347fd4025ff181d0d8d299f39f99b0f06d4111c686e5
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(周振威软件总结)/电赛电源题(软件总结)/代码/stm32F4/整流+逆变/OBJ/PFC.hex,94768,fd86054c271f947860b4a8f551a1716957884135448346770205d2f69c8597a8
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(周振威软件总结)/电赛电源题(软件总结)/代码/stm32F4/整流OLED/OBJ/PFC.hex,83481,dfb312f50d905c3bdd58caa1dabe8c6575eb28d456960d376859f084d22f8f50
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(周振威软件总结)/电赛电源题(软件总结)/代码/stm32F4/逆变/OBJ/PFC.hex,62675,410d0db2f9b2ab56c0a855cd3cb8ff026bcfc6fa93bd90ec99d3d7f3874a3e4d
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(周振威软件总结)/电赛电源题(软件总结)/代码/stm32H7/SOGI锁相环/Output/atk_h743.hex,132818,005174f3a493802390941a41efa9c7a9e6ceaa8be6c2be30b2cdb75dfdc6a0bb
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(周振威软件总结)/电赛电源题(软件总结)/代码/stm32H7/SOGI锁相环/Output/project.hex,134585,a4316295a3a39f6459f273cbbbc25a0e21080100e840a84fb9b20bf5b5c26602
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(周振威软件总结)/电赛电源题(软件总结)/代码/stm32H7/三相整流/Output/atk_h743.hex,109071,9ce19c30f37dc208d7ae3446f2174253b6a1b7af99461941d8558e932f12f4b4
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(周振威软件总结)/电赛电源题(软件总结)/代码/stm32H7/三相整流/Output/project.hex,134585,a4316295a3a39f6459f273cbbbc25a0e21080100e840a84fb9b20bf5b5c26602
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(周振威软件总结)/电赛电源题(软件总结)/代码/stm32H7/三相逆变/Output/atk_h743.hex,109071,9ce19c30f37dc208d7ae3446f2174253b6a1b7af99461941d8558e932f12f4b4
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(周振威软件总结)/电赛电源题(软件总结)/代码/stm32H7/三相逆变/Output/project.hex,134585,a4316295a3a39f6459f273cbbbc25a0e21080100e840a84fb9b20bf5b5c26602
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(周振威软件总结)/电赛电源题(软件总结)/代码/stm32H7/单相+三相/Output/atk_h743.hex,148732,56cd7e4cee152c4ed40fc4a79f572fdd32d44dc66bb1a16a64322f5df55a17d5
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(周振威软件总结)/电赛电源题(软件总结)/代码/stm32H7/单相+三相/Output/project.hex,134585,a4316295a3a39f6459f273cbbbc25a0e21080100e840a84fb9b20bf5b5c26602
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(周振威软件总结)/电赛电源题(软件总结)/代码/stm32H7/单相整流 （dq）/Output/atk_h743.hex,141553,abc9b634fa2542db575d981168b418721297ad518473f210c6cae18ca26b1060
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(周振威软件总结)/电赛电源题(软件总结)/代码/stm32H7/单相整流 （dq）/Output/project.hex,134585,a4316295a3a39f6459f273cbbbc25a0e21080100e840a84fb9b20bf5b5c26602
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(周振威软件总结)/电赛电源题(软件总结)/代码/stm32H7/单相整流 （dq）增量式/Output/atk_h743.hex,140436,2ef2e4670f4dcc9e773bbc5e0ebedba7a96d24e697793a9fa2bfebd7e465bd02
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(周振威软件总结)/电赛电源题(软件总结)/代码/stm32H7/单相整流 （dq）增量式/Output/project.hex,134585,a4316295a3a39f6459f273cbbbc25a0e21080100e840a84fb9b20bf5b5c26602
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(周振威软件总结)/电赛电源题(软件总结)/代码/stm32H7/单相整流+逆变/Output/atk_h743.hex,146588,ab7ca1d272fc23ca6ae43e16949a78fb8b00dd2371237c00022d3769e4cc329c
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(周振威软件总结)/电赛电源题(软件总结)/代码/stm32H7/单相整流+逆变/Output/project.hex,134585,a4316295a3a39f6459f273cbbbc25a0e21080100e840a84fb9b20bf5b5c26602
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(周振威软件总结)/电赛电源题(软件总结)/代码/stm32H7/单相逆变（变频版）/Output/atk_h743.hex,143475,148fa24cb5e08f5eba33c5932c395a15530aa865f3df60f9564aa0872c617a6d
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(周振威软件总结)/电赛电源题(软件总结)/代码/stm32H7/单相逆变（变频版）/Output/project.hex,134585,a4316295a3a39f6459f273cbbbc25a0e21080100e840a84fb9b20bf5b5c26602
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(周振威软件总结)/电赛电源题(软件总结)/代码/stm32H7/单相逆变（锁相版）/Output/atk_h743.hex,148290,e4cb7d893d16423b2a6b2591bb8f568b62de78e5078f4cb2bee56d575767f64d
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(周振威软件总结)/电赛电源题(软件总结)/代码/stm32H7/单相逆变（锁相版）/Output/project.hex,134585,a4316295a3a39f6459f273cbbbc25a0e21080100e840a84fb9b20bf5b5c26602
+power-02.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(周振威软件总结)/电赛电源题(软件总结)/赛题总结/2024省赛AC-AC（带主控）/2024省赛AC-AC/matlab仿真.zip,187926,18e25db0190583ab8d7119ee6b0e8cfa395f21981658cdab5ca3a81a0a098907
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(周振威软件总结)/电赛电源题(软件总结)/赛题总结/2024省赛AC-AC（带主控）/2024省赛AC-AC/AC-AC主机/AC-AC主机/OBJ/PFC.hex,70603,9a28c38a3158bb0fd177cdc9d18bb2acf93584f98aebbe78acb94083e6c7e4ad
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(周振威软件总结)/电赛电源题(软件总结)/赛题总结/2024省赛AC-AC（带主控）/2024省赛AC-AC/AC-AC从机/AC-AC从机/OBJ/PFC.hex,75815,d1f7b98631cce64d279f9543770a50f169b3be2204f26cb54df1b241549a0608
+power-02.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(周振威软件总结)/电赛电源题(软件总结)/赛题总结/单项逆变器并网/b5-3/代码/A题H7版本.zip,7062703,9044066628bca0ba72c6ef65f907264c5f9e53ee7915d51e11503d02f82cbd5a
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(周振威软件总结)/电赛电源题(软件总结)/赛题总结/单项逆变器并网/b5-3/代码/b5逆变器(F4版本)/b5逆变器(F4版本)/逆变器1/OBJ/PFC.hex,86893,03a5134f0ecb20ed0b34ff490d566ddd9527fb6cf76145fe6d8e5459c9b851d2
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(周振威软件总结)/电赛电源题(软件总结)/赛题总结/单项逆变器并网/b5-3/代码/b5逆变器(F4版本)/b5逆变器(F4版本)/逆变器2/OBJ/PFC.hex,86922,d3046b16e1182d83324fa2e06e51561f1d4229164eab3b3004ff1d97da429744
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(郑顺发软件总结)/APF(新H7-plus) - 完成 - 能优化/APF(新H7-plus) - 完成 - 能优化/Output/atk_h743.hex,140923,97691a14c25ab6ab73c46ae0b3e87a160bcf52ca5740cae3b28a1b0490938447
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(郑顺发软件总结)/APF(新H7-plus) - 完成 - 能优化/APF(新H7-plus) - 完成 - 能优化/Output/project.hex,134585,a4316295a3a39f6459f273cbbbc25a0e21080100e840a84fb9b20bf5b5c26602
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(郑顺发软件总结)/DCDC(旧H7) - 完成/DCDC(旧H7) - 完成/Output/atk_h743.hex,148192,54971641d6eaec82190c02bc95793501611af11d375b3613d209332d11ca7b4d
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(郑顺发软件总结)/DCDC(旧H7) - 完成/DCDC(旧H7) - 完成/Output/project.hex,134585,a4316295a3a39f6459f273cbbbc25a0e21080100e840a84fb9b20bf5b5c26602
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(郑顺发软件总结)/三相能量回馈(新h7-PLUS) 完整版/三相能量回馈(新h7-PLUS) 完整版/Output/atk_h743.hex,156959,40948b760cb338f324da4a121bf478ac37d9d8d2b551be5633f722b01ee72394
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(郑顺发软件总结)/三相能量回馈(新h7-PLUS) 完整版/三相能量回馈(新h7-PLUS) 完整版/Output/project.hex,134585,a4316295a3a39f6459f273cbbbc25a0e21080100e840a84fb9b20bf5b5c26602
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(郑顺发软件总结)/单相并网逆变-单片机2(旧H7) - 副本/单相并网逆变-单片机2(旧H7) - 副本/Output/atk_h743.hex,154357,c483ed48744ef7c50db72b561c8303d84cdc2aac4cc1b29f2a0a288d7f3bc9ea
+firmware-01.zip,电源资料/21.0电源题规划及积累汇总/电赛电源题(郑顺发软件总结)/单相并网逆变-单片机2(旧H7) - 副本/单相并网逆变-单片机2(旧H7) - 副本/Output/project.hex,134585,a4316295a3a39f6459f273cbbbc25a0e21080100e840a84fb9b20bf5b5c26602
+power-03.zip,电源资料/21.0电源题规划及积累汇总/第6章_电源教材交付物/电赛电源教材_第6章_v4教师反馈精修/电赛电源教材_第6章_v4_完整编校资料.zip,106689744,ec922adf13747c277c4cc86c2a1fe7f861866d3aeb9f08004cd2b8c73d4e88db
+power-04.zip,电源资料/21.0电源题规划及积累汇总/第6章_电源教材交付物/电赛电源教材_第6章_v4教师反馈精修/电赛电源教材_第6章_v4_教师审阅包.zip,6877687,8a9d2d47e9615f7cd78f1ed74bcfd7d3950bf23956255741a62df86645930c3a
+firmware-01.zip,电源资料/刘佳鑫软件项目/STM32F103ZET6-简易DDS信号发生器/STM32F103ZET6-简易DDS信号发生器/OBJ/DDS.hex,121416,1bf645393cad689c933d6a28b7576d6c1f54f1c2770eed1679d1b51f2dac84e1
+firmware-01.zip,嵌入式项目/foc无刷电机控制/foc无刷电机控制/MDK-ARM/G474/G474.hex,122128,4d96ee204513d0c8f7a7fdd89a05b41049913c577ef53a62eda65f00cfc38b35
+firmware-01.zip,嵌入式项目/Project by F407/2022年国赛C题：三端口DCDC/OBJ/PFC.hex,109843,0f7fbcbcd2c51268395def874d3d6485e9c0f70721cd85328bb42520506f74d1
+firmware-01.zip,嵌入式项目/Project by F407/2023年省赛A题：单相交流电子负载/OBJ/PFC.hex,131247,a7a125a1690f8c38d94717692a3813c401150b3f292b1f413128430c9a47e7ba
+firmware-01.zip,嵌入式项目/Project by F407/2025年国赛A题：能量回馈的变流器负载实验装置(14W)/OBJ/PFC.hex,62781,c8eea5fc3cf17f66c5e2127590aa5cd16168019a97c192efac6a6f5796e8c43b
+firmware-01.zip,嵌入式项目/Project by F407/2025年国赛A题：能量回馈的变流器负载实验装置(14W)/OBJ/test.hex,143847,f23ab6e61170d87c3b34e8754ee433d5e21fa28dca37214625695eee234befc7
+firmware-01.zip,嵌入式项目/Project by F407/2025年校赛B题：ACAC变换电路并联运行/上位机1/OBJ/PFC.hex,118258,2b2dffdcc4ee1a366f11c8100a1a9c50d182a26a5a863d03e79bee73bf4630c2
+firmware-01.zip,嵌入式项目/Project by F407/2025年校赛B题：ACAC变换电路并联运行/上位机2/OBJ/PFC.hex,126882,09cede66c2db79756d013ee8c7d95b61ddda4516a6720234e9987816fd5af184
+firmware-01.zip,嵌入式项目/Project by F407/单相逆变闭环/OBJ/PFC.hex,127565,ec359cb406d9a6bc21419d5af5d59984fb5d7b394b3e4087b876626c00a2f827
+firmware-01.zip,嵌入式项目/Project by G474/2024年省赛A题：ACAC变换电路并联运行(下垂均流)/上位机1/MDK-ARM/G474/G474.hex,85416,a16b57ba2194a27ffb07d2c679347ae85754cc909e85dad6a113362b6a41bf9d
+firmware-01.zip,嵌入式项目/Project by G474/2024年省赛A题：ACAC变换电路并联运行(下垂均流)/上位机2/MDK-ARM/G474/G474.hex,83412,601ce6fa2c53cd3900f1ec91648ebfef1f1932808296cada5d16ffd05afca576
+firmware-01.zip,嵌入式项目/Project by G474/2025年国赛A题：能量回馈的变流器负载实验装置/软件程序/2025年电赛A题--能量回馈的变流器负载实验装置(5W) - 副本/MDK-ARM/G474/G474.hex,96261,726966233d715feba5d7c54026fd2135840fed251dddca9e26b38f8690bea847
+firmware-01.zip,嵌入式项目/Project by G474/2025年国赛B题：单相有源电力滤波器/软件代码/上位机1_printf/MDK-ARM/G474/G474.hex,94956,d045fae253c395e29923b660327d63d408220c61c20b04b1fbb020d676ab886c
+firmware-01.zip,嵌入式项目/Project by G474/2025年国赛B题：单相有源电力滤波器/软件代码/上位机2_apf/MDK-ARM/G474/G474.hex,99792,9396e91263f7472e7c62a5c83ca7679e1e3c17df579d05ba8a9dea62954b3a08
+firmware-01.zip,嵌入式项目/Project by G474/2026年省赛A题：ACAC变换电路/MDK-ARM/G474/G474.hex,190005,7836f1b0a2da8f253c52b62268641c8c5f49693ce1bbc9d160449e1475f2b234
+firmware-01.zip,嵌入式项目/Project by G474/2026年省赛A题：ACAC变换电路/MDK-ARM/G474/G474_baseline_noprotect.hex,131832,89fa04a208972f03e8e14c8e04d79c7ea28c64a689a1039945e4b6b5469d9d2c
+firmware-01.zip,嵌入式项目/Project by G474/2026年省赛A题：ACAC变换电路/MDK-ARM/G474/G474_debug_force_m05.hex,132793,02d95fa97d252b174008fadc94920aa62b04bc706fb524401952d4fa56b89b90
+firmware-01.zip,嵌入式项目/Project by G474/2026年省赛A题：ACAC变换电路/MDK-ARM/G474/G474_debug_m_inverted.hex,138958,027b77793ea56810d827731435138778d2540f80d6e5ce24e7e037583a865d6a
+firmware-01.zip,嵌入式项目/Project by G474/2026年省赛A题：ACAC变换电路/MDK-ARM/G474/G474_debug_pll_fix.hex,139040,7b73279aeeff16004528bbf10d4f56eead0b9236045a34b82adabf4a0863f13b
+firmware-01.zip,嵌入式项目/Project by G474/2026年省赛A题：ACAC变换电路/MDK-ARM/G474/G474_debug_slowramp.hex,138913,85478c96e275c802ae20a20799508b3bc76fc4fd1ace97c5366fbad0fd4c6abb
+firmware-01.zip,嵌入式项目/Project by G474/2026年省赛A题：ACAC变换电路/MDK-ARM/G474/G474_protect_81607e9.hex,138950,164ef353a1a2e48ad89f219f185b5cf2593895237cf35b512bb8c75d7467a7fd
+firmware-01.zip,嵌入式项目/三相逆变单电压环/OBJ/PFC.hex,62781,c8eea5fc3cf17f66c5e2127590aa5cd16168019a97c192efac6a6f5796e8c43b
+firmware-01.zip,嵌入式项目/三相逆变单电压环/OBJ/test.hex,126215,e302c03eacb234ce856da454847a7b2f128e7219102e64078baca608ff8ad047
+cad-01.zip,嵌入式项目/垃圾分类资料/K210-模型文件 .STEP,85816645,a5839ac44d213cf5a39a23ef5106167b84d6b7286500bfdc511858285efcf238
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/2.开发环境搭建/1.安装串口驱动/Uart drive（CH340）.zip,260676,7f7564fca23992b73aa9bffa66e81749028722a4aad4e2debfc2925ac24ae30b
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/2.开发环境搭建/2.VSCode开发环境搭建（推荐）/kendryte-standalone-sdk-develop.zip,295050,c8e880ad9c97441b70200af5c0d3b5b39bc603c181bba5a3acad3dc6b501c1b5
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/2.开发环境搭建/2.VSCode开发环境搭建（推荐）/烧录工具kflash-yahboom.zip,5231123,8901c55d4b8d3e9dccbc9005eabac21ea0709413722476a3bbbdd7efce93a6a6
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/2.开发环境搭建/3.Linux系统下搭建开发环境（可选）/kendryte-standalone-sdk-develop.zip,295050,c8e880ad9c97441b70200af5c0d3b5b39bc603c181bba5a3acad3dc6b501c1b5
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/3.基础实验例程/10.LCD显示图片/图片转化工具/image2lcd32.zip,750284,b9a7019cd32bf2eab272ef2b3b3e25166d3aa8e680e3eaebc29cb3390a4e697d
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/3.基础实验例程/10.LCD显示图片/程序源码/lcd.zip,22969,8fe14439a2171b27b6f0449a32d7a1bf6c0078d27b72e8dc44622f2779d097cc
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/3.基础实验例程/11.触摸屏读取坐标数据/程序源码/touch.zip,30044,17cd1d3d1fbec8a49b8d21146ad84a89f20abdef7100f3939cd91e84d031144a
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/3.基础实验例程/12.摄像头显示/程序源码/camera.rar,29154,028871acd433a51ddf31a108be14f45c26a97aab7cc23ed4c84fcc3c7d3d8db4
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/4.核心处理器例程/4.神经网络加速器/程序源码/kpu.rar,30419,d5b6df626198461eaccfd79c0dd769536ceecaf02c668724d47d4e29b0d67c89
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/5.高级实验例程/2.lvgl图形化实验/lvgl相关资料/lvgl库源码/lvgl.zip,929102,e50b16d6bd872c8526e7bfa0ac52b6232b60073a6a760c2d7ad4052e1a4e8fc7
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/5.高级实验例程/2.lvgl图形化实验/lvgl相关资料/中文字体取模工具/LvglFontTool_V0.2.rar,7587867,14b879632b5f54d494c97e6bd5f74bd5e64353be0fe1410e3904895fc662bfc9
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/5.高级实验例程/2.lvgl图形化实验/lvgl相关资料/例程源码/lv_examples.zip,2083684,ab6ab3112c0b1a155c92c49a4dd2c4765d120c216f2fb4e76ef24bda589d4cdb
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/5.高级实验例程/2.lvgl图形化实验/lvgl相关资料/图像转化工具/Lvgl_image_convert_tool-master.zip,4950903,05cb728e38bd1bafb0eca58a51f3af27853d1d50a8fa6cdc3a3ebe2d91bdbbfd
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/5.高级实验例程/2.lvgl图形化实验/程序源码/gui_lvgl.zip,2797319,7e38ff25ec373c009ceb246e9e5c94fca0e453fa967ce730c695e9fa5eebc2a2
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/5.高级实验例程/3.水平测试板/lvgl相关资料/lvgl库源码/lvgl.zip,929102,e50b16d6bd872c8526e7bfa0ac52b6232b60073a6a760c2d7ad4052e1a4e8fc7
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/5.高级实验例程/3.水平测试板/lvgl相关资料/lvgl示例源码/lv_examples.zip,2083684,ab6ab3112c0b1a155c92c49a4dd2c4765d120c216f2fb4e76ef24bda589d4cdb
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/5.高级实验例程/3.水平测试板/lvgl相关资料/中文字体取模工具/LvglFontTool_V0.2.rar,7587867,14b879632b5f54d494c97e6bd5f74bd5e64353be0fe1410e3904895fc662bfc9
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/5.高级实验例程/3.水平测试板/lvgl相关资料/图像转化工具/Lvgl_image_convert_tool-master.zip,4950903,05cb728e38bd1bafb0eca58a51f3af27853d1d50a8fa6cdc3a3ebe2d91bdbbfd
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/5.高级实验例程/3.水平测试板/程序源码/icm20607.zip,667926,22fa8de9d4dc7dca9cda3be55c81600072f4ea2417156da2b067b85969c747e3
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/5.高级实验例程/6.人脸检测/代码/face_detection.rar,3702322,d1ee354883c0b911798263fe41a961945b6e7eb5f166ef4bdd2232bbe5a6781d
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/5.高级实验例程/7.物体检测/代码/object_detection.rar,1411835,55f9062c0b6327d3e013589da74eb7fc16bcea7316f391c123d854a1cca8fb19
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/5.高级实验例程/8.物体分类（5分类花）/代码/flower_classification.rar,11570432,0dc9705e1b6fd14d36bd41bb2ad7fa9123e38b5ad99cbb5a983ae318cb17f16a
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/5.高级实验例程/9.训练自己的物体分类（猫狗分类）/代码/catdog_classification.rar,2892694,aa67f6f7dadf1307db09dfa1d4e6eaedb02be5d7cbe54c480e5e26998be4df69
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/5.高级实验例程/9.训练自己的物体分类（猫狗分类）/数据集/猫狗训练数据集/catanddog.zip,1654734,67f479fcfca9204aa6837a6f861bb2f3e61b75b315d084edca33ba59a8516786
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/5.高级实验例程/9.训练自己的物体分类（猫狗分类）/数据集/预训练数据集/data6591.zip,12037245,d312d9f1dae3be58ada5d008b3980f50d7048d7b308797dd1022e7039f5d9deb
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/6.物联网实验例程/2.WiFi模块联网/UartAssist.zip,486522,38478dcfed0284180bb805ad0307126618779915e96dab3a82fe06a10ac41679
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/6.物联网实验例程/3.WiFi模块作为服务器/NetAssist.zip,525289,58c4151abe286571274ffc1b0878ea369fc2e9b52018e47c9dfeacadf3e26a00
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/6.物联网实验例程/3.WiFi模块作为服务器/UartAssist.zip,486522,38478dcfed0284180bb805ad0307126618779915e96dab3a82fe06a10ac41679
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/6.物联网实验例程/4.WiFi模块作为客户端/NetAssist.zip,525289,58c4151abe286571274ffc1b0878ea369fc2e9b52018e47c9dfeacadf3e26a00
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/6.物联网实验例程/4.WiFi模块作为客户端/UartAssist.zip,486522,38478dcfed0284180bb805ad0307126618779915e96dab3a82fe06a10ac41679
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/6.物联网实验例程/5.局域网通讯/NetAssist.zip,525289,58c4151abe286571274ffc1b0878ea369fc2e9b52018e47c9dfeacadf3e26a00
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/6.物联网实验例程/5.局域网通讯/UartAssist.zip,486522,38478dcfed0284180bb805ad0307126618779915e96dab3a82fe06a10ac41679
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/6.物联网实验例程/6.WiFi模块工具/NetAssist.zip,525289,58c4151abe286571274ffc1b0878ea369fc2e9b52018e47c9dfeacadf3e26a00
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/6.物联网实验例程/6.WiFi模块工具/UartAssist.zip,486522,38478dcfed0284180bb805ad0307126618779915e96dab3a82fe06a10ac41679
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/7.程序源码汇总/0.裸机版SDK.zip,270880,bd6c125795dab83b0406e5165d5e11d91254494ca4851074d17120282e4e39cb
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/7.程序源码汇总/1.basic.rar,2461712,4e289ddc88c89ff356b8efe0724fa5bf510ee2fe6460df2dd93582a4a9985d6b
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/7.程序源码汇总/2.core.rar,83494,30be4b3b66c2c6b7ca75b58b9b0c31ab792ff80cf07eb95a74e64614fded7991
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/7.程序源码汇总/3.advanced.zip,22735068,ed9579c5d75e7eac0e4af8e3035b52cc29886afa14733ded04c56183ec569fca
+robotics-01.zip,嵌入式项目/垃圾分类资料/1. C语言版本教程资料/7.程序源码汇总/4.wifi.zip,5974,edb4884622f7f04a2a9ed07d48e3e8f6405ab451a7330dfb080980fb97a5def3
+robotics-01.zip,嵌入式项目/垃圾分类资料/2.MicroPython版本教程/3.拓展例程/py版本拓展例程源码（另购）.rar,24997,fb794108217fd9545ef94305fc79bbe3961958563362170041c18e683dbc0954
+robotics-02.zip,嵌入式项目/垃圾分类资料/2.MicroPython版本教程/3.拓展例程/py版本拓展例程（另购）.rar,31501402,a002f2fe83b9a6956c9fe7d104f7e2a8cd7b853b094c007173a5cd7f1b990e8a
+robotics-02.zip,嵌入式项目/垃圾分类资料/2.MicroPython版本教程/python固件和源码/AI模型文件.zip,4560050,4d379a3054811e3b7f07088d299782f583f97c89bdc6ec0749d5c1ce0581f731
+robotics-02.zip,嵌入式项目/垃圾分类资料/2.MicroPython版本教程/附件/Uart drive（CH340）.zip,260676,7f7564fca23992b73aa9bffa66e81749028722a4aad4e2debfc2925ac24ae30b
+robotics-02.zip,嵌入式项目/垃圾分类资料/2.STM32底层开发与ROS功能教程/3.机械臂Moveit进阶视频教程/2.Moveit_Setup_Assistant/arm_demo.zip,5698,f82b0563ad5ad54d386557261940c3154fc0bba498d6ea430bb266552b318f5d
+robotics-02.zip,嵌入式项目/垃圾分类资料/2.STM32底层开发与ROS功能教程/3.机械臂Moveit进阶视频教程/3.Moveit_Config/franka_ros-melodic-devel.zip,4106557,dc469ed441ec51be5c9cb66ec95a845cbd2b96c226299cd82d49181ac982014e
+robotics-02.zip,嵌入式项目/垃圾分类资料/2.STM32底层开发与ROS功能教程/3.机械臂Moveit进阶视频教程/3.Moveit_Config/moveit-master.zip,7354519,767bddd273737bb4439effa4985554897416c51dc71f37e5b4011399f2a9cb84
+robotics-02.zip,嵌入式项目/垃圾分类资料/2.STM32底层开发与ROS功能教程/3.机械臂Moveit进阶视频教程/3.Moveit_Config/moveit_tutorials-melodic-devel.zip,12805625,ad4fb84edc3610f9f698ede8c0b0a3341619c15f57da273e0aa0397250da427f
+robotics-02.zip,嵌入式项目/垃圾分类资料/2.STM32底层开发与ROS功能教程/3.机械臂Moveit进阶视频教程/3.Moveit_Config/panda_arm-master.zip,14554521,a32dec4ba1ce5eb4b622f0fb1968addcd4367343cdbb6566dfc69fca8c84fa7e
+robotics-02.zip,嵌入式项目/垃圾分类资料/2.STM32底层开发与ROS功能教程/3.机械臂Moveit进阶视频教程/4.Ikfast/lebai-ros-sdk-melodic-dev.zip,824434,88c747b13a3ee9c7f5e26498746d942ff017c4ac2743dcaad44d977a88ce657a
+robotics-02.zip,嵌入式项目/垃圾分类资料/2.STM32底层开发与ROS功能教程/3.机械臂Moveit进阶视频教程/4.Ikfast/openrave-installation-master.zip,4974,6b659d88a76a012c40ff0cbb120954819835be6b80e180296f9430e95623da1a
+robotics-02.zip,嵌入式项目/垃圾分类资料/3.ROS开发手册/4.机械臂小车使用手册.zip,2157789,7106587561028e25cb8333eb7347a9afef326bb46555385470d3db41e008de6b
+robotics-02.zip,嵌入式项目/垃圾分类资料/4.ROS源码/melodic_wheeltec_arm_20240411.zip,14437387,5f4c18843f64256d98f04986d5752603a061e4d58314bbb563d839e6842712a4
+firmware-01.zip,嵌入式项目/垃圾分类资料/5.STM32源码/适配STM32控制板_D版_2022.05.17-现在/R550A_C30D_六自由度机械臂小车_GMR编码器_2023.07.31/R550A_C30D_六自由度机械臂小车_GMR编码器_2023.07.31.hex,136970,c46053bad4fc1ef82515c838e8633f049b5051424df0085bd4db6805ecfad2b1
+firmware-01.zip,嵌入式项目/垃圾分类资料/5.STM32源码/适配STM32控制板_D版_2022.05.17-现在/R550A_C30D_六自由度机械臂小车_GMR编码器_2023.07.31/OBJ/WHEELTEC.hex,136970,c46053bad4fc1ef82515c838e8633f049b5051424df0085bd4db6805ecfad2b1
+firmware-01.zip,嵌入式项目/垃圾分类资料/5.STM32源码/适配STM32控制板_D版_2022.05.17-现在/六自由度机械臂_Mini小车_D版STM32源码2023.04.21(霍尔编码器)/六自由度机械臂_Mini小车_D版STM32源码2023.04.21(霍尔编码器)/六自由度机械臂_Mini小车_D版STM32源码2023.04.21(霍尔编码器).hex,137076,8573a2b7e24ffb4192dcffb633c8f4c6adf4ea0c409e41bfcc102e8f3cfb9e64
+firmware-01.zip,嵌入式项目/垃圾分类资料/5.STM32源码/适配STM32控制板_D版_2022.05.17-现在/六自由度机械臂_Mini小车_D版STM32源码2023.04.21(霍尔编码器)/六自由度机械臂_Mini小车_D版STM32源码2023.04.21(霍尔编码器)/OBJ/WHEELTEC.hex,163205,b87c7319c23e28405d56a399ba75e5c55087d0568076712920a4ad889b0d90c3
+robotics-02.zip,嵌入式项目/垃圾分类资料/6.moveit官方文档/moveit-master.zip,7238382,e5251e9b509a37b88d9776ed07fe6507c17d410a7ccbac2a1af8cd4a7d1bcd03
+robotics-03.zip,嵌入式项目/垃圾分类资料/6.moveit官方文档/moveit_tutorials-melodic-devel.zip,12566442,00ebc82a51dadcb1221ea4a6cefb0228055f7d761f657371960534a848743adb
+firmware-01.zip,嵌入式项目/基于c51的寻迹小车/car_pro.hex,2569,d8e46ef07e967930766bb44e5e56ce67920be08720fe25714eff848ab88511bb
+firmware-01.zip,嵌入式项目/基于f1的DDS/OBJ/Template.hex,6830,7629f1f244c4c54ff0b80028c5d9b25794e5a0fe40104a486792f4ce654e1b04
+firmware-01.zip,嵌入式项目/平衡车例程/MPU6050相关资料/MPU6050相关资料/MPU6050例程/build/Target 1/Project.hex,59901,b8f0473cf39733fcb6f13ea42c972fc233c40763d8dd18d37675aa87bee4bd05
+firmware-01.zip,嵌入式项目/平衡车例程/MPU6050相关资料/MPU6050相关资料/MPU6050例程/Objects/Project.hex,59901,498f9df7d8fe85e87f16de9371e73729f7161a014381df73006af94d18bb0386
+projects-01.zip,嵌入式项目/待完成/FOC无刷电机控制/M创动工坊分享mcdgf.taobao.com/M创动工坊共享/3D模型与尺寸图纸/2208直流无刷电机-M创动工坊有售.rar,95926,985cc8bf3fc75c20f9a35b1d3c74d551e91e90b4f7f24dd17b4aaf7efa9539fb
+projects-01.zip,嵌入式项目/待完成/FOC无刷电机控制/M创动工坊分享mcdgf.taobao.com/M创动工坊共享/3D模型与尺寸图纸/2606电机-M创动工坊有售.rar,31765,2c19a2b6b3cb4ed4b811170570e1d63d32401ba23fcd5099a3e2bf126fc68852
+projects-01.zip,嵌入式项目/待完成/FOC无刷电机控制/M创动工坊分享mcdgf.taobao.com/M创动工坊共享/3D模型与尺寸图纸/2804直流无刷总装-M创动工坊有售.rar,74085,53f99e9b0156e5aecc4aba1f02931ae34fe8087ef09eef36ef6bf22d0bddfb38
+projects-01.zip,嵌入式项目/待完成/FOC无刷电机控制/M创动工坊分享mcdgf.taobao.com/M创动工坊共享/3D模型与尺寸图纸/4015电机总装+编码器-M创动工坊有售.rar,925680,8d13620f9c5924dbb8baca5701891d218903eb8eb0c388aa008100cfec720710
+projects-01.zip,嵌入式项目/待完成/FOC无刷电机控制/M创动工坊分享mcdgf.taobao.com/M创动工坊共享/代码开源/angle_control-基于ArduinoUNO板.rar,1574,92221c51655b71b6d7406242590d8dad8309899a3cfdefe71bdd912a0b987c60
+projects-01.zip,嵌入式项目/待完成/FOC无刷电机控制/M创动工坊分享mcdgf.taobao.com/M创动工坊共享/代码开源/angle_control-基于ESP32.rar,1704,0befd5f230a883faa3993985b6456dba69adaa83e8d833ad1ba6bc750b0b1d78
+projects-01.zip,嵌入式项目/待完成/FOC无刷电机控制/M创动工坊分享mcdgf.taobao.com/M创动工坊共享/代码开源/AS5600编码器案例-来源网络.rar,56980,0410b3c62ed2fbae7c96b5350ae407c10ab0d198195ff08f11764776d0744b8c
+projects-01.zip,嵌入式项目/待完成/FOC无刷电机控制/M创动工坊分享mcdgf.taobao.com/M创动工坊共享/代码开源/CommMFC-自制串口发送程序基于VC++.rar,150857,e1f6a27c90c53b04fc1cb9e9ef446940b5bbefb2bd8c78d3a6e99708fdab16b0
+projects-01.zip,嵌入式项目/待完成/FOC无刷电机控制/M创动工坊分享mcdgf.taobao.com/M创动工坊共享/代码开源/ESP32-SimpleFOC-Test-基于VSCode+PlatformIO.rar,8985720,13da0d07a167253f3a9365cb0567fb754d76f9bd948a5f9a39c26185b13c2e67
+projects-01.zip,嵌入式项目/待完成/FOC无刷电机控制/M创动工坊分享mcdgf.taobao.com/M创动工坊共享/代码开源/ESP32参考源码-基于灯哥开源.rar,6410,2bbfb3145cb33f950c8e9de943c16986eeedd48a79302b1ad5d5fce8d896ce5f
+projects-01.zip,嵌入式项目/待完成/FOC无刷电机控制/M创动工坊分享mcdgf.taobao.com/M创动工坊共享/代码开源/SimpleFOCMini官方开源代码-来源网络.zip,1957455,9d6ca99d1a2bbbbf7e2c285dd77c9ce8bdfc19e8eb51f5c9a672fbbc5701099b
+projects-01.zip,嵌入式项目/待完成/FOC无刷电机控制/M创动工坊分享mcdgf.taobao.com/M创动工坊共享/代码开源/STM32读取磁编码器AS5600-来源网络.rar,4315519,af7c04beefafb52bae987c8dad465bce830ce162bebd3ba8b6e65415b7b74378
+projects-01.zip,嵌入式项目/待完成/FOC无刷电机控制/M创动工坊分享mcdgf.taobao.com/M创动工坊共享/代码开源/Torque_Angle_FOC.rar,5664,4242cb3ccb9cc60e8b449c9807e5affbc62435de157ace591367d92dd45021a7
+projects-01.zip,嵌入式项目/待完成/FOC无刷电机控制/M创动工坊分享mcdgf.taobao.com/M创动工坊共享/代码开源/传感器测试-只连ESP32和AS5600测试.rar,843,09c711d690a7244465c94fcfe638436c97754eb09f59f56731aa430d3c79f802
+firmware-01.zip,嵌入式项目/待完成/FOC无刷电机控制/M创动工坊分享mcdgf.taobao.com/M创动工坊共享/代码开源/STM32读取磁编码器AS5600-来源网络/STM32ReadAS5600/Objects/program.hex,20465,bc35b8b0f9b4d0bb29456cbc2a92d64885809d6598f3ccd25c948ce3a8aee735
+firmware-01.zip,嵌入式项目/待完成/三相不平衡治理装置/软件程序/MDK-ARM/G474/G474.hex,99665,b981265f7959281c8ff24fd6b56b1f9d059814f6cc113ceaf4ad9b26ffd5af1c
+firmware-01.zip,嵌入式项目/待完成/三相不平衡治理装置/软件程序 2/MDK-ARM/G474/G474.hex,107757,c0786559aaa3c5c157f496f37370bd336a88e48057f6be3a409d7d2909a10196
+projects-01.zip,嵌入式项目/挑战杯项目/光伏发电远程检控系统项目/硬件.zip,29766479,475b1f49ba87764f03af4b08b293a3c3ff32940e54354a5e413109c86cc9e29c
+projects-01.zip,嵌入式项目/挑战杯项目/光伏发电远程检控系统项目/论文.zip,6206036,b2ab2f5ad3aa5d206ed0a0dba3429ba79891a1427ce776ea5b1841d3c6a87560
+projects-01.zip,嵌入式项目/挑战杯项目/光伏发电远程检控系统项目/软件 .zip,10159960,94aa318afbb2ecf2e71a6534602b10c3014625327d53925de4d022b991370c52
+projects-02.zip,嵌入式项目/挑战杯项目/光伏发电远程检控系统项目/软件程序.zip,9638667,c169d54b1e707ea70ac1f7c2f0d26f5e96ed6ae2b9e7364e9d8d44a0d94bd09f
+slides-01.zip,嵌入式项目/挑战杯项目/光伏发电远程检控系统项目/第二届金种子杯创业大赛校赛附件(1)/光驭云眼--光伏发电远程监控与运维系统（改）.pptx,88713153,85d0444de08212d6bc9eeb0d7844d81f978cb2784ed3a3c912d4c3c7999960df
+firmware-01.zip,嵌入式项目/挑战杯项目/带能量反馈的模拟负载装置/代码/OBJ/PFC.hex,62781,c8eea5fc3cf17f66c5e2127590aa5cd16168019a97c192efac6a6f5796e8c43b
+firmware-01.zip,嵌入式项目/挑战杯项目/带能量反馈的模拟负载装置/代码/OBJ/test.hex,143847,f23ab6e61170d87c3b34e8754ee433d5e21fa28dca37214625695eee234befc7
+projects-02.zip,嵌入式项目/贪吃蛇游戏总结文档/软件程序.zip,8438823,14cc318a9c96d96ae3835984a3638e6e2bd5ac6fc69a2a8e934d96a33432c720
+firmware-01.zip,嵌入式项目/龙卓杰的示波器代码/project.hex,145303,9483f70a0b4f1c65a9b4671f30355b8c56a9c20aa7257e1bf9e198e18a1280bd
