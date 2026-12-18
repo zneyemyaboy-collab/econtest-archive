@@ -1,0 +1,15 @@
+﻿电赛电源教材　第 6 章　C11 计算示例
+
+第 15 页　chapter6_pwm.c
+由定时器时钟、目标频率、预分频和死区参数计算 ARR 及线性段 DTG 编码。函数采用中心对齐计数，限于本章给出的约束。返回 false 时不得使用结果。
+
+第 18 页　chapter6_adc.c
+给出 256 个零点样本、一个参考点和一次采样值，计算带符号的电流。量程、极性与标定数据须来自同一条采集链。调用者保证零点数组至少有 256 项。
+
+主机复核　chapter6_test.c
+在本目录用支持 C11 的 GCC 编译。测试文件已经包含两段计算例程，只编译测试文件即可。
+gcc -std=c11 -Wall -Wextra -Werror -pedantic -O2 chapter6_test.c -o chapter6_test -lm
+
+在 Windows 的 PowerShell 中运行 .\chapter6_test，在类 Unix 终端运行 ./chapter6_test。
+预期末行是 34 checks passed。输入边界、溢出保护、无效参数、零点与极性等共 34 项，在 -O0、-O2、-O3 三种优化级别分别通过。
+两段计算例程从交付 Word 中逐行提取。未附加编译产物。主机测试不配置外设，也不能验证上板时序、实际电流、隔离性能或过流保护。

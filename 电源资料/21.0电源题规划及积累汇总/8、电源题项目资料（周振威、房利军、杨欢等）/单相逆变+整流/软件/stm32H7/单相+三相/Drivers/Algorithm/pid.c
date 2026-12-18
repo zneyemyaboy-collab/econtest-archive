@@ -1,0 +1,145 @@
+#include "pid.h"
+
+/*******************************************************位置式PID*********************************************/
+void pid_init(PID_CONTROLLER *pid, float kp, float ki, float kd, float dt, float out_min, float out_max, float int_min, float int_max) 
+{
+    pid->kp = kp;
+    pid->ki = ki;
+    pid->kd = kd; // 初始化微分增益
+    pid->dt = dt;
+    pid->integral = 0.0f;
+    pid->previous_error = 0.0f;
+    pid->out_min = out_min;
+    pid->out_max = out_max;
+    pid->int_min = int_min;
+    pid->int_max = int_max;
+}
+
+
+float pid_controller(PID_CONTROLLER *pid, float setpoint, float measurement) 
+{
+    float error = setpoint - measurement;
+    pid->integral += error * pid->dt;
+
+    // 限制积分器输出
+    if (pid->integral > pid->int_max) 
+		{
+        pid->integral = pid->int_max;
+    } 
+		else if (pid->integral < pid->int_min) 
+		{
+        pid->integral = pid->int_min;
+    }
+
+    float derivative = (error - pid->previous_error) / pid->dt;
+    float output = pid->kp * error + pid->ki * pid->integral + pid->kd * derivative;
+
+    // 限制控制器输出
+    if (output > pid->out_max) 
+		{
+        output = pid->out_max;
+        // 抗积分饱和
+        pid->integral -= error * pid->dt; // 纠正积分项以防止继续累积
+    } 
+		else if (output < pid->out_min) 
+		{
+        output = pid->out_min;
+        // 抗积分饱和
+        pid->integral -= error * pid->dt; // 纠正积分项以防止继续累积
+    }
+
+    pid->previous_error = error; // 更新之前的误差
+
+    return output;
+}
+
+
+/*******************************************************增量式PID*********************************************/
+
+// 电压环
+PI_CTRL_DATA_DEF vloop_pi = {
+	0, 
+	VLOOP_KP,
+	VLOOP_KI,
+	Vloop_UP, 
+	Vloop_LOW, 
+	0,
+	0,
+	0,
+	0,
+	0
+};
+
+// 电流环
+PI_CTRL_DATA_DEF iloop_pi = {
+	0, 
+	ILOOP_KP,
+	ILOOP_KI,
+	Iloop_UP,  
+	Iloop_LOW, 
+	0,
+	0,
+	0,
+	0,
+	0
+};
+
+AC_DC_CTRL_DEF g_acdc_ctrlpar = {
+	0,
+	40.0f,
+	0,
+	0,
+	0,
+	0,
+};
+
+float pi_func(PI_CTRL_DATA_DEF *pi, float ref, float fbk)
+{
+
+	/* proportional term */
+	pi->up = ref - fbk;
+
+	/* integral term */
+	pi->ui = (pi->Ki * pi->up) + pi->ui;
+
+	pi->temp_p = pi->up * pi->Kp;
+
+	pi->temp_imax = pi->Umax - pi->temp_p;
+	pi->temp_imin = pi->Umin - pi->temp_p;
+
+	// 积分抗饱和
+	if (pi->ui < pi->temp_imin)
+		pi->ui = pi->temp_imin;
+	if (pi->ui > pi->temp_imax)
+		pi->ui = pi->temp_imax;
+
+	/* control output */
+	pi->Out = pi->temp_p + pi->ui;
+
+	if (pi->Out < pi->Umin)
+		pi->Out = pi->Umin;
+	if (pi->Out > pi->Umax)
+		pi->Out = pi->Umax;
+
+	return (pi->Out);
+}
+
+float acdc_bidirect_ctrl(AC_DC_CTRL_DEF *ctrlpar, float va)
+{
+    // 调用PI控制函数，计算电流设定值
+    float i_set = pi_func(&vloop_pi, ctrlpar->vbus_ref, ctrlpar->vbus);
+    // 计算电流参考值
+    float iacr = ctrlpar->sintheta * i_set;
+    // 计算电流误差
+    float Iac_err = iacr - ctrlpar->iac;
+    // 定义母线电压和占空比变量
+    float Voz;
+    float D2;
+    // 获取母线电压
+    Voz = ctrlpar->vbus; 
+    // 直接计算占空比
+    D2 = ctrlpar->vac / Voz - (Iac_err) / (Voz * Iloop_K);
+    // D2 = (ctrlpar->vac * Iloop_K - Iac_err) / (Voz * Iloop_K);
+    // 返回计算得到的占空比
+    return D2;
+}

@@ -1,0 +1,26 @@
+﻿/*
+ * motor_control.h
+ *
+ *  创建日期: Jun 17, 2023
+ *      作者: hht
+ */
+
+#ifndef _FOC_SVPWM_H_
+#define _FOC_SVPWM_H_
+#include "stm32g4xx_hal.h"
+#include <math.h>
+#include "main.h"
+
+#define _constrain(amt,low,high) ((amt)<(low)?(low):((amt)>(high)?(high):(amt)))
+#define _SQRT3 1.73205080757f
+#define _SQRT3_2 0.86602540378f
+#define _1_SQRT3 0.57735026919f
+#define _2_SQRT3 1.15470053838f
+
+float _normalizeAngle(float angle);
+float _electricalAngle(float shaft_angle, int pole_pairs);
+float velocityOpenloop(float target_velocity, float Uq, TIM_TypeDef * TIM_BASE);
+void setPwm(float Ua, float Ub, float Uc, TIM_TypeDef * TIM_BASE);
+void setPhaseVoltage(float Uq,float Ud, float angle_el, TIM_TypeDef * TIM_BASE);
+
+#endif /* INC_MOTOR_CONTROL_H_ */

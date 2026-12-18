@@ -1,0 +1,1044 @@
+================================================================================
+## PROJECT: 主拓扑\AC-AC.eprj
+--- DEVICES (23) ---
+  sheet-symbol_a4 |  | {}
+  ipp200n15n3g | 类型:N沟道;漏源电压(Vdss):150V;连续漏极电流(Id):50A;功率(Pd):150W;导通电阻(RDS(o | {"Supplier Part": "C76530", "Manufacturer": "Infineon(英飞凌)", "Manufacturer Part": "IPP200N15N3G", "Designator": "Q?", "Name": "={Manufacturer Part}"}
+  ss34_c727060 | 二极管配置:独立式;正向压降(Vf):550mV@3A;直流反向耐压(Vr):40V;平均整流电流(Io):3A; | {"Supplier Part": "C727060", "Manufacturer": "TWGMC(台湾迪嘉)", "Manufacturer Part": "SS34", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  ground-gnd |  | {"Name": "GND"}
+  kf7.62-2p | 隔板类型:两面;间距:7.62mm;结构:1x2P;安装方式:直针;引脚位置:边脚;排数:1;额定电流:24A;额定电压 | {"Supplier Part": "C707824", "Manufacturer": "KEFA(科发)", "Manufacturer Part": "KF7.62-2P", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  ere1km331w25ot | 容值:330uF;精度:±20%;额定电压:100V;纹波电流:-;等效串联电阻:-; | {"Supplier Part": "C383057", "Manufacturer": "AISHI(艾华集团)", "Manufacturer Part": "ERE1KM331W25OT", "Designator": "C?", "Value": "330uF", "Name": "={Value}"}
+  hdr-f_2.54_1x2p |  | {"Designator": "H?", "Supplier Part": "C49661"}
+  slt065125t101ktb | 电感值:100uH;精度:±10%;额定电流:-;饱和电流(Isat):-;类型:磁环电感;Q值:-; | {"Supplier Part": "C908342", "Manufacturer": "Sunltech(韩国顺磁)", "Manufacturer Part": "SLT065125T101KTB", "Designator": "U?", "Value": "100uH", "Name": "={Value}"}
+  led_0805-r |  | {"Designator": "LED?"}
+  grm43dr72j104kw01l | 容值:100nF;精度:±10%;额定电压:630V;材质(温度系数):X7R; | {"Supplier Part": "C23743", "Manufacturer": "muRata(村田)", "Manufacturer Part": "GRM43DR72J104KW01L", "Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  pz254v-12-8p | 插针结构:2x4P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数: | {"Supplier Part": "C492421", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-8P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  m2螺丝 |  | {"Designator": "SCREW?"}
+  xy2500v-f-3.5-3p | 连接器类型:板端/插座-闭口;结构:1x3P;间距:3.5mm;颜色:绿色;安装方式:直针;排数:1;每排PIN数:3; | {"Supplier Part": "C880555", "Manufacturer": "XINLAIYA(新莱亚)", "Manufacturer Part": "XY2500V-F-3.5-3P", "Designator": "CN?", "Name": "={Manufacturer Part}"}
+  ewh2dm471m40ot | 容值:470uF;精度:±20%;额定电压:200V;纹波电流:-;等效串联电阻:-; | {"Supplier Part": "C160143", "Manufacturer": "AISHI(艾华集团)", "Manufacturer Part": "EWH2DM471M40OT", "Designator": "C?", "Value": "470uF", "Name": "={Value}"}
+  fs43x105k251egg | 容值:1uF;精度:±10%;额定电压:250V;材质(温度系数):X7R; | {"Supplier Part": "C381468", "Manufacturer": "PSA(信昌电陶)", "Manufacturer Part": "FS43X105K251EGG", "Designator": "C?", "Value": "1uF", "Name": "={Value}"}
+  fs55x106k101ehg | 容值:10uF;精度:±10%;额定电压:100V;材质(温度系数):X7R; | {"Supplier Part": "C153035", "Manufacturer": "PSA(信昌电陶)", "Manufacturer Part": "FS55X106K101EHG", "Designator": "C?", "Value": "10uF", "Name": "={Value}"}
+  cl21b105kbfnnne | 容值:1uF;精度:±10%;额定电压:50V;材质(温度系数):X7R; | {"Supplier Part": "C28323", "Manufacturer": "SAMSUNG(三星)", "Manufacturer Part": "CL21B105KBFNNNE", "Designator": "C?", "Value": "1uF", "Name": "={Value}"}
+  bwsma-ke-z001_c496549 | 连接器类型:板端;接口类型:内孔;端口数量:1;接口直径:-;接口长度/高度:-;频率-最大值:-;射频系列:SMA;阻 | {"Supplier Part": "C496549", "Manufacturer": "BAT WIRELESS(蝙蝠无线)", "Manufacturer Part": "BWSMA-KE-Z001", "Designator": "RF?", "Name": "={Manufacturer Part}"}
+  irf540npbf | 类型:N沟道;漏源电压(Vdss):100V;连续漏极电流(Id):33A;功率(Pd):130W;导通电阻(RDS(o | {"Supplier Part": "C2566", "Manufacturer": "Infineon(英飞凌)", "Manufacturer Part": "IRF540NPBF", "Designator": "Q?", "Name": "={Manufacturer Part}"}
+  cap_1206 |  | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  kp106j2e2701 | 容值:10uF;精度:±5%;额定电压:250V;工作温度:-40℃~+100℃; | {"Supplier Part": "C5116053", "Manufacturer": "KYET(科雅)", "Manufacturer Part": "KP106J2E2701", "Designator": "U?", "Value": "10uF", "Name": "={Value}"}
+  kp475k2g2501 | 容值:4.7uF;精度:±10%;额定电压:400V;工作温度:-40℃~+100℃; | {"Supplier Part": "C3019079", "Manufacturer": "KYET(科雅)", "Manufacturer Part": "KP475K2G2501", "Designator": "C?", "Value": "4.7uF", "Name": "={Value}"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb1_1 (type 3) ---
+
+================================================================================
+## PROJECT: 主拓扑\ACAC-boost -VS.eprj
+--- DEVICES (16) ---
+  sheet-symbol_a4 |  | {}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  ground-gnd |  | {"Name": "GND"}
+  ss34_c727060 | 二极管配置:独立式;正向压降(Vf):550mV@3A;直流反向耐压(Vr):40V;平均整流电流(Io):3A; | {"Supplier Part": "C727060", "Manufacturer": "TWGMC(台湾迪嘉)", "Manufacturer Part": "SS34", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  kf7.62-2p | 隔板类型:两面;间距:7.62mm;结构:1x2P;安装方式:直针;引脚位置:边脚;排数:1;额定电流:24A;额定电压 | {"Supplier Part": "C707824", "Manufacturer": "KEFA(科发)", "Manufacturer Part": "KF7.62-2P", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  hdr-f_2.54_1x2p |  | {"Designator": "H?", "Supplier Part": "C49661"}
+  slt065125t101ktb | 电感值:100uH;精度:±10%;额定电流:-;饱和电流(Isat):-;类型:磁环电感;Q值:-; | {"Supplier Part": "C908342", "Manufacturer": "Sunltech(韩国顺磁)", "Manufacturer Part": "SLT065125T101KTB", "Designator": "U?", "Value": "100uH", "Name": "={Value}"}
+  pz254v-12-8p | 插针结构:2x4P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数: | {"Supplier Part": "C492421", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-8P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  xy2500v-f-3.5-3p | 连接器类型:板端/插座-闭口;结构:1x3P;间距:3.5mm;颜色:绿色;安装方式:直针;排数:1;每排PIN数:3; | {"Supplier Part": "C880555", "Manufacturer": "XINLAIYA(新莱亚)", "Manufacturer Part": "XY2500V-F-3.5-3P", "Designator": "CN?", "Name": "={Manufacturer Part}"}
+  fs55x225k251egg | 容值:2.2uF;精度:±10%;额定电压:250V;材质(温度系数):X7R; | {"Supplier Part": "C153032", "Manufacturer": "PSA(信昌电陶)", "Manufacturer Part": "FS55X225K251EGG", "Designator": "C?", "Value": "2.2uF", "Name": "={Value}"}
+  ewh2dm471m40ot | 容值:470uF;精度:±20%;额定电压:200V;纹波电流:-;等效串联电阻:-; | {"Supplier Part": "C160143", "Manufacturer": "AISHI(艾华集团)", "Manufacturer Part": "EWH2DM471M40OT", "Designator": "C?", "Value": "470uF", "Name": "={Value}"}
+  m3螺丝 |  | {"Designator": "SCREW?"}
+  grm43dr72j104kw01l | 容值:100nF;精度:±10%;额定电压:630V;材质(温度系数):X7R; | {"Supplier Part": "C23743", "Manufacturer": "muRata(村田)", "Manufacturer Part": "GRM43DR72J104KW01L", "Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  irf540npbf | 类型:N沟道;漏源电压(Vdss):100V;连续漏极电流(Id):33A;功率(Pd):130W;导通电阻(RDS(o | {"Supplier Part": "C2566", "Manufacturer": "Infineon(英飞凌)", "Manufacturer Part": "IRF540NPBF", "Designator": "Q?", "Name": "={Manufacturer Part}"}
+  cap_1206 |  | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  irf640_n |  | {"Designator": "Q?"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb1 (type 3) ---
+
+================================================================================
+## PROJECT: 主拓扑\ACAC-boost -VS12.eprj
+--- DEVICES (16) ---
+  sheet-symbol_a4 |  | {}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  ground-gnd |  | {"Name": "GND"}
+  ss34_c727060 | 二极管配置:独立式;正向压降(Vf):550mV@3A;直流反向耐压(Vr):40V;平均整流电流(Io):3A; | {"Supplier Part": "C727060", "Manufacturer": "TWGMC(台湾迪嘉)", "Manufacturer Part": "SS34", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  kf7.62-2p | 隔板类型:两面;间距:7.62mm;结构:1x2P;安装方式:直针;引脚位置:边脚;排数:1;额定电流:24A;额定电压 | {"Supplier Part": "C707824", "Manufacturer": "KEFA(科发)", "Manufacturer Part": "KF7.62-2P", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  hdr-f_2.54_1x2p |  | {"Designator": "H?", "Supplier Part": "C49661"}
+  slt065125t101ktb | 电感值:100uH;精度:±10%;额定电流:-;饱和电流(Isat):-;类型:磁环电感;Q值:-; | {"Supplier Part": "C908342", "Manufacturer": "Sunltech(韩国顺磁)", "Manufacturer Part": "SLT065125T101KTB", "Designator": "U?", "Value": "100uH", "Name": "={Value}"}
+  pz254v-12-8p | 插针结构:2x4P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数: | {"Supplier Part": "C492421", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-8P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  xy2500v-f-3.5-3p | 连接器类型:板端/插座-闭口;结构:1x3P;间距:3.5mm;颜色:绿色;安装方式:直针;排数:1;每排PIN数:3; | {"Supplier Part": "C880555", "Manufacturer": "XINLAIYA(新莱亚)", "Manufacturer Part": "XY2500V-F-3.5-3P", "Designator": "CN?", "Name": "={Manufacturer Part}"}
+  fs55x225k251egg | 容值:2.2uF;精度:±10%;额定电压:250V;材质(温度系数):X7R; | {"Supplier Part": "C153032", "Manufacturer": "PSA(信昌电陶)", "Manufacturer Part": "FS55X225K251EGG", "Designator": "C?", "Value": "2.2uF", "Name": "={Value}"}
+  ewh2dm471m40ot | 容值:470uF;精度:±20%;额定电压:200V;纹波电流:-;等效串联电阻:-; | {"Supplier Part": "C160143", "Manufacturer": "AISHI(艾华集团)", "Manufacturer Part": "EWH2DM471M40OT", "Designator": "C?", "Value": "470uF", "Name": "={Value}"}
+  m3螺丝 |  | {"Designator": "SCREW?"}
+  grm43dr72j104kw01l | 容值:100nF;精度:±10%;额定电压:630V;材质(温度系数):X7R; | {"Supplier Part": "C23743", "Manufacturer": "muRata(村田)", "Manufacturer Part": "GRM43DR72J104KW01L", "Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  irf540npbf | 类型:N沟道;漏源电压(Vdss):100V;连续漏极电流(Id):33A;功率(Pd):130W;导通电阻(RDS(o | {"Supplier Part": "C2566", "Manufacturer": "Infineon(英飞凌)", "Manufacturer Part": "IRF540NPBF", "Designator": "Q?", "Name": "={Manufacturer Part}"}
+  cap_1206 |  | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  irf640_n |  | {"Designator": "Q?"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb1 (type 3) ---
+
+================================================================================
+## PROJECT: 主拓扑\ACAC-boost -VS12改良.eprj
+--- DEVICES (22) ---
+  sheet-symbol_a4 |  | {}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  ground-gnd |  | {"Name": "GND"}
+  ss34_c727060 | 二极管配置:独立式;正向压降(Vf):550mV@3A;直流反向耐压(Vr):40V;平均整流电流(Io):3A; | {"Supplier Part": "C727060", "Manufacturer": "TWGMC(台湾迪嘉)", "Manufacturer Part": "SS34", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  kf7.62-2p | 隔板类型:两面;间距:7.62mm;结构:1x2P;安装方式:直针;引脚位置:边脚;排数:1;额定电流:24A;额定电压 | {"Supplier Part": "C707824", "Manufacturer": "KEFA(科发)", "Manufacturer Part": "KF7.62-2P", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  hdr-f_2.54_1x2p |  | {"Designator": "H?", "Supplier Part": "C49661"}
+  slt065125t101ktb | 电感值:100uH;精度:±10%;额定电流:-;饱和电流(Isat):-;类型:磁环电感;Q值:-; | {"Supplier Part": "C908342", "Manufacturer": "Sunltech(韩国顺磁)", "Manufacturer Part": "SLT065125T101KTB", "Designator": "U?", "Value": "100uH", "Name": "={Value}"}
+  pz254v-12-8p | 插针结构:2x4P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数: | {"Supplier Part": "C492421", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-8P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  xy2500v-f-3.5-3p | 连接器类型:板端/插座-闭口;结构:1x3P;间距:3.5mm;颜色:绿色;安装方式:直针;排数:1;每排PIN数:3; | {"Supplier Part": "C880555", "Manufacturer": "XINLAIYA(新莱亚)", "Manufacturer Part": "XY2500V-F-3.5-3P", "Designator": "CN?", "Name": "={Manufacturer Part}"}
+  fs55x225k251egg | 容值:2.2uF;精度:±10%;额定电压:250V;材质(温度系数):X7R; | {"Supplier Part": "C153032", "Manufacturer": "PSA(信昌电陶)", "Manufacturer Part": "FS55X225K251EGG", "Designator": "C?", "Value": "2.2uF", "Name": "={Value}"}
+  ewh2dm471m40ot | 容值:470uF;精度:±20%;额定电压:200V;纹波电流:-;等效串联电阻:-; | {"Supplier Part": "C160143", "Manufacturer": "AISHI(艾华集团)", "Manufacturer Part": "EWH2DM471M40OT", "Designator": "C?", "Value": "470uF", "Name": "={Value}"}
+  m3螺丝 |  | {"Designator": "SCREW?"}
+  grm43dr72j104kw01l | 容值:100nF;精度:±10%;额定电压:630V;材质(温度系数):X7R; | {"Supplier Part": "C23743", "Manufacturer": "muRata(村田)", "Manufacturer Part": "GRM43DR72J104KW01L", "Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  irf540npbf | 类型:N沟道;漏源电压(Vdss):100V;连续漏极电流(Id):33A;功率(Pd):130W;导通电阻(RDS(o | {"Supplier Part": "C2566", "Manufacturer": "Infineon(英飞凌)", "Manufacturer Part": "IRF540NPBF", "Designator": "Q?", "Name": "={Manufacturer Part}"}
+  cap_1206 |  | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  irf640_n |  | {"Designator": "Q?"}
+  kp475k2g2501 | 容值:4.7uF;精度:±10%;额定电压:400V;工作温度:-40℃~+100℃; | {"Supplier Part": "C3019079", "Manufacturer": "KYET(科雅)", "Manufacturer Part": "KP475K2G2501", "Designator": "C?", "Value": "4.7uF", "Name": "={Value}"}
+  ground-agnd |  | {"Name": "AGND"}
+  cc0603krx7r9bb103 | 容值:10nF;精度:±10%;额定电压:50V;材质(温度系数):X7R; | {"Supplier Part": "C100042", "Manufacturer": "YAGEO(国巨)", "Manufacturer Part": "CC0603KRX7R9BB103", "Designator": "C?", "Value": "10nF", "Name": "={Value}"}
+  cl21b103kbannnc | 容值:10nF;精度:±10%;额定电压:50V;材质(温度系数):X7R; | {"Supplier Part": "C1710", "Manufacturer": "SAMSUNG(三星)", "Manufacturer Part": "CL21B103KBANNNC", "Designator": "C?", "Value": "10nF", "Name": "={Value}"}
+  1206b103k102nt | 容值:10nF;精度:±10%;额定电压:1kV;温度系数:X7R; | {"Supplier Part": "C9194", "Manufacturer": "FH(风华)", "Manufacturer Part": "1206B103K102NT", "Designator": "C?", "Value": "10nF", "Name": "={Value}"}
+  cga1210x7r104k631qt | 容值:100nF;精度:±10%;额定电压:630V;温度系数:X7R; | {"Supplier Part": "C22374890", "Manufacturer": "HRE(芯声)", "Manufacturer Part": "CGA1210X7R104K631QT", "Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb1 (type 3) ---
+
+================================================================================
+## PROJECT: 主拓扑\ACAC-boost .eprj
+--- DEVICES (22) ---
+  sheet-symbol_a4 |  | {}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  ground-gnd |  | {"Name": "GND"}
+  ss34_c727060 | 二极管配置:独立式;正向压降(Vf):550mV@3A;直流反向耐压(Vr):40V;平均整流电流(Io):3A; | {"Supplier Part": "C727060", "Manufacturer": "TWGMC(台湾迪嘉)", "Manufacturer Part": "SS34", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  kf7.62-2p | 隔板类型:两面;间距:7.62mm;结构:1x2P;安装方式:直针;引脚位置:边脚;排数:1;额定电流:24A;额定电压 | {"Supplier Part": "C707824", "Manufacturer": "KEFA(科发)", "Manufacturer Part": "KF7.62-2P", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  hdr-f_2.54_1x2p |  | {"Designator": "H?", "Supplier Part": "C49661"}
+  slt065125t101ktb | 电感值:100uH;精度:±10%;额定电流:-;饱和电流(Isat):-;类型:磁环电感;Q值:-; | {"Supplier Part": "C908342", "Manufacturer": "Sunltech(韩国顺磁)", "Manufacturer Part": "SLT065125T101KTB", "Designator": "U?", "Value": "100uH", "Name": "={Value}"}
+  pz254v-12-8p | 插针结构:2x4P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数: | {"Supplier Part": "C492421", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-8P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  xy2500v-f-3.5-3p | 连接器类型:板端/插座-闭口;结构:1x3P;间距:3.5mm;颜色:绿色;安装方式:直针;排数:1;每排PIN数:3; | {"Supplier Part": "C880555", "Manufacturer": "XINLAIYA(新莱亚)", "Manufacturer Part": "XY2500V-F-3.5-3P", "Designator": "CN?", "Name": "={Manufacturer Part}"}
+  fs55x225k251egg | 容值:2.2uF;精度:±10%;额定电压:250V;材质(温度系数):X7R; | {"Supplier Part": "C153032", "Manufacturer": "PSA(信昌电陶)", "Manufacturer Part": "FS55X225K251EGG", "Designator": "C?", "Value": "2.2uF", "Name": "={Value}"}
+  ewh2dm471m40ot | 容值:470uF;精度:±20%;额定电压:200V;纹波电流:-;等效串联电阻:-; | {"Supplier Part": "C160143", "Manufacturer": "AISHI(艾华集团)", "Manufacturer Part": "EWH2DM471M40OT", "Designator": "C?", "Value": "470uF", "Name": "={Value}"}
+  m3螺丝 |  | {"Designator": "SCREW?"}
+  grm43dr72j104kw01l | 容值:100nF;精度:±10%;额定电压:630V;材质(温度系数):X7R; | {"Supplier Part": "C23743", "Manufacturer": "muRata(村田)", "Manufacturer Part": "GRM43DR72J104KW01L", "Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  irf540npbf | 类型:N沟道;漏源电压(Vdss):100V;连续漏极电流(Id):33A;功率(Pd):130W;导通电阻(RDS(o | {"Supplier Part": "C2566", "Manufacturer": "Infineon(英飞凌)", "Manufacturer Part": "IRF540NPBF", "Designator": "Q?", "Name": "={Manufacturer Part}"}
+  cap_1206 |  | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  irf640_n |  | {"Designator": "Q?"}
+  fs43x106k500egg | 容值:10uF;精度:±10%;额定电压:50V;温度系数:X7R; | {"Supplier Part": "C1021609", "Manufacturer": "PSA(信昌电陶)", "Manufacturer Part": "FS43X106K500EGG", "Designator": "C?", "Value": "10uF", "Name": "={Value}"}
+  cc0805krx7r9bb104 | 容值:100nF;精度:±10%;额定电压:50V;材质(温度系数):X7R; | {"Supplier Part": "C49678", "Manufacturer": "YAGEO(国巨)", "Manufacturer Part": "CC0805KRX7R9BB104", "Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  cl21b104kcfnnne | 容值:100nF;精度:±10%;额定电压:100V;材质(温度系数):X7R; | {"Supplier Part": "C28233", "Manufacturer": "SAMSUNG(三星)", "Manufacturer Part": "CL21B104KCFNNNE", "Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  fs55x106k101ehg | 容值:10uF;精度:±10%;额定电压:100V;温度系数:X7R; | {"Supplier Part": "C153035", "Manufacturer": "PSA(信昌电陶)", "Manufacturer Part": "FS55X106K101EHG", "Designator": "C?", "Value": "10uF", "Name": "={Value}"}
+  grm31cc72a475ke11l | 容值:4.7uF;精度:±10%;额定电压:100V;材质(温度系数):X7S; | {"Supplier Part": "C237304", "Manufacturer": "muRata(村田)", "Manufacturer Part": "GRM31CC72A475KE11L", "Designator": "C?", "Value": "4.7uF", "Name": "={Value}"}
+  cl10b104kc8nnnc | 容值:100nF;精度:±10%;额定电压:100V;材质(温度系数):X7R; | {"Supplier Part": "C15725", "Manufacturer": "SAMSUNG(三星)", "Manufacturer Part": "CL10B104KC8NNNC", "Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb1 (type 3) ---
+
+================================================================================
+## PROJECT: 主拓扑\ACAC-boost（有地版）.eprj
+--- DEVICES (16) ---
+  drawing-symbol_a4 |  | {}
+  slt065125t101ktb | 电感值:100uH;精度:±10%;额定电流:-;饱和电流(Isat):-;类型:磁环电感;Q值:-; | {"Supplier Part": "C908342", "Manufacturer": "Sunltech(韩国顺磁)", "Manufacturer Part": "SLT065125T101KTB", "Designator": "U?", "Value": "100uH", "Name": "={Value}"}
+  kf7.62-2p | 隔板类型:两面;间距:7.62mm;结构:1x2P;安装方式:直针;引脚位置:边脚;排数:1;额定电流:24A;额定电压 | {"Supplier Part": "C707824", "Manufacturer": "KEFA(科发)", "Manufacturer Part": "KF7.62-2P", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  grm43dr72j104kw01l | 容值:100nF;精度:±10%;额定电压:630V;材质(温度系数):X7R; | {"Supplier Part": "C23743", "Manufacturer": "muRata(村田)", "Manufacturer Part": "GRM43DR72J104KW01L", "Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  ipp200n15n3g | 类型:N沟道;漏源电压(Vdss):150V;连续漏极电流(Id):50A;功率(Pd):150W;导通电阻(RDS(o | {"Supplier Part": "C76530", "Manufacturer": "Infineon(英飞凌)", "Manufacturer Part": "IPP200N15N3G", "Designator": "Q?", "Name": "={Manufacturer Part}"}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  ground-gnd |  | {"Name": "GND"}
+  ere1km331w25ot | 容值:330uF;精度:±20%;额定电压:100V;纹波电流:-;等效串联电阻:-; | {"Supplier Part": "C383057", "Manufacturer": "AISHI(艾华集团)", "Manufacturer Part": "ERE1KM331W25OT", "Designator": "C?", "Value": "330uF", "Name": "={Value}"}
+  ss34_c727060 | 二极管配置:独立式;正向压降(Vf):550mV@3A;直流反向耐压(Vr):40V;平均整流电流(Io):3A; | {"Supplier Part": "C727060", "Manufacturer": "TWGMC(台湾迪嘉)", "Manufacturer Part": "SS34", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  pz254v-12-8p | 插针结构:2x4P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数: | {"Supplier Part": "C492421", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-8P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  m3螺丝 |  | {"Designator": "SCREW?"}
+  cga8r4c0g2e104jt0y0n | 容值:100nF;精度:±5%;额定电压:250V;材质(温度系数):C0G; | {"Supplier Part": "C880714", "Manufacturer": "TDK", "Manufacturer Part": "CGA8R4C0G2E104JT0Y0N", "Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  fv43x104k102egg_c2894165 | 容值:100nF;精度:±10%;额定电压:1kV;温度系数:X7R; | {"Supplier Part": "C2894165", "Manufacturer": "PSA(信昌电陶)", "Manufacturer Part": "FV43X104K102EGG", "Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  fv55x104k202egg | 容值:100nF;精度:±10%;额定电压:2kV;温度系数:X7R; | {"Supplier Part": "C5290327", "Manufacturer": "PSA(信昌电陶)", "Manufacturer Part": "FV55X104K202EGG", "Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  c4532x7r1e226mt000n | 容值:22uF;精度:±20%;额定电压:25V;温度系数:X7R; | {"Supplier Part": "C76690", "Manufacturer": "TDK", "Manufacturer Part": "C4532X7R1E226MT000N", "Designator": "C?", "Value": "22uF", "Name": "={Value}"}
+  fs55x226k500ehg | 容值:22uF;精度:±10%;额定电压:50V;温度系数:X7R; | {"Supplier Part": "C784103", "Manufacturer": "PSA(信昌电陶)", "Manufacturer Part": "FS55X226K500EHG", "Designator": "C?", "Value": "22uF", "Name": "={Value}"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb1 (type 3) ---
+
+================================================================================
+## PROJECT: 主拓扑\ACAC-buckboost.eprj2
+--- DEVICES (22) ---
+  sheet-symbol_a4 |  | {}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  ground-gnd |  | {"Name": "GND"}
+  ss34_c727060 | 二极管配置:独立式;正向压降(Vf):550mV@3A;直流反向耐压(Vr):40V;平均整流电流(Io):3A; | {"Supplier Part": "C727060", "Manufacturer": "TWGMC(台湾迪嘉)", "Manufacturer Part": "SS34", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  kf7.62-2p | 隔板类型:两面;间距:7.62mm;结构:1x2P;安装方式:直针;引脚位置:边脚;排数:1;额定电流:24A;额定电压 | {"Supplier Part": "C707824", "Manufacturer": "KEFA(科发)", "Manufacturer Part": "KF7.62-2P", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  hdr-f_2.54_1x2p |  | {"Designator": "H?", "Supplier Part": "C49661"}
+  slt065125t101ktb | 电感值:100uH;精度:±10%;额定电流:-;饱和电流(Isat):-;类型:磁环电感;Q值:-; | {"Supplier Part": "C908342", "Manufacturer": "Sunltech(韩国顺磁)", "Manufacturer Part": "SLT065125T101KTB", "Designator": "U?", "Value": "100uH", "Name": "={Value}"}
+  pz254v-12-8p | 插针结构:2x4P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数: | {"Supplier Part": "C492421", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-8P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  xy2500v-f-3.5-3p | 连接器类型:板端/插座-闭口;结构:1x3P;间距:3.5mm;颜色:绿色;安装方式:直针;排数:1;每排PIN数:3; | {"Supplier Part": "C880555", "Manufacturer": "XINLAIYA(新莱亚)", "Manufacturer Part": "XY2500V-F-3.5-3P", "Designator": "CN?", "Name": "={Manufacturer Part}"}
+  fs55x225k251egg | 容值:2.2uF;精度:±10%;额定电压:250V;材质(温度系数):X7R; | {"Supplier Part": "C153032", "Manufacturer": "PSA(信昌电陶)", "Manufacturer Part": "FS55X225K251EGG", "Designator": "C?", "Value": "2.2uF", "Name": "={Value}"}
+  ewh2dm471m40ot | 容值:470uF;精度:±20%;额定电压:200V;纹波电流:-;等效串联电阻:-; | {"Supplier Part": "C160143", "Manufacturer": "AISHI(艾华集团)", "Manufacturer Part": "EWH2DM471M40OT", "Designator": "C?", "Value": "470uF", "Name": "={Value}"}
+  m3螺丝 |  | {"Designator": "SCREW?"}
+  grm43dr72j104kw01l | 容值:100nF;精度:±10%;额定电压:630V;材质(温度系数):X7R; | {"Supplier Part": "C23743", "Manufacturer": "muRata(村田)", "Manufacturer Part": "GRM43DR72J104KW01L", "Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  irf540npbf | 类型:N沟道;漏源电压(Vdss):100V;连续漏极电流(Id):33A;功率(Pd):130W;导通电阻(RDS(o | {"Supplier Part": "C2566", "Manufacturer": "Infineon(英飞凌)", "Manufacturer Part": "IRF540NPBF", "Designator": "Q?", "Name": "={Manufacturer Part}"}
+  cap_1206 |  | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  irf640_n |  | {"Designator": "Q?"}
+  kp475k2g2501 | 容值:4.7uF;精度:±10%;额定电压:400V;工作温度:-40℃~+100℃; | {"Supplier Part": "C3019079", "Manufacturer": "KYET(科雅)", "Manufacturer Part": "KP475K2G2501", "Designator": "C?", "Value": "4.7uF", "Name": "={Value}"}
+  ground-agnd |  | {"Name": "AGND"}
+  cc0603krx7r9bb103 | 容值:10nF;精度:±10%;额定电压:50V;材质(温度系数):X7R; | {"Supplier Part": "C100042", "Manufacturer": "YAGEO(国巨)", "Manufacturer Part": "CC0603KRX7R9BB103", "Designator": "C?", "Value": "10nF", "Name": "={Value}"}
+  cl21b103kbannnc | 容值:10nF;精度:±10%;额定电压:50V;材质(温度系数):X7R; | {"Supplier Part": "C1710", "Manufacturer": "SAMSUNG(三星)", "Manufacturer Part": "CL21B103KBANNNC", "Designator": "C?", "Value": "10nF", "Name": "={Value}"}
+  1206b103k102nt | 容值:10nF;精度:±10%;额定电压:1kV;温度系数:X7R; | {"Supplier Part": "C9194", "Manufacturer": "FH(风华)", "Manufacturer Part": "1206B103K102NT", "Designator": "C?", "Value": "10nF", "Name": "={Value}"}
+  cga1210x7r104k631qt | 容值:100nF;精度:±10%;额定电压:630V;温度系数:X7R; | {"Supplier Part": "C22374890", "Manufacturer": "HRE(芯声)", "Manufacturer Part": "CGA1210X7R104K631QT", "Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb1 (type 3) ---
+
+================================================================================
+## PROJECT: 主拓扑\AC_AC_BOOST（最优版）.eprj2
+--- DEVICES (13) ---
+  drawing-symbol_a4 |  | {}
+  slt065125t101ktb | 电感值:100uH;精度:±10%;额定电流:-;饱和电流(Isat):-;类型:磁环电感;Q值:-; | {"Supplier Part": "C908342", "Manufacturer": "Sunltech(韩国顺磁)", "Manufacturer Part": "SLT065125T101KTB", "Designator": "U?", "Value": "100uH", "Name": "={Value}"}
+  kf7.62-2p | 隔板类型:两面;间距:7.62mm;结构:1x2P;安装方式:直针;引脚位置:边脚;排数:1;额定电流:24A;额定电压 | {"Supplier Part": "C707824", "Manufacturer": "KEFA(科发)", "Manufacturer Part": "KF7.62-2P", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  grm43dr72j104kw01l | 容值:100nF;精度:±10%;额定电压:630V;材质(温度系数):X7R; | {"Supplier Part": "C23743", "Manufacturer": "muRata(村田)", "Manufacturer Part": "GRM43DR72J104KW01L", "Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  ipp200n15n3g | 类型:N沟道;漏源电压(Vdss):150V;连续漏极电流(Id):50A;功率(Pd):150W;导通电阻(RDS(o | {"Supplier Part": "C76530", "Manufacturer": "Infineon(英飞凌)", "Manufacturer Part": "IPP200N15N3G", "Designator": "Q?", "Name": "={Manufacturer Part}"}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  ground-gnd |  | {"Name": "GND"}
+  ere1km331w25ot | 容值:330uF;精度:±20%;额定电压:100V;纹波电流:-;等效串联电阻:-; | {"Supplier Part": "C383057", "Manufacturer": "AISHI(艾华集团)", "Manufacturer Part": "ERE1KM331W25OT", "Designator": "C?", "Value": "330uF", "Name": "={Value}"}
+  ss34_c727060 | 二极管配置:独立式;正向压降(Vf):550mV@3A;直流反向耐压(Vr):40V;平均整流电流(Io):3A; | {"Supplier Part": "C727060", "Manufacturer": "TWGMC(台湾迪嘉)", "Manufacturer Part": "SS34", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  pz254v-12-8p | 插针结构:2x4P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数: | {"Supplier Part": "C492421", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-8P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  m3螺丝 |  | {"Designator": "SCREW?"}
+  b1212s-1wr3 | B1212S-1WR3小体积,输出电压,9V，输出电流（mA）111，高效率的微小功率,定电压输入,隔离非稳压单路输出, | {"Supplier Part": "C3031174", "Manufacturer": "YLPTEC(易川)", "Manufacturer Part": "B1212S-1WR3", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  b1212s-1wr3_c7465190 | B1212S-1WR3型号是定电压输入,隔离非稳压单路输出的DC/DC模块电源产品；输入电压12Vdc，输出电压12Vd | {"Supplier Part": "C7465190", "Manufacturer": "EVISUN(易成)", "Manufacturer Part": "B1212S-1WR3", "Designator": "U?", "Name": "={Manufacturer Part}"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb1 (type 3) ---
+
+================================================================================
+## PROJECT: 主拓扑\BUCK-BOOST.eprj2
+--- DEVICES (31) ---
+  sheet-symbol_a4 |  | {}
+  pz254v-12-8p | 插针结构:2x4P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数: | {"Supplier Part": "C492421", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-8P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  ground-gnd |  | {"Name": "GND"}
+  kf7.62-2p | 隔板类型:两面;间距:7.62mm;结构:1x2P;安装方式:直针;引脚位置:边脚;排数:1;额定电流:24A;额定电压 | {"Supplier Part": "C707824", "Manufacturer": "KEFA(科发)", "Manufacturer Part": "KF7.62-2P", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  ere1km331w25ot | 容值:330uF;精度:±20%;额定电压:100V;纹波电流:-;等效串联电阻:-; | {"Supplier Part": "C383057", "Manufacturer": "AISHI(艾华集团)", "Manufacturer Part": "ERE1KM331W25OT", "Designator": "C?", "Value": "330uF", "Name": "={Value}"}
+  led_0805-r |  | {"Designator": "LED?"}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  ss56_c727066 | 二极管配置:独立式;正向压降(Vf):700mV@5A;直流反向耐压(Vr):60V;平均整流电流(Io):5A; | {"Supplier Part": "C727066", "Manufacturer": "TWGMC(台湾迪嘉)", "Manufacturer Part": "SS56", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  m2螺丝 |  | {"Designator": "SCREW?"}
+  l_0805 |  | {"Designator": "L？", "Value": "10uH", "Name": "={Value}"}
+  grm43dr72j104kw01l | 容值:100nF;精度:±10%;额定电压:630V;材质(温度系数):X7R; | {"Supplier Part": "C23743", "Manufacturer": "muRata(村田)", "Manufacturer Part": "GRM43DR72J104KW01L", "Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  kf7.62-4p | 隔板类型:两面;间距:7.62mm;结构:1x4P;安装方式:直针;引脚位置:边脚;排数:1;额定电流:24A;额定电压 | {"Supplier Part": "C707826", "Manufacturer": "KEFA(科发)", "Manufacturer Part": "KF7.62-4P", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  c5750x7t2e225kt000n | 容值:2.2uF;精度:±10%;额定电压:250V;材质(温度系数):X7T; | {"Supplier Part": "C435266", "Manufacturer": "TDK", "Manufacturer Part": "C5750X7T2E225KT000N", "Designator": "C?", "Value": "2.2uF", "Name": "={Value}"}
+  xy2500v-f-3.5-3p | 连接器类型:板端/插座-闭口;结构:1x3P;间距:3.5mm;颜色:绿色;安装方式:直针;排数:1;每排PIN数:3; | {"Supplier Part": "C880555", "Manufacturer": "XINLAIYA(新莱亚)", "Manufacturer Part": "XY2500V-F-3.5-3P", "Designator": "CN?", "Name": "={Manufacturer Part}"}
+  hdr-f_2.54_1x2p |  | {"Designator": "H?", "Supplier Part": "C49661"}
+  fs55x475k101egg | 容值:4.7uF;精度:±10%;额定电压:100V;材质(温度系数):X7R; | {"Supplier Part": "C153031", "Manufacturer": "PSA(信昌电陶)", "Manufacturer Part": "FS55X475K101EGG", "Designator": "C?", "Value": "4.7uF", "Name": "={Value}"}
+  ipp200n15n3g | 类型:N沟道;漏源电压(Vdss):150V;连续漏极电流(Id):50A;功率(Pd):150W;导通电阻(RDS(o | {"Supplier Part": "C76530", "Manufacturer": "Infineon(英飞凌)", "Manufacturer Part": "IPP200N15N3G", "Designator": "Q?", "Name": "={Manufacturer Part}"}
+  ss34_c727060 | 二极管配置:独立式;正向压降(Vf):550mV@3A;直流反向耐压(Vr):40V;平均整流电流(Io):3A; | {"Supplier Part": "C727060", "Manufacturer": "TWGMC(台湾迪嘉)", "Manufacturer Part": "SS34", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  slt065125t101ktb | 电感值:100uH;精度:±10%;额定电流:-;饱和电流(Isat):-;类型:磁环电感;Q值:-; | {"Supplier Part": "C908342", "Manufacturer": "Sunltech(韩国顺磁)", "Manufacturer Part": "SLT065125T101KTB", "Designator": "U?", "Value": "100uH", "Name": "={Value}"}
+  fs55x225k251egg | 容值:2.2uF;精度:±10%;额定电压:250V;材质(温度系数):X7R; | {"Supplier Part": "C153032", "Manufacturer": "PSA(信昌电陶)", "Manufacturer Part": "FS55X225K251EGG", "Designator": "C?", "Value": "2.2uF", "Name": "={Value}"}
+  ewh2dm471m40ot | 容值:470uF;精度:±20%;额定电压:200V;纹波电流:-;等效串联电阻:-; | {"Supplier Part": "C160143", "Manufacturer": "AISHI(艾华集团)", "Manufacturer Part": "EWH2DM471M40OT", "Designator": "C?", "Value": "470uF", "Name": "={Value}"}
+  m3螺丝 |  | {"Designator": "SCREW?"}
+  hdr-f_2.54_2x4 |  | {"Designator": "H?", "Supplier Part": "C92271"}
+  ss14_c727050 | 二极管配置:独立式;正向压降(Vf):550mV@1A;直流反向耐压(Vr):40V;平均整流电流(Io):1A; | {"Supplier Part": "C727050", "Manufacturer": "TWGMC(台湾迪嘉)", "Manufacturer Part": "SS14", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  hdr-f_2.54_1x5p |  | {"Designator": "H?", "Supplier Part": "C50950"}
+  cap_0805 |  | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  ams1117-3.3_c6186 | 输出类型:固定;最大输入电压:-;输出电压:3.3V;最大输出电流:1A;电源纹波抑制比(PSRR):72dB@(120 | {"Supplier Part": "C6186", "Manufacturer": "AMS", "Manufacturer Part": "AMS1117-3.3", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  ncd0805r1 | 灯头类型:-;发光颜色:红色;正向电压(VF):1.6V~2.6V;功率:65mW;正向电流:20mA;主波长:615n | {"Supplier Part": "C84256", "Manufacturer": "国星光电", "Manufacturer Part": "NCD0805R1", "Designator": "LED?", "Name": "={Manufacturer Part}"}
+  ss520_c2986111 | 正向压降(Vf):920mV@5A;直流反向耐压(Vr):200V;平均整流电流(Io):5A; | {"Supplier Part": "C2986111", "Manufacturer": "GOODWORK(固得沃克)", "Manufacturer Part": "SS520", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  ir2104strpbf-jsm | 驱动配置:高低侧;负载类型:MOSFET;峰值灌电流:600mA;峰值拉电流:300mA;电源电压:10V~20V; | {"Supplier Part": "C5804631", "Manufacturer": "JSMSEMI(杰盛微)", "Manufacturer Part": "IR2104STRPBF-JSM", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  152ec0400 | 容值:10uF;精度:±20%;额定电压:50V;纹波电流:54mA@100kHz;等效串联电阻:-; | {"Supplier Part": "C6718381", "Manufacturer": "KNSCHA(科尼盛)", "Manufacturer Part": "152EC0400", "Designator": "U?", "Value": "10uF", "Name": "={Value}"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb1 (type 3) ---
+
+================================================================================
+## PROJECT: 主拓扑\三相全桥.eprj2
+--- DEVICES (24) ---
+  sheet-symbol_a4 |  | {}
+  pz254v-12-8p | 插针结构:2x4P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数: | {"Supplier Part": "C492421", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-8P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  ground-gnd |  | {"Name": "GND"}
+  kf7.62-2p | 隔板类型:两面;间距:7.62mm;结构:1x2P;安装方式:直针;引脚位置:边脚;排数:1;额定电流:24A;额定电压 | {"Supplier Part": "C707824", "Manufacturer": "KEFA(科发)", "Manufacturer Part": "KF7.62-2P", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  ere1km331w25ot | 容值:330uF;精度:±20%;额定电压:100V;纹波电流:-;等效串联电阻:-; | {"Supplier Part": "C383057", "Manufacturer": "AISHI(艾华集团)", "Manufacturer Part": "ERE1KM331W25OT", "Designator": "C?", "Value": "330uF", "Name": "={Value}"}
+  grm43dr72j104kw01l | 容值:100nF;精度:±10%;额定电压:630V;材质(温度系数):X7R; | {"Supplier Part": "C23743", "Manufacturer": "muRata(村田)", "Manufacturer Part": "GRM43DR72J104KW01L", "Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  led_0805-r |  | {"Designator": "LED?"}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  irf540npbf | 类型:N沟道;漏源电压(Vdss):100V;连续漏极电流(Id):33A;功率(Pd):130W;导通电阻(RDS(o | {"Supplier Part": "C2566", "Manufacturer": "Infineon(英飞凌)", "Manufacturer Part": "IRF540NPBF", "Designator": "Q?", "Name": "={Manufacturer Part}"}
+  ss56_c727066 | 二极管配置:独立式;正向压降(Vf):700mV@5A;直流反向耐压(Vr):60V;平均整流电流(Io):5A; | {"Supplier Part": "C727066", "Manufacturer": "TWGMC(台湾迪嘉)", "Manufacturer Part": "SS56", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  cap_0805 |  | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  m2螺丝 |  | {"Designator": "SCREW?"}
+  l_0805 |  | {"Designator": "L？", "Value": "10uH", "Name": "={Value}"}
+  rvt330uf50v167rv085 | 容值:330uF;精度:±20%;额定电压:50V;纹波电流:170mA@120Hz;等效串联电阻:-; | {"Supplier Part": "C5155333", "Manufacturer": "KNSCHA(科尼盛)", "Manufacturer Part": "RVT330UF50V167RV085", "Designator": "U?", "Value": "330uF", "Name": "={Value}"}
+  kf7.62-4p | 隔板类型:两面;间距:7.62mm;结构:1x4P;安装方式:直针;引脚位置:边脚;排数:1;额定电流:24A;额定电压 | {"Supplier Part": "C707826", "Manufacturer": "KEFA(科发)", "Manufacturer Part": "KF7.62-4P", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  kf7.62-3p | 隔板类型:两面;间距:7.62mm;结构:1x3P;安装方式:直针;引脚位置:边脚;排数:1;额定电流:24A;额定电压 | {"Supplier Part": "C707825", "Manufacturer": "KEFA(科发)", "Manufacturer Part": "KF7.62-3P", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  电感线圈 |  | {"Designator": "U?"}
+  c5750x7t2e225kt000n | 容值:2.2uF;精度:±10%;额定电压:250V;材质(温度系数):X7T; | {"Supplier Part": "C435266", "Manufacturer": "TDK", "Manufacturer Part": "C5750X7T2E225KT000N", "Designator": "C?", "Value": "2.2uF", "Name": "={Value}"}
+  hdr-f_2.54_2x3 |  | {"Designator": "H?", "Supplier Part": "C92272"}
+  power-vcc |  | {}
+  db2erc-3.5-3p-gn | 连接器类型:板端/插座-闭口;结构:1x3P;间距:3.5mm;颜色:绿色;安装方式:弯针;排数:1;每排PIN数:3; | {"Supplier Part": "C430551", "Manufacturer": "DORABO(地博电气)", "Manufacturer Part": "DB2ERC-3.5-3P-GN", "Designator": "CN?", "Name": "={Manufacturer Part}"}
+  xy2500v-f-3.5-3p | 连接器类型:板端/插座-闭口;结构:1x3P;间距:3.5mm;颜色:绿色;安装方式:直针;排数:1;每排PIN数:3; | {"Supplier Part": "C880555", "Manufacturer": "XINLAIYA(新莱亚)", "Manufacturer Part": "XY2500V-F-3.5-3P", "Designator": "CN?", "Name": "={Manufacturer Part}"}
+  hdr-f_2.54_1x2p |  | {"Designator": "H?", "Supplier Part": "C49661"}
+  fs55x475k101egg | 容值:4.7uF;精度:±10%;额定电压:100V;材质(温度系数):X7R; | {"Supplier Part": "C153031", "Manufacturer": "PSA(信昌电陶)", "Manufacturer Part": "FS55X475K101EGG", "Designator": "C?", "Value": "4.7uF", "Name": "={Value}"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb1 (type 3) ---
+--- DOC: pcb2 (type 3) ---
+
+================================================================================
+## PROJECT: 主拓扑\单相全桥_2024-04-16_19-05-00(1).eprj2
+--- DEVICES (27) ---
+  sheet-symbol_a4 |  | {}
+  ipp200n15n3g | 类型:N沟道;漏源电压(Vdss):150V;连续漏极电流(Id):50A;功率(Pd):150W;导通电阻(RDS(o | {"Supplier Part": "C76530", "Manufacturer": "Infineon(英飞凌)", "Manufacturer Part": "IPP200N15N3G", "Designator": "Q?", "Name": "={Manufacturer Part}"}
+  ss34_c727060 | 二极管配置:独立式;正向压降(Vf):550mV@3A;直流反向耐压(Vr):40V;平均整流电流(Io):3A; | {"Supplier Part": "C727060", "Manufacturer": "TWGMC(台湾迪嘉)", "Manufacturer Part": "SS34", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  ground-gnd |  | {"Name": "GND"}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  pz254v-12-6p | 插针结构:2x3P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数: | {"Supplier Part": "C492420", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-6P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  pz254v-12-6p | 插针结构:2x3P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数: | {"Supplier Part": "C492420", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-6P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  kf7.62-2p | 隔板类型:两面;间距:7.62mm;结构:1x2P;安装方式:直针;引脚位置:边脚;排数:1;额定电流:24A;额定电压 | {"Supplier Part": "C707824", "Manufacturer": "KEFA(科发)", "Manufacturer Part": "KF7.62-2P", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  kf7.62-2p | 隔板类型:两面;间距:7.62mm;结构:1x2P;安装方式:直针;引脚位置:边脚;排数:1;额定电流:24A;额定电压 | {"Supplier Part": "C707824", "Manufacturer": "KEFA(科发)", "Manufacturer Part": "KF7.62-2P", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  ere1km331w25ot | 容值:330uF;精度:±20%;额定电压:100V;纹波电流:-;等效串联电阻:-; | {"Supplier Part": "C383057", "Manufacturer": "AISHI(艾华集团)", "Manufacturer Part": "ERE1KM331W25OT", "Designator": "C?", "Value": "330uF", "Name": "={Value}"}
+  ere1km331w25ot | 容值:330uF;精度:±20%;额定电压:100V;纹波电流:-;等效串联电阻:-; | {"Supplier Part": "C383057", "Manufacturer": "AISHI(艾华集团)", "Manufacturer Part": "ERE1KM331W25OT", "Designator": "C?", "Value": "330uF", "Name": "={Value}"}
+  hdr-f_2.54_1x2p |  | {"Designator": "H?", "Supplier Part": "C49661"}
+  hdr-f_2.54_1x2p |  | {"Designator": "H?", "Supplier Part": "C49661"}
+  cap_1206 |  | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  cap_1206 |  | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  slt065125t101ktb | 电感值:100uH;精度:±10%;额定电流:-;饱和电流(Isat):-;类型:磁环电感;Q值:-; | {"Supplier Part": "C908342", "Manufacturer": "Sunltech(韩国顺磁)", "Manufacturer Part": "SLT065125T101KTB", "Designator": "U?", "Value": "100uH", "Name": "={Value}"}
+  slt065125t101ktb | 电感值:100uH;精度:±10%;额定电流:-;饱和电流(Isat):-;类型:磁环电感;Q值:-; | {"Supplier Part": "C908342", "Manufacturer": "Sunltech(韩国顺磁)", "Manufacturer Part": "SLT065125T101KTB", "Designator": "U?", "Value": "100uH", "Name": "={Value}"}
+  led_0805-r |  | {"Designator": "LED?"}
+  led_0805-r |  | {"Designator": "LED?"}
+  grm43dr72j104kw01l | 容值:100nF;精度:±10%;额定电压:630V;材质(温度系数):X7R; | {"Supplier Part": "C23743", "Manufacturer": "muRata(村田)", "Manufacturer Part": "GRM43DR72J104KW01L", "Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  grm43dr72j104kw01l | 容值:100nF;精度:±10%;额定电压:630V;材质(温度系数):X7R; | {"Supplier Part": "C23743", "Manufacturer": "muRata(村田)", "Manufacturer Part": "GRM43DR72J104KW01L", "Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  pz254v-12-8p | 插针结构:2x4P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数: | {"Supplier Part": "C492421", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-8P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  res_1206 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  smd4532-075nf | 电极数:2;直流击穿电压:75V;精度:±30%;脉冲放电电流:3kA; | {"Supplier Part": "C9234", "Manufacturer": "RUILON(瑞隆源)", "Manufacturer Part": "SMD4532-075NF", "Designator": "TV?", "Name": "={Manufacturer Part}"}
+  m2螺丝 |  | {"Designator": "SCREW?"}
+  irf540npbf | 类型:N沟道;漏源电压(Vdss):100V;连续漏极电流(Id):33A;功率(Pd):130W;导通电阻(RDS(o | {"Supplier Part": "C2566", "Manufacturer": "Infineon(英飞凌)", "Manufacturer Part": "IRF540NPBF", "Designator": "Q?", "Name": "={Manufacturer Part}"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb1 (type 3) ---
+
+================================================================================
+## PROJECT: 主控板\2025电源TI底板.eprj
+--- DEVICES (35) ---
+  drawing-symbol_a4 |  | {}
+  ph2.54-01-16pzs | 插针结构:2x16P;间距:2.54mm;圆针/方针:方针;安装方式:直插;排数:双排;总PIN位数:32P;配合针长度 | {"Supplier Part": "C7501602", "Manufacturer": "XUNPU(讯普)", "Manufacturer Part": "PH2.54-01-16PZS", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  bwsma-ke-z001_c496549 | 连接器类型:板端;接口类型:内孔;端口数量:1;接口直径:-;接口长度/高度:-;频率-最大值:-;射频系列:SMA;阻 | {"Supplier Part": "C496549", "Manufacturer": "BAT WIRELESS(蝙蝠无线)", "Manufacturer Part": "BWSMA-KE-Z001", "Designator": "RF?", "Name": "={Manufacturer Part}"}
+  pz254v-11-02p | 排数:单排;总PIN位数:2P;间距:2.54mm;插针结构:1x2P;行距:-;安装类型:直插;圆针/方针:方针;额定 | {"Supplier Part": "C492401", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-11-02P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  ground-gnd |  | {"Name": "GND"}
+  ll4148_c9808 | 二极管配置:-;功率:500mW;直流反向耐压(Vr):75V;平均整流电流(Io):200mA;正向压降(Vf):1V | {"Supplier Part": "C9808", "Manufacturer": "ST(先科)", "Manufacturer Part": "LL4148", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  power-vcc |  | {}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  cap_0805 |  | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  ams1117-3.3_c6186 | 输出类型:固定;工作电压:-;输出电压:3.3V;输出电流:1A;电源纹波抑制比(PSRR):72dB@(120Hz); | {"Supplier Part": "C6186", "Manufacturer": "AMS", "Manufacturer Part": "AMS1117-3.3", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  led_0805-r |  | {"Designator": "LED?"}
+  xkb7070-z | 触点电流:100mA;额定电压 (AC):250V;额定电压 (DC):30V;绝缘电阻:100MΩ;安装方式:直插;自 | {"Supplier Part": "C318863", "Manufacturer": "XKB Connectivity(中国星坤)", "Manufacturer Part": "XKB7070-Z", "Designator": "SW?", "Name": "={Manufacturer Part}"}
+  间距2.54mm红色排母座1x10pin |  | {"Supplier Part": "C9900015504", "Manufacturer Part": "间距2.54mm红色排母座1x10pin", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  2.54-1*8 | 插针结构:1x8P;间距:2.54mm;排数:单排;总PIN位数:8P; | {"Supplier Part": "C5156616", "Manufacturer": "ZHOURI(洲日)", "Manufacturer Part": "2.54-1*8", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  fg-pz2.54-01-04p | 插针结构:1x4P;间距:2.54mm;圆针/方针:方针;排数:单排; | {"Supplier Part": "C42391438", "Manufacturer": "FG(富港)", "Manufacturer Part": "FG-PZ2.54-01-04P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  m3螺丝 |  | {"Designator": "SCREW?"}
+  fg-pz2.54-02-15p | 插针结构:2x15P;间距:2.54mm;圆针/方针:方针;排数:双排; | {"Supplier Part": "C25838655", "Manufacturer": "FG(富港)", "Manufacturer Part": "FG-PZ2.54-02-15P", "Designator": "CN?", "Name": "={Manufacturer Part}"}
+  2.54-2*8p针_c779499 | 圆针/方针:-;额定电流:-;额定电压:-;配合针长度:-;塑高:-;触头材质:-; | {"Supplier Part": "C779499", "Manufacturer": "BOOMELE(博穆精密)", "Manufacturer Part": "2.54-2*8P针", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  pz254v-12-20p-a40 | 排针2.54mm间距 直插 2x10位 直针外露4mm | {"Supplier Part": "C45384668", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-20P-A40", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  pz254v-12-24p-a40 | 排针2.54mm间距 直插 2x12位 直针外露4mm | {"Supplier Part": "C45384670", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-24P-A40", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  zx-xh2.54-2pzz | 插针结构:1x2P;间距:2.54mm;安装方式:直插;参考系列:XH;总PIN数:2P;排数:1;每排PIN数:2;行 | {"Supplier Part": "C7429632", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-XH2.54-2PZZ", "Designator": "CN?", "Name": "={Manufacturer Part}"}
+  0.96oled模块_4p |  | {"Designator": "OLED?"}
+  按键开关6*6*8 |  | {"Supplier Part": "C59982", "Manufacturer Part": "按键开关6*6*8", "Designator": "KEY?", "Name": "={Manufacturer Part}"}
+  zx-xh2.54-3pzz | 插针结构:1x3P;间距:2.54mm;安装方式:直插;参考系列:XH;总PIN数:3P;排数:1;每排PIN数:3;行 | {"Supplier Part": "C7429633", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-XH2.54-3PZZ", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  ss520_c2986111 | 正向压降(Vf):920mV@5A;直流反向耐压(Vr):200V;平均整流电流(Io):5A; | {"Supplier Part": "C2986111", "Manufacturer": "GOODWORK(固得沃克)", "Manufacturer Part": "SS520", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  hgc1206r5106k500nspj | 容值:10uF;精度:±10%;额定电压:50V;材质(温度系数):X5R; | {"Supplier Part": "C7432781", "Manufacturer": "Chinocera(华瓷)", "Manufacturer Part": "HGC1206R5106K500NSPJ", "Designator": "C?", "Value": "10uF", "Name": "={Value}"}
+  short-symbol |  | {}
+  xh2.54-5 |  | {"Supplier Part": "C9900010091", "Manufacturer Part": "XH2.54-5", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  ph2.54-01-10pzs | 插针结构:2x10P;间距:2.54mm;圆针/方针:方针;安装方式:直插;排数:双排;总PIN位数:20P;配合针长度 | {"Supplier Part": "C7501600", "Manufacturer": "XUNPU(讯普)", "Manufacturer Part": "PH2.54-01-10PZS", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  ph2.54-01-12pzs | 插针结构:2x12P;间距:2.54mm;圆针/方针:方针;安装方式:直插;排数:双排;总PIN位数:24P;配合针长度 | {"Supplier Part": "C7501601", "Manufacturer": "XUNPU(讯普)", "Manufacturer Part": "PH2.54-01-12PZS", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  ph2.54-01-04pzs | 插针结构:2x4P;间距:2.54mm;圆针/方针:方针;安装方式:直插;排数:双排;总PIN位数:8P;配合针长度:6 | {"Supplier Part": "C7501595", "Manufacturer": "XUNPU(讯普)", "Manufacturer Part": "PH2.54-01-04PZS", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  cga0805x5r106k250mt | 容值:10uF;精度:±10%;额定电压:25V;温度系数:X5R; | {"Supplier Part": "C6119887", "Manufacturer": "HRE(芯声)", "Manufacturer Part": "CGA0805X5R106K250MT", "Designator": "C?", "Value": "10uF", "Name": "={Value}"}
+  pz254-2-12-w-2.5-g1 | 插针结构:2x12P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装方式:弯插;排数:双排;总PIN位数 | {"Supplier Part": "C18198026", "Manufacturer": "HCTL(华灿天禄)", "Manufacturer Part": "PZ254-2-12-W-2.5-G1", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  pz254-2-04-w-2.5-g1 | 插针结构:2x4P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装方式:弯插;排数:双排;总PIN位数: | {"Supplier Part": "C18198018", "Manufacturer": "HCTL(华灿天禄)", "Manufacturer Part": "PZ254-2-04-W-2.5-G1", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  pz254v-12-6p | 插针结构:2x3P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数: | {"Supplier Part": "C492420", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-6P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb1 (type 3) ---
+
+================================================================================
+## PROJECT: 主控板\F103.eprj
+--- DEVICES (41) ---
+  sheet-symbol_a4 |  | {}
+  stm32f103c8t6 | CPU内核:ARM-M3;程序存储容量:64KB;RAM总容量:20KB;GPIO端口数量:37;工作电压范围:2V~3 | {"Supplier Part": "C8734", "Manufacturer": "ST(意法半导体)", "Manufacturer Part": "STM32F103C8T6", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  22pf |  | {"Designator": "C?", "Value": "20pF", "Name": "22pF"}
+  gnd |  | {"Name": "GND"}
+  8m |  | {"Designator": "X?", "Value": "8MHz", "Name": "8M"}
+  32.768k |  | {"Designator": "Y?", "Name": "32.768K"}
+  15p |  | {"Designator": "C?", "Name": "15P"}
+  stm32f103c8t6 |  | {"Designator": "U?", "Name": "STM32F103C8T6"}
+  3v3 |  | {"Name": "3V3"}
+  0r |  | {"Designator": "R?", "Name": "0R"}
+  1m |  | {"Designator": "R?", "Name": "1M"}
+  10k |  | {"Designator": "R?", "Name": "10K"}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  cap_0805 |  | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  tft |  | {"Designator": "J?", "Name": "TFT"}
+  ams1117-3.3_c6186 | 输出类型:固定;最大输入电压:-;输出电压:3.3V;最大输出电流:1A;电源纹波抑制比(PSRR):72dB@(120 | {"Supplier Part": "C6186", "Manufacturer": "AMS", "Manufacturer Part": "AMS1117-3.3", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  power-vcc |  | {}
+  ground-gnd |  | {"Name": "GND"}
+  power-5v | Power-5V | {}
+  led_0805-r |  | {"Designator": "LED?"}
+  按键开关6*6*8 |  | {"Supplier Part": "C59982", "Manufacturer Part": "按键开关6*6*8", "Designator": "KEY?", "Name": "={Manufacturer Part}"}
+  x308032768kgb2sc | 晶振类型:直插晶振;频率:32.768kHz;常温频差:±10ppm;外接负载电容:12.5pF;频率稳定度(全温):- | {"Supplier Part": "C52082", "Manufacturer": "YXC(扬兴晶振)", "Manufacturer Part": "X308032768KGB2SC", "Designator": "X?", "Value": "32.768kHz", "Name": "={Value}"}
+  x49sm8msd2sc | 晶振类型:贴片晶振;频率:8MHz;常温频差:±20ppm;外接负载电容:20pF;频率稳定度(全温):±30ppm; | {"Supplier Part": "C12674", "Manufacturer": "YXC(扬兴晶振)", "Manufacturer Part": "X49SM8MSD2SC", "Designator": "X?", "Value": "8MHz", "Name": "={Value}"}
+  zx-xh2.54-4pzz | 插针结构:1x4P;间距:2.54mm;安装方式:直插;参考系列:XH;总PIN数:4P;排数:1;每排PIN数:4;行 | {"Supplier Part": "C7429634", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-XH2.54-4PZZ", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  2.54-1*8p母环保 | 插孔结构:1x8P;间距:2.54mm;行距:-;安装类型:直插;排数:单排;总孔位数:8P;塑高:-;触头材质:-;触 | {"Supplier Part": "C27438", "Manufacturer": "BOOMELE(博穆精密)", "Manufacturer Part": "2.54-1*8P母环保", "Designator": "P?", "Name": "={Manufacturer Part}"}
+  m3螺丝 |  | {"Designator": "SCREW?"}
+  pz254v-11-04p | 插针结构:1x4P;间距:2.54mm;行距:-;圆针/方针:方针;安装类型:直插;排数:单排;总PIN位数:4P;额定 | {"Supplier Part": "C2691448", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-11-04P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  立创·esp32s3开发板 | 立创·ESP32S3开发板正面芯片面 | {"Designator": "U?"}
+  0.96oled模块_4p |  | {"Designator": "OLED?"}
+  zx-xh2.54-3pzz | 插针结构:1x3P;间距:2.54mm;安装方式:直插;参考系列:XH;总PIN数:3P;排数:1;每排PIN数:3;行 | {"Supplier Part": "C7429633", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-XH2.54-3PZZ", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  xkb7070-z | 触点电流:100mA;额定电压 (AC):250V;额定电压 (DC):30V;绝缘电阻:100MΩ;安装方式:直插;自 | {"Supplier Part": "C318863", "Manufacturer": "XKB Connectivity(中国星坤)", "Manufacturer Part": "XKB7070-Z", "Designator": "SW?", "Name": "={Manufacturer Part}"}
+  ss14_c2480 | 二极管配置:独立式;正向压降(Vf):550mV@1A;直流反向耐压(Vr):40V;平均整流电流(Io):1A; | {"Supplier Part": "C2480", "Manufacturer": "MDD", "Manufacturer Part": "SS14", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  xh2.54-5 |  | {"Supplier Part": "C9900010091", "Manufacturer Part": "XH2.54-5", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  pz254-2-03-z-8.5_c2894964 | 插针结构:2x3P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数: | {"Supplier Part": "C2894964", "Manufacturer": "HCTL(华灿天禄)", "Manufacturer Part": "PZ254-2-03-Z-8.5", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  hb-ph3-25415pb2gop | 插针结构:1x5P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:单排;总PIN位数: | {"Supplier Part": "C6332198", "Manufacturer": "HANBO(汉博)", "Manufacturer Part": "HB-PH3-25415PB2GOP", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  x49sd8msd2sc | 晶振类型:直插晶振;频率:8MHz;常温频差:±20ppm;外接负载电容:20pF;频率稳定度(全温):±30ppm; | {"Supplier Part": "C21263", "Manufacturer": "YXC(扬兴晶振)", "Manufacturer Part": "X49SD8MSD2SC", "Designator": "X?", "Value": "8MHz", "Name": "={Value}"}
+  pz254v-11-03p | 插针结构:1x3P;间距:2.54mm;行距:-;圆针/方针:方针;安装类型:直插;排数:单排;总PIN位数:3P;额定 | {"Supplier Part": "C2937625", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-11-03P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  bwsma-ke-z001_c496549 | 连接器类型:板端;接口类型:内孔;端口数量:1;接口直径:-;接口长度/高度:-;频率-最大值:-;射频系列:SMA;阻 | {"Supplier Part": "C496549", "Manufacturer": "BAT WIRELESS(蝙蝠无线)", "Manufacturer Part": "BWSMA-KE-Z001", "Designator": "RF?", "Name": "={Manufacturer Part}"}
+  pz254v-11-02p | 排数:单排;总PIN位数:2P;间距:2.54mm;插针结构:1x2P;行距:-;安装类型:直插;圆针/方针:方针;额定 | {"Supplier Part": "C492401", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-11-02P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  ll4148_c9808 | 二极管配置:-;功率:500mW;直流反向耐压(Vr):75V;平均整流电流(Io):200mA;正向压降(Vf):1V | {"Supplier Part": "C9808", "Manufacturer": "ST(先科)", "Manufacturer Part": "LL4148", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  pz254v-12-8p | 插针结构:2x4P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数: | {"Supplier Part": "C492421", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-8P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb1 (type 3) ---
+
+================================================================================
+## PROJECT: 主控板\F1底板.eprj
+--- DEVICES (42) ---
+  sheet-symbol_a4 |  | {}
+  stm32f103c8t6 | CPU内核:ARM-M3;程序存储容量:64KB;RAM总容量:20KB;GPIO端口数量:37;工作电压范围:2V~3 | {"Supplier Part": "C8734", "Manufacturer": "ST(意法半导体)", "Manufacturer Part": "STM32F103C8T6", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  22pf |  | {"Designator": "C?", "Value": "20pF", "Name": "22pF"}
+  gnd |  | {"Name": "GND"}
+  8m |  | {"Designator": "X?", "Value": "8MHz", "Name": "8M"}
+  32.768k |  | {"Designator": "Y?", "Name": "32.768K"}
+  15p |  | {"Designator": "C?", "Name": "15P"}
+  stm32f103c8t6 |  | {"Designator": "U?", "Name": "STM32F103C8T6"}
+  3v3 |  | {"Name": "3V3"}
+  0r |  | {"Designator": "R?", "Name": "0R"}
+  1m |  | {"Designator": "R?", "Name": "1M"}
+  10k |  | {"Designator": "R?", "Name": "10K"}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  cap_0805 |  | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  tft |  | {"Designator": "J?", "Name": "TFT"}
+  ams1117-3.3_c6186 | 输出类型:固定;最大输入电压:-;输出电压:3.3V;最大输出电流:1A;电源纹波抑制比(PSRR):72dB@(120 | {"Supplier Part": "C6186", "Manufacturer": "AMS", "Manufacturer Part": "AMS1117-3.3", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  power-vcc |  | {}
+  ground-gnd |  | {"Name": "GND"}
+  power-5v | Power-5V | {}
+  led_0805-r |  | {"Designator": "LED?"}
+  按键开关6*6*8 |  | {"Supplier Part": "C59982", "Manufacturer Part": "按键开关6*6*8", "Designator": "KEY?", "Name": "={Manufacturer Part}"}
+  x308032768kgb2sc | 晶振类型:直插晶振;频率:32.768kHz;常温频差:±10ppm;外接负载电容:12.5pF;频率稳定度(全温):- | {"Supplier Part": "C52082", "Manufacturer": "YXC(扬兴晶振)", "Manufacturer Part": "X308032768KGB2SC", "Designator": "X?", "Value": "32.768kHz", "Name": "={Value}"}
+  x49sm8msd2sc | 晶振类型:贴片晶振;频率:8MHz;常温频差:±20ppm;外接负载电容:20pF;频率稳定度(全温):±30ppm; | {"Supplier Part": "C12674", "Manufacturer": "YXC(扬兴晶振)", "Manufacturer Part": "X49SM8MSD2SC", "Designator": "X?", "Value": "8MHz", "Name": "={Value}"}
+  zx-xh2.54-4pzz | 插针结构:1x4P;间距:2.54mm;安装方式:直插;参考系列:XH;总PIN数:4P;排数:1;每排PIN数:4;行 | {"Supplier Part": "C7429634", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-XH2.54-4PZZ", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  2.54-1*8p母环保 | 插孔结构:1x8P;间距:2.54mm;行距:-;安装类型:直插;排数:单排;总孔位数:8P;塑高:-;触头材质:-;触 | {"Supplier Part": "C27438", "Manufacturer": "BOOMELE(博穆精密)", "Manufacturer Part": "2.54-1*8P母环保", "Designator": "P?", "Name": "={Manufacturer Part}"}
+  m3螺丝 |  | {"Designator": "SCREW?"}
+  pz254v-11-04p | 插针结构:1x4P;间距:2.54mm;行距:-;圆针/方针:方针;安装类型:直插;排数:单排;总PIN位数:4P;额定 | {"Supplier Part": "C2691448", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-11-04P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  立创·esp32s3开发板 | 立创·ESP32S3开发板正面芯片面 | {"Designator": "U?"}
+  0.96oled模块_4p |  | {"Designator": "OLED?"}
+  zx-xh2.54-3pzz | 插针结构:1x3P;间距:2.54mm;安装方式:直插;参考系列:XH;总PIN数:3P;排数:1;每排PIN数:3;行 | {"Supplier Part": "C7429633", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-XH2.54-3PZZ", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  xkb7070-z | 触点电流:100mA;额定电压 (AC):250V;额定电压 (DC):30V;绝缘电阻:100MΩ;安装方式:直插;自 | {"Supplier Part": "C318863", "Manufacturer": "XKB Connectivity(中国星坤)", "Manufacturer Part": "XKB7070-Z", "Designator": "SW?", "Name": "={Manufacturer Part}"}
+  ss14_c2480 | 二极管配置:独立式;正向压降(Vf):550mV@1A;直流反向耐压(Vr):40V;平均整流电流(Io):1A; | {"Supplier Part": "C2480", "Manufacturer": "MDD", "Manufacturer Part": "SS14", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  xh2.54-5 |  | {"Supplier Part": "C9900010091", "Manufacturer Part": "XH2.54-5", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  pz254-2-03-z-8.5_c2894964 | 插针结构:2x3P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数: | {"Supplier Part": "C2894964", "Manufacturer": "HCTL(华灿天禄)", "Manufacturer Part": "PZ254-2-03-Z-8.5", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  hb-ph3-25415pb2gop | 插针结构:1x5P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:单排;总PIN位数: | {"Supplier Part": "C6332198", "Manufacturer": "HANBO(汉博)", "Manufacturer Part": "HB-PH3-25415PB2GOP", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  x49sd8msd2sc | 晶振类型:直插晶振;频率:8MHz;常温频差:±20ppm;外接负载电容:20pF;频率稳定度(全温):±30ppm; | {"Supplier Part": "C21263", "Manufacturer": "YXC(扬兴晶振)", "Manufacturer Part": "X49SD8MSD2SC", "Designator": "X?", "Value": "8MHz", "Name": "={Value}"}
+  pz254v-11-03p | 插针结构:1x3P;间距:2.54mm;行距:-;圆针/方针:方针;安装类型:直插;排数:单排;总PIN位数:3P;额定 | {"Supplier Part": "C2937625", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-11-03P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  bwsma-ke-z001_c496549 | 连接器类型:板端;接口类型:内孔;端口数量:1;接口直径:-;接口长度/高度:-;频率-最大值:-;射频系列:SMA;阻 | {"Supplier Part": "C496549", "Manufacturer": "BAT WIRELESS(蝙蝠无线)", "Manufacturer Part": "BWSMA-KE-Z001", "Designator": "RF?", "Name": "={Manufacturer Part}"}
+  pz254v-11-02p | 排数:单排;总PIN位数:2P;间距:2.54mm;插针结构:1x2P;行距:-;安装类型:直插;圆针/方针:方针;额定 | {"Supplier Part": "C492401", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-11-02P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  ll4148_c9808 | 二极管配置:-;功率:500mW;直流反向耐压(Vr):75V;平均整流电流(Io):200mA;正向压降(Vf):1V | {"Supplier Part": "C9808", "Manufacturer": "ST(先科)", "Manufacturer Part": "LL4148", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  pz254v-12-8p | 插针结构:2x4P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数: | {"Supplier Part": "C492421", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-8P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  pz254-2-14-z-8.5 | 插针结构:2x14P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装方式:直插;排数:双排;总PIN位数 | {"Supplier Part": "C2894975", "Manufacturer": "HCTL(华灿天禄)", "Manufacturer Part": "PZ254-2-14-Z-8.5", "Designator": "H?", "Name": "={Manufacturer Part}"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb1 (type 3) ---
+
+================================================================================
+## PROJECT: 主控板\F1系统板.eprj
+--- DEVICES (22) ---
+  drawing-symbol_a4 |  | {}
+  3v3 |  | {"Name": "3V3"}
+  gnd |  | {"Name": "GND"}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  cap_0805 |  | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  x308032768kgb2sc | 晶振类型:直插晶振;频率:32.768kHz;常温频差:±10ppm;外接负载电容:12.5pF;频率稳定度(全温):- | {"Supplier Part": "C52082", "Manufacturer": "YXC(扬兴晶振)", "Manufacturer Part": "X308032768KGB2SC", "Designator": "X?", "Value": "32.768kHz", "Name": "={Value}"}
+  x49sd8msd2sc | 晶振类型:直插晶振;频率:8MHz;常温频差:±20ppm;外接负载电容:20pF;频率稳定度(全温):±30ppm; | {"Supplier Part": "C21263", "Manufacturer": "YXC(扬兴晶振)", "Manufacturer Part": "X49SD8MSD2SC", "Designator": "X?", "Value": "8MHz", "Name": "={Value}"}
+  stm32f103c8t6 | CPU内核:ARM-M3;程序存储容量:64KB;RAM总容量:20KB;GPIO端口数量:37;工作电压范围:2V~3 | {"Supplier Part": "C8734", "Manufacturer": "ST(意法半导体)", "Manufacturer Part": "STM32F103C8T6", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  ground-gnd |  | {"Name": "GND"}
+  ams1117-3.3_c6186 | 输出类型:固定;最大输入电压:-;输出电压:3.3V;最大输出电流:1A;电源纹波抑制比(PSRR):72dB@(120 | {"Supplier Part": "C6186", "Manufacturer": "AMS", "Manufacturer Part": "AMS1117-3.3", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  power-5v | Power-5V | {}
+  power-vcc |  | {}
+  按键开关6*6*8 |  | {"Supplier Part": "C59982", "Manufacturer Part": "按键开关6*6*8", "Designator": "KEY?", "Name": "={Manufacturer Part}"}
+  zx-xh2.54-4pzz | 插针结构:1x4P;间距:2.54mm;安装方式:直插;参考系列:XH;总PIN数:4P;排数:1;每排PIN数:4;行 | {"Supplier Part": "C7429634", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-XH2.54-4PZZ", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  led_0805-r |  | {"Designator": "LED?"}
+  zx-xh2.54-2pzz | 插针结构:1x2P;间距:2.5mm;安装方式:直插;参考系列:XH;总PIN数:2P;排数:1;每排PIN数:2;行距 | {"Supplier Part": "C7429632", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-XH2.54-2PZZ", "Designator": "CN?", "Name": "={Manufacturer Part}"}
+  cl21a106kaynnne_c15850 | 容值:10uF;精度:±10%;额定电压:25V;材质(温度系数):X5R; | {"Supplier Part": "C15850", "Manufacturer": "SAMSUNG(三星)", "Manufacturer Part": "CL21A106KAYNNNE", "Designator": "C?", "Value": "10uF", "Name": "={Value}"}
+  pz254-2-14-z-8.5 | 插针结构:2x14P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装方式:直插;排数:双排;总PIN位数 | {"Supplier Part": "C2894975", "Manufacturer": "HCTL(华灿天禄)", "Manufacturer Part": "PZ254-2-14-Z-8.5", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  pz254-2-11-s | 插针结构:2x11P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装方式:立贴;排数:双排;总PIN位数 | {"Supplier Part": "C3294469", "Manufacturer": "HCTL(华灿天禄)", "Manufacturer Part": "PZ254-2-11-S", "Designator": "HDR?", "Name": "={Manufacturer Part}"}
+  a2541hwv-2x11p_c5340510 | 插孔结构:2x11P;间距:2.54mm;行距:2.54mm;圆孔/方孔:方孔;安装方式:直插;排数:双排;总孔位数:2 | {"Supplier Part": "C5340510", "Manufacturer": "CJT(长江连接器)", "Manufacturer Part": "A2541HWV-2x11P", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  pz254-2-11-z-8.5 | 插针结构:2x11P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装方式:直插;排数:双排;总PIN位数 | {"Supplier Part": "C2894972", "Manufacturer": "HCTL(华灿天禄)", "Manufacturer Part": "PZ254-2-11-Z-8.5", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  pz254v-11-03p | 插针结构:1x3P;间距:2.54mm;行距:-;圆针/方针:方针;安装类型:直插;排数:单排;总PIN位数:3P;额定 | {"Supplier Part": "C2937625", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-11-03P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb1 (type 3) ---
+
+================================================================================
+## PROJECT: 主控板\F4最小系统板.eprj
+--- DEVICES (23) ---
+  drawing-symbol_a4 |  | {}
+  ground-gnd |  | {"Name": "GND"}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  cap_0805 |  | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  x49sd8msd2sc | 晶振类型:直插晶振;频率:8MHz;常温频差:±20ppm;外接负载电容:20pF;频率稳定度(全温):±30ppm; | {"Supplier Part": "C21263", "Manufacturer": "YXC(扬兴晶振)", "Manufacturer Part": "X49SD8MSD2SC", "Designator": "X?", "Value": "8MHz", "Name": "={Value}"}
+  power-5v | Power-5V | {}
+  short-symbol |  | {}
+  x308032768kgb2sc | 晶振类型:直插晶振;频率:32.768kHz;常温频差:±10ppm;外接负载电容:12.5pF;频率稳定度(全温):- | {"Supplier Part": "C52082", "Manufacturer": "YXC(扬兴晶振)", "Manufacturer Part": "X308032768KGB2SC", "Designator": "X?", "Value": "32.768kHz", "Name": "={Value}"}
+  stm32f407vgt6 | CPU内核:CM4;程序存储容量:1MB;RAM总容量:192KB;GPIO端口数量:82;工作电压范围:1.8V~3. | {"Supplier Part": "C12345", "Manufacturer": "ST(意法半导体)", "Manufacturer Part": "STM32F407VGT6", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  w25q64jvssiq_c83140 | 64M-bit/8M-byte FLASH芯片,SPI接口 133MHz(266/532MHz Dual/Quad-SP | {"Supplier Part": "C83140", "Manufacturer": "WINBOND(华邦)", "Manufacturer Part": "W25Q64JVSSIQ", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  zx-xh2.54-4pzz | 插针结构:1x4P;间距:2.54mm;安装方式:直插;参考系列:XH;总PIN数:4P;排数:1;每排PIN数:4;行 | {"Supplier Part": "C7429634", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-XH2.54-4PZZ", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  2.54-1*3p针 | 插针结构:1x3P;间距:2.54mm;行距:-;圆针/方针:方针;安装类型:直插;排数:单排;总PIN位数:3P;额定 | {"Supplier Part": "C49257", "Manufacturer": "BOOMELE(博穆精密)", "Manufacturer Part": "2.54-1*3P针", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  led_0805-r |  | {"Designator": "LED?"}
+  power-vcc |  | {}
+  2.54-1*40p直针 | 插针结构:1x40P;间距:2.54mm;行距:-;圆针/方针:方针;安装类型:直插;排数:单排;总PIN位数:40P; | {"Supplier Part": "C2337", "Manufacturer": "BOOMELE(博穆精密)", "Manufacturer Part": "2.54-1*40P直针", "Designator": "P?", "Name": "={Manufacturer Part}"}
+  bx-pz2.54-2-25pzz | 插针结构:2x25P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数 | {"Supplier Part": "C18078222", "Manufacturer": "Bossie(博锡)", "Manufacturer Part": "BX-PZ2.54-2-25PZZ", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  m2螺丝 |  | {"Designator": "SCREW?"}
+  ams1117-3.3_c6186 | 输出类型:固定;最大输入电压:-;输出电压:3.3V;最大输出电流:1A;电源纹波抑制比(PSRR):72dB@(120 | {"Supplier Part": "C6186", "Manufacturer": "AMS", "Manufacturer Part": "AMS1117-3.3", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  x5521fv-2x23-c70d30-1000 | 插孔结构:2x23P;间距:2.54mm;行距:2.54mm;圆孔/方孔:圆孔;安装类型:直插;排数:双排;总孔位数:4 | {"Supplier Part": "C2682210", "Manufacturer": "XKB Connectivity(中国星坤)", "Manufacturer Part": "X5521FV-2x23-C70D30-1000", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  zx-xh2.54-2pzz | 插针结构:1x2P;间距:2.54mm;安装方式:直插;参考系列:XH;总PIN数:2P;排数:1;每排PIN数:2;行 | {"Supplier Part": "C7429632", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-XH2.54-2PZZ", "Designator": "CN?", "Name": "={Manufacturer Part}"}
+  zx-pz2.54-2-5pzz | 插针结构:2x5P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数: | {"Supplier Part": "C7501276", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-PZ2.54-2-5PZZ", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  按键开关6*6*8 |  | {"Supplier Part": "C59982", "Manufacturer Part": "按键开关6*6*8", "Designator": "KEY?", "Name": "={Manufacturer Part}"}
+  hgc1206r5106k500nspj | 容值:10uF;精度:±10%;额定电压:50V;材质(温度系数):X5R; | {"Supplier Part": "C7432781", "Manufacturer": "Chinocera(华瓷)", "Manufacturer Part": "HGC1206R5106K500NSPJ", "Designator": "C?", "Value": "10uF", "Name": "={Value}"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb1 (type 3) ---
+
+================================================================================
+## PROJECT: 主控板\F4电源底板.eprj
+--- DEVICES (54) ---
+  sheet-symbol_a4 |  | {}
+  stm32f407zgt6 | CPU内核:CM4;程序存储容量:1MB;RAM总容量:192KB;GPIO端口数量:114;工作电压范围:1.8V~3 | {"Supplier Part": "C19156", "Manufacturer": "ST(意法半导体)", "Manufacturer Part": "STM32F407ZGT6", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  power-5v | Power-5V | {}
+  ground-gnd |  | {"Name": "GND"}
+  cap_0805 |  | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  led_0805-r |  | {"Designator": "LED?"}
+  zx-xh2.54-3pzz | 插针结构:1x3P;间距:2.54mm;安装方式:直插;参考系列:XH;总PIN数:3P;排数:1;每排PIN数:3;行 | {"Supplier Part": "C7429633", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-XH2.54-3PZZ", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  xkb7070-z | 触点电流:100mA;额定电压 (AC):250V;额定电压 (DC):30V;绝缘电阻:100MΩ;安装方式:直插;自 | {"Supplier Part": "C318863", "Manufacturer": "XKB Connectivity(中国星坤)", "Manufacturer Part": "XKB7070-Z", "Designator": "SW?", "Name": "={Manufacturer Part}"}
+  power-vcc |  | {}
+  ss14_c2480 | 二极管配置:独立式;正向压降(Vf):550mV@1A;直流反向耐压(Vr):40V;平均整流电流(Io):1A; | {"Supplier Part": "C2480", "Manufacturer": "MDD", "Manufacturer Part": "SS14", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  按键开关6*6*8 |  | {"Supplier Part": "C59982", "Manufacturer Part": "按键开关6*6*8", "Designator": "KEY?", "Name": "={Manufacturer Part}"}
+  立创·esp32s3开发板 | 立创·ESP32S3开发板正面芯片面 | {"Designator": "U?"}
+  bwsma-ke-z001_c496549 | 连接器类型:板端;接口类型:内孔;端口数量:1;接口直径:-;接口长度/高度:-;频率-最大值:-;射频系列:SMA;阻 | {"Supplier Part": "C496549", "Manufacturer": "BAT WIRELESS(蝙蝠无线)", "Manufacturer Part": "BWSMA-KE-Z001", "Designator": "RF?", "Name": "={Manufacturer Part}"}
+  pz254v-11-02p | 排数:单排;总PIN位数:2P;间距:2.54mm;插针结构:1x2P;行距:-;安装类型:直插;圆针/方针:方针;额定 | {"Supplier Part": "C492401", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-11-02P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  ll4148_c9808 | 二极管配置:-;功率:500mW;直流反向耐压(Vr):75V;平均整流电流(Io):200mA;正向压降(Vf):1V | {"Supplier Part": "C9808", "Manufacturer": "ST(先科)", "Manufacturer Part": "LL4148", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  pz254v-12-6p | 插针结构:2x3P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数: | {"Supplier Part": "C492420", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-6P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  m3螺丝 |  | {"Designator": "SCREW?"}
+  xh2.54-5 |  | {"Supplier Part": "C9900010091", "Manufacturer Part": "XH2.54-5", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  ams1117-3.3_c6186 | 输出类型:固定;最大输入电压:-;输出电压:3.3V;最大输出电流:1A;电源纹波抑制比(PSRR):72dB@(120 | {"Supplier Part": "C6186", "Manufacturer": "AMS", "Manufacturer Part": "AMS1117-3.3", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  pz254-2-03-z-8.5_c2894964 | 插针结构:2x3P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数: | {"Supplier Part": "C2894964", "Manufacturer": "HCTL(华灿天禄)", "Manufacturer Part": "PZ254-2-03-Z-8.5", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  2.54-1*3p针 | 插针结构:1x3P;间距:2.54mm;行距:-;圆针/方针:方针;安装类型:直插;排数:单排;总PIN位数:3P;额定 | {"Supplier Part": "C49257", "Manufacturer": "BOOMELE(博穆精密)", "Manufacturer Part": "2.54-1*3P针", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  short-symbol |  | {}
+  2.54-1*8p母环保 | 插孔结构:1x8P;间距:2.54mm;行距:-;安装类型:直插;排数:单排;总孔位数:8P;塑高:-;触头材质:-;触 | {"Supplier Part": "C27438", "Manufacturer": "BOOMELE(博穆精密)", "Manufacturer Part": "2.54-1*8P母环保", "Designator": "P?", "Name": "={Manufacturer Part}"}
+  ss520_c2986111 | 正向压降(Vf):920mV@5A;直流反向耐压(Vr):200V;平均整流电流(Io):5A; | {"Supplier Part": "C2986111", "Manufacturer": "GOODWORK(固得沃克)", "Manufacturer Part": "SS520", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  x49sm8msd2sc | 晶振类型:贴片晶振;频率:8MHz;常温频差:±20ppm;外接负载电容:20pF;频率稳定度(全温):±30ppm; | {"Supplier Part": "C12674", "Manufacturer": "YXC(扬兴晶振)", "Manufacturer Part": "X49SM8MSD2SC", "Designator": "X?", "Value": "8MHz", "Name": "={Value}"}
+  zx-xh2.54-2pzz | 插针结构:1x2P;间距:2.54mm;安装方式:直插;参考系列:XH;总PIN数:2P;排数:1;每排PIN数:2;行 | {"Supplier Part": "C7429632", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-XH2.54-2PZZ", "Designator": "CN?", "Name": "={Manufacturer Part}"}
+  x308032768kgb2sc | 晶振类型:直插晶振;频率:32.768kHz;常温频差:±10ppm;外接负载电容:12.5pF;频率稳定度(全温):- | {"Supplier Part": "C52082", "Manufacturer": "YXC(扬兴晶振)", "Manufacturer Part": "X308032768KGB2SC", "Designator": "X?", "Value": "32.768kHz", "Name": "={Value}"}
+  x49sd8msd2sc | 晶振类型:直插晶振;频率:8MHz;常温频差:±20ppm;外接负载电容:20pF;频率稳定度(全温):±30ppm; | {"Supplier Part": "C21263", "Manufacturer": "YXC(扬兴晶振)", "Manufacturer Part": "X49SD8MSD2SC", "Designator": "X?", "Value": "8MHz", "Name": "={Value}"}
+  stm32f407vgt6 | CPU内核:CM4;程序存储容量:1MB;RAM总容量:192KB;GPIO端口数量:82;工作电压范围:1.8V~3. | {"Supplier Part": "C12345", "Manufacturer": "ST(意法半导体)", "Manufacturer Part": "STM32F407VGT6", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  zx-xh2.54-4pzz | 插针结构:1x4P;间距:2.54mm;安装方式:直插;参考系列:XH;总PIN数:4P;排数:1;每排PIN数:4;行 | {"Supplier Part": "C7429634", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-XH2.54-4PZZ", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  w25q64jvssiq_c83140 | 64M-bit/8M-byte FLASH芯片,SPI接口 133MHz(266/532MHz Dual/Quad-SP | {"Supplier Part": "C83140", "Manufacturer": "WINBOND(华邦)", "Manufacturer Part": "W25Q64JVSSIQ", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  w25q64jvssiq |  | {"Supplier Part": "C179171", "Manufacturer": "WINBOND(华邦)", "Manufacturer Part": "W25Q64JVSSIQ", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  w25q64jwssiq |  | {"Supplier Part": "C2985658", "Manufacturer": "WINBOND(华邦)", "Manufacturer Part": "W25Q64JWSSIQ", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  0.96oled模块_4p |  | {"Designator": "OLED?"}
+  xh-4aw | 插针结构:1x4P;间距:2.54mm;安装方式:弯插;参考系列:XH;总PIN数:4P;排数:1;每排PIN数:4;行 | {"Supplier Part": "C2908613", "Manufacturer": "HCTL(华灿天禄)", "Manufacturer Part": "XH-4AW", "Designator": "CN?", "Name": "={Manufacturer Part}"}
+  hdmi-001 19p插板针贴片 | 连接器类型:HDMI;公母:母;总PIN位数:19;排数:-;安装方式:卧贴;额定电流:-;工作温度范围:-; | {"Supplier Part": "C138388", "Manufacturer": "BOOMELE(博穆精密)", "Manufacturer Part": "HDMI-001 19P插板针贴片", "Designator": "AUDIO?", "Name": "={Manufacturer Part}"}
+  hc-pm254-8.5h-2x23pz | 插孔结构:2x23P;间距:2.54mm;行距:2.54mm;圆孔/方孔:方孔;安装方式:直插;排数:双排;总孔位数:4 | {"Supplier Part": "C27985238", "Manufacturer": "HC(虹成电子)", "Manufacturer Part": "HC-PM254-8.5H-2x23PZ", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  x5521fv-2x23-c70d30-1000 | 插孔结构:2x23P;间距:2.54mm;行距:2.54mm;圆孔/方孔:圆孔;安装类型:直插;排数:双排;总孔位数:4 | {"Supplier Part": "C2682210", "Manufacturer": "XKB Connectivity(中国星坤)", "Manufacturer Part": "X5521FV-2x23-C70D30-1000", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  x6521wv-2x36h-c60d30 | 插针结构:2x36P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;排数:双排;总PIN位数:72P;额定电 | {"Supplier Part": "C2883970", "Manufacturer": "XKB Connection(中国星坤)", "Manufacturer Part": "X6521WV-2x36H-C60D30", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  x5521wv-2x18-c46d46-1220 | 插针结构:2x18P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;排数:双排;总PIN位数:36P;额定电 | {"Supplier Part": "C2764590", "Manufacturer": "XKB Connection(中国星坤)", "Manufacturer Part": "X5521WV-2X18-C46D46-1220", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  hc-pz254-11.5l-2x9pz | 插针结构:2x9P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装方式:直插;排数:双排;总PIN位数: | {"Supplier Part": "C41375950", "Manufacturer": "HC(虹成电子)", "Manufacturer Part": "HC-PZ254-11.5L-2x9PZ", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  pz254v-12-24p | 插针结构:2x12P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装方式:直插;排数:双排;总PIN位数 | {"Supplier Part": "C492429", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-24P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  pz254v-12-12p | 插针结构:2x6P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装方式:直插;排数:双排;总PIN位数: | {"Supplier Part": "C492423", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-12P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  pz254-2-11-z-8.5 | 插针结构:2x11P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装方式:直插;排数:双排;总PIN位数 | {"Supplier Part": "C2894972", "Manufacturer": "HCTL(华灿天禄)", "Manufacturer Part": "PZ254-2-11-Z-8.5", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  pz254v-12-14p | 插针结构:2x7P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装方式:直插;排数:双排;总PIN位数: | {"Supplier Part": "C492424", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-14P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  x6521wv-2x12h-c60d30 | 插针结构:2x12P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;排数:双排;总PIN位数:24P;额定电 | {"Supplier Part": "C725884", "Manufacturer": "XKB Connection(中国星坤)", "Manufacturer Part": "X6521WV-2x12H-C60D30", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  pz254-2-13-z-8.5 | 插针结构:2x13P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装方式:直插;排数:双排;总PIN位数 | {"Supplier Part": "C2894974", "Manufacturer": "HCTL(华灿天禄)", "Manufacturer Part": "PZ254-2-13-Z-8.5", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  pz254v-12-16p | 插针结构:2x8P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装方式:直插;排数:双排;总PIN位数: | {"Supplier Part": "C492425", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-16P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  hgc1206r5106k500nspj | 容值:10uF;精度:±10%;额定电压:50V;材质(温度系数):X5R; | {"Supplier Part": "C7432781", "Manufacturer": "Chinocera(华瓷)", "Manufacturer Part": "HGC1206R5106K500NSPJ", "Designator": "C?", "Value": "10uF", "Name": "={Value}"}
+  pz254-2-13-w-2.5-g1 | 插针结构:2x13P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装方式:弯插;排数:双排;总PIN位数 | {"Supplier Part": "C18198027", "Manufacturer": "HCTL(华灿天禄)", "Manufacturer Part": "PZ254-2-13-W-2.5-G1", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  pz254r-11-02p | 插针结构:1x2P;间距:2.54mm;行距:-;圆针/方针:方针;安装方式:弯插;排数:单排;总PIN位数:2P;额定 | {"Supplier Part": "C492410", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254R-11-02P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  x6522wr-2x13h-c60d30-e43f03 | 插针结构:2x13P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:-;排数:双排;总PIN位数: | {"Supplier Part": "C5242126", "Manufacturer": "XKB Connection(中国星坤)", "Manufacturer Part": "X6522WR-2x13H-C60D30-E43F03", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  x6521wr-2x13h-c60d30 | 插针结构:2x13P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:-;排数:双排;总PIN位数: | {"Supplier Part": "C725925", "Manufacturer": "XKB Connection(中国星坤)", "Manufacturer Part": "X6521WR-2x13H-C60D30", "Designator": "H?", "Name": "={Manufacturer Part}"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb1 (type 3) ---
+
+================================================================================
+## PROJECT: 主控板\H7单片机.eprj
+--- DEVICES (28) ---
+  sheet-symbol_a4 |  | {}
+  stm32h743vit6_c114409 | CPU内核:ARM-M系列;程序存储容量:2MB;GPIO端口数量:82;工作电压范围:1.71V~3.6V;CPU最大 | {"Supplier Part": "C114409", "Manufacturer": "ST(意法半导体)", "Manufacturer Part": "STM32H743VIT6", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  hdgcph20-pz2-23 |  | {"Supplier Part": "C19191031", "Manufacturer": "HDGC(华德共创)", "Manufacturer Part": "HDGCPH20-PZ2-23", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  power-5v | Power-5V | {}
+  ground-gnd |  | {"Name": "GND"}
+  short-symbol |  | {}
+  ams1117-3.3_c6186 | 输出类型:固定;最大输入电压:-;输出电压:3.3V;最大输出电流:1A;电源纹波抑制比(PSRR):72dB@(120 | {"Supplier Part": "C6186", "Manufacturer": "AMS", "Manufacturer Part": "AMS1117-3.3", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  cap_0805 |  | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  led_0805-r |  | {"Designator": "LED?"}
+  x321532768kgd2si | 晶振类型:贴片晶振;频率:32.768kHz;常温频差:±20ppm;外接负载电容:12.5pF;频率稳定度(全温):- | {"Supplier Part": "C620155", "Manufacturer": "YXC(扬兴晶振)", "Manufacturer Part": "X321532768KGD2SI", "Designator": "X?", "Value": "32.768kHz", "Name": "={Value}"}
+  x50328msb2gi | 晶振类型:贴片晶振;频率:8MHz;常温频差:±10ppm;外接负载电容:20pF;频率稳定度(全温):±20ppm; | {"Supplier Part": "C115962", "Manufacturer": "YXC(扬兴晶振)", "Manufacturer Part": "X50328MSB2GI", "Designator": "X?", "Value": "8MHz", "Name": "={Value}"}
+  w25q16jvssiq_c131025 | （与C82317为同一颗物料，只是编带方式不一样。）3V 16Mbit Serial Flash Memory with | {"Supplier Part": "C131025", "Manufacturer": "WINBOND(华邦)", "Manufacturer Part": "W25Q16JVSSIQ", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  lm358dr | 放大器数:双路;增益带宽积(GBP):700kHz;输入偏置电流(Ib):20nA;压摆率(SR):0.3V/us;带宽 | {"Supplier Part": "C5423", "Manufacturer": "TI(德州仪器)", "Manufacturer Part": "LM358DR", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  lm358_c5252902 | 放大器数:双路;增益带宽积(GBP):1.2MHz;输入偏置电流(Ib):50nA;输入失调电压(Vos):5mV; | {"Supplier Part": "C5252902", "Manufacturer": "MSKSEMI(美森科)", "Manufacturer Part": "LM358", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  lm393dr | 输入失调电压(Vos):5mV;输入偏置电流(Ib):250nA; | {"Supplier Part": "C67470", "Manufacturer": "TI(德州仪器)", "Manufacturer Part": "LM393DR", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  x5521fv-2x23-c70d30-1000 | 插孔结构:2x23P;间距:2.54mm;行距:2.54mm;圆孔/方孔:圆孔;安装类型:直插;排数:双排;总孔位数:4 | {"Supplier Part": "C2682210", "Manufacturer": "XKB Connectivity(中国星坤)", "Manufacturer Part": "X5521FV-2x23-C70D30-1000", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  按键开关6*6*8 |  | {"Supplier Part": "C59982", "Manufacturer Part": "按键开关6*6*8", "Designator": "KEY?", "Name": "={Manufacturer Part}"}
+  power-vcc |  | {}
+  2.54-7p wt | 插针结构:1x7P;间距:2.54mm;安装方式:卧贴;参考系列:XH;总PIN数:7P;排数:1;每排PIN数:7;行 | {"Supplier Part": "C5340836", "Manufacturer": "SHOU HAN(首韩)", "Manufacturer Part": "2.54-7P WT", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  x6511frs-07-c85d30 | 插孔结构:1x7P;间距:2.54mm;安装类型:卧贴;排数:单排;总孔位数:7P;塑高:8.5mm; | {"Supplier Part": "C5142240", "Manufacturer": "XKB Connectivity(中国星坤)", "Manufacturer Part": "X6511FRS-07-C85D30", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  x49sm8msd2sc | 晶振类型:贴片晶振;频率:8MHz;常温频差:±20ppm;外接负载电容:20pF;频率稳定度(全温):±30ppm; | {"Supplier Part": "C12674", "Manufacturer": "YXC(扬兴晶振)", "Manufacturer Part": "X49SM8MSD2SC", "Designator": "X?", "Value": "8MHz", "Name": "={Value}"}
+  x206032768kgb2sc | 晶振类型:直插晶振;频率:32.768kHz;常温频差:±10ppm;外接负载电容:12.5pF;频率稳定度(全温):- | {"Supplier Part": "C2236", "Manufacturer": "YXC(扬兴晶振)", "Manufacturer Part": "X206032768KGB2SC", "Designator": "X?", "Value": "32.768kHz", "Name": "={Value}"}
+  x49sd8msd2sc | 晶振类型:直插晶振;频率:8MHz;常温频差:±20ppm;外接负载电容:20pF;频率稳定度(全温):±30ppm; | {"Supplier Part": "C21263", "Manufacturer": "YXC(扬兴晶振)", "Manufacturer Part": "X49SD8MSD2SC", "Designator": "X?", "Value": "8MHz", "Name": "={Value}"}
+  hdr-f_2.54_1x2p |  | {"Designator": "H?", "Supplier Part": "C49661"}
+  zx-xh2.54-2pzz | 插针结构:1x2P;间距:2.54mm;安装方式:直插;参考系列:XH;总PIN数:2P;排数:1;每排PIN数:2;行 | {"Supplier Part": "C7429632", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-XH2.54-2PZZ", "Designator": "CN?", "Name": "={Manufacturer Part}"}
+  w25q64jvssiq_c83140 | 64M-bit/8M-byte FLASH芯片,SPI接口 133MHz(266/532MHz Dual/Quad-SP | {"Supplier Part": "C83140", "Manufacturer": "WINBOND(华邦)", "Manufacturer Part": "W25Q64JVSSIQ", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  zx-xh2.54-4pzz | 插针结构:1x4P;间距:2.54mm;安装方式:直插;参考系列:XH;总PIN数:4P;排数:1;每排PIN数:4;行 | {"Supplier Part": "C7429634", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-XH2.54-4PZZ", "Designator": "U?", "Name": "={Manufacturer Part}"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb1 (type 3) ---
+
+================================================================================
+## PROJECT: 主控板\H7核心板（新）.eprj
+--- DEVICES (18) ---
+  drawing-symbol_a4 |  | {}
+  stm32h743vit6_c114409 | CPU内核:ARM-M系列;程序存储容量:2MB;GPIO端口数量:82;工作电压范围:1.71V~3.6V;CPU最大 | {"Supplier Part": "C114409", "Manufacturer": "ST(意法半导体)", "Manufacturer Part": "STM32H743VIT6", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  power-5v | Power-5V | {}
+  ground-gnd |  | {"Name": "GND"}
+  ams1117-3.3_c6186 | 输出类型:固定;最大输入电压:-;输出电压:3.3V;最大输出电流:1A;电源纹波抑制比(PSRR):72dB@(120 | {"Supplier Part": "C6186", "Manufacturer": "AMS", "Manufacturer Part": "AMS1117-3.3", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  cap_0805 |  | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  led_0805-r |  | {"Designator": "LED?"}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  x5521fv-2x23-c70d30-1000 | 插孔结构:2x23P;间距:2.54mm;行距:2.54mm;圆孔/方孔:圆孔;安装类型:直插;排数:双排;总孔位数:4 | {"Supplier Part": "C2682210", "Manufacturer": "XKB Connectivity(中国星坤)", "Manufacturer Part": "X5521FV-2x23-C70D30-1000", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  x206032768kgb2sc | 晶振类型:直插晶振;频率:32.768kHz;常温频差:±10ppm;外接负载电容:12.5pF;频率稳定度(全温):- | {"Supplier Part": "C2236", "Manufacturer": "YXC(扬兴晶振)", "Manufacturer Part": "X206032768KGB2SC", "Designator": "X?", "Value": "32.768kHz", "Name": "={Value}"}
+  x49sd8msd2sc | 晶振类型:直插晶振;频率:8MHz;常温频差:±20ppm;外接负载电容:20pF;频率稳定度(全温):±30ppm; | {"Supplier Part": "C21263", "Manufacturer": "YXC(扬兴晶振)", "Manufacturer Part": "X49SD8MSD2SC", "Designator": "X?", "Value": "8MHz", "Name": "={Value}"}
+  power-vcc |  | {}
+  zx-xh2.54-2pzz | 插针结构:1x2P;间距:2.54mm;安装方式:直插;参考系列:XH;总PIN数:2P;排数:1;每排PIN数:2;行 | {"Supplier Part": "C7429632", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-XH2.54-2PZZ", "Designator": "CN?", "Name": "={Manufacturer Part}"}
+  w25q64jvssiq_c83140 | 64M-bit/8M-byte FLASH芯片,SPI接口 133MHz(266/532MHz Dual/Quad-SP | {"Supplier Part": "C83140", "Manufacturer": "WINBOND(华邦)", "Manufacturer Part": "W25Q64JVSSIQ", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  zx-xh2.54-4pzz | 插针结构:1x4P;间距:2.54mm;安装方式:直插;参考系列:XH;总PIN数:4P;排数:1;每排PIN数:4;行 | {"Supplier Part": "C7429634", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-XH2.54-4PZZ", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  hgc1206r5106k500nspj | 容值:10uF;精度:±10%;额定电压:50V;材质(温度系数):X5R; | {"Supplier Part": "C7432781", "Manufacturer": "Chinocera(华瓷)", "Manufacturer Part": "HGC1206R5106K500NSPJ", "Designator": "C?", "Value": "10uF", "Name": "={Value}"}
+  按键开关6*6*8 |  | {"Supplier Part": "C59982", "Manufacturer Part": "按键开关6*6*8", "Designator": "KEY?", "Name": "={Manufacturer Part}"}
+  cga0805x5r106k250mt | 容值:10uF;精度:±10%;额定电压:25V;温度系数:X5R; | {"Supplier Part": "C6119887", "Manufacturer": "HRE(芯声)", "Manufacturer Part": "CGA0805X5R106K250MT", "Designator": "C?", "Value": "10uF", "Name": "={Value}"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb1 (type 3) ---
+
+================================================================================
+## PROJECT: 主控板\H7电源底板.eprj
+--- DEVICES (33) ---
+  sheet-symbol_a4 |  | {}
+  8p |  | {"Name": "8p", "Designator": "POWR?"}
+  idc46p |  | {"Name": "IDC46P", "Designator": "J?"}
+  23x2x2 |  | {"Designator": "U?"}
+  按键开关6*6*8 |  | {"Supplier Part": "C59982", "Manufacturer Part": "按键开关6*6*8", "Designator": "KEY?", "Name": "={Manufacturer Part}"}
+  ground-gnd |  | {"Name": "GND"}
+  rcg040210k0jned | 电阻类型:厚膜电阻;阻值:10kΩ;精度:±5%;功率:62.5mW;最大工作电压:50V;温度系数:±200ppm/℃ | {"Supplier Part": "C2092723", "Manufacturer": "VISHAY(威世)", "Manufacturer Part": "RCG040210K0JNED", "Designator": "U?", "Value": "10kΩ", "Name": "={Value}"}
+  power-vcc |  | {}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  2.54-1*8p母环保 | 插孔结构:1x8P;间距:2.54mm;行距:-;安装类型:直插;排数:单排;总孔位数:8P;塑高:-;触头材质:-;触 | {"Supplier Part": "C27438", "Manufacturer": "BOOMELE(博穆精密)", "Manufacturer Part": "2.54-1*8P母环保", "Designator": "P?", "Name": "={Manufacturer Part}"}
+  2.54-1*3p针 | 插针结构:1x3P;间距:2.54mm;行距:-;圆针/方针:方针;安装类型:直插;排数:单排;总PIN位数:3P;额定 | {"Supplier Part": "C49257", "Manufacturer": "BOOMELE(博穆精密)", "Manufacturer Part": "2.54-1*3P针", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  xh2.54-5 |  | {"Supplier Part": "C9900010091", "Manufacturer Part": "XH2.54-5", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  zx-xh2.54-2pzz | 插针结构:1x2P;间距:2.54mm;安装方式:直插;参考系列:XH;总PIN数:2P;排数:1;每排PIN数:2;行 | {"Supplier Part": "C7429632", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-XH2.54-2PZZ", "Designator": "CN?", "Name": "={Manufacturer Part}"}
+  b2b-xh-a(lf)(sn) | 参考系列:XH;间距:2.5mm;插针结构:1x2P;排数:1;每排PIN数:2;行距:-;安装方式:-;触头材质:黄铜 | {"Supplier Part": "C158012", "Manufacturer": "JST", "Manufacturer Part": "B2B-XH-A(LF)(SN)", "Designator": "CN?", "Name": "={Manufacturer Part}"}
+  led_0805-r |  | {"Designator": "LED?"}
+  xkb7070-z | 触点电流:100mA;额定电压 (AC):250V;额定电压 (DC):30V;绝缘电阻:100MΩ;安装方式:直插;自 | {"Supplier Part": "C318863", "Manufacturer": "XKB Connectivity(中国星坤)", "Manufacturer Part": "XKB7070-Z", "Designator": "SW?", "Name": "={Manufacturer Part}"}
+  cap_0805 |  | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  bwsma-ke-p001 | 连接器类型:板端;射频系列:SMA;接口类型:内孔;端口数量:1;阻抗:50Ω;频率-最大值:12.4GHz;样式:偏脚 | {"Supplier Part": "C496550", "Manufacturer": "BAT WIRELESS(蝙蝠无线)", "Manufacturer Part": "BWSMA-KE-P001", "Designator": "RF?", "Name": "={Manufacturer Part}"}
+  pz254v-11-02p | 排数:单排;总PIN位数:2P;间距:2.54mm;插针结构:1x2P;行距:-;安装类型:直插;圆针/方针:方针;额定 | {"Supplier Part": "C492401", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-11-02P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  bwsma-ke-z001_c496549 | 连接器类型:板端;接口类型:内孔;端口数量:1;接口直径:-;接口长度/高度:-;频率-最大值:-;射频系列:SMA;阻 | {"Supplier Part": "C496549", "Manufacturer": "BAT WIRELESS(蝙蝠无线)", "Manufacturer Part": "BWSMA-KE-Z001", "Designator": "RF?", "Name": "={Manufacturer Part}"}
+  ll4148_c9808 | 二极管配置:-;功率:500mW;直流反向耐压(Vr):75V;平均整流电流(Io):200mA;正向压降(Vf):1V | {"Supplier Part": "C9808", "Manufacturer": "ST(先科)", "Manufacturer Part": "LL4148", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  pz254v-12-8p | 插针结构:2x4P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数: | {"Supplier Part": "C492421", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-8P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  pz254v-12-6p | 插针结构:2x3P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数: | {"Supplier Part": "C492420", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-6P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  short-symbol |  | {}
+  ams1117-3.3_c6186 | 输出类型:固定;最大输入电压:-;输出电压:3.3V;最大输出电流:1A;电源纹波抑制比(PSRR):72dB@(120 | {"Supplier Part": "C6186", "Manufacturer": "AMS", "Manufacturer Part": "AMS1117-3.3", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  m3螺丝 |  | {"Designator": "SCREW?"}
+  zx-xh2.54-3pzz | 插针结构:1x3P;间距:2.54mm;安装方式:直插;参考系列:XH;总PIN数:3P;排数:1;每排PIN数:3;行 | {"Supplier Part": "C7429633", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-XH2.54-3PZZ", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  ss14_c2480 | 二极管配置:独立式;正向压降(Vf):550mV@1A;直流反向耐压(Vr):40V;平均整流电流(Io):1A; | {"Supplier Part": "C2480", "Manufacturer": "MDD", "Manufacturer Part": "SS14", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  xh-4aw | 插针结构:1x4P;间距:2.54mm;安装方式:弯插;参考系列:XH;总PIN数:4P;排数:1;每排PIN数:4;行 | {"Supplier Part": "C2908613", "Manufacturer": "HCTL(华灿天禄)", "Manufacturer Part": "XH-4AW", "Designator": "CN?", "Name": "={Manufacturer Part}"}
+  0.96oled模块_4p |  | {"Designator": "OLED?"}
+  pz254v-12-10p | 插针结构:2x5P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装方式:直插;排数:双排;总PIN位数: | {"Supplier Part": "C492422", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-10P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  pz254v-12-24p | 插针结构:2x12P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装方式:直插;排数:双排;总PIN位数 | {"Supplier Part": "C492429", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-24P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  hgc1206r5106k500nspj | 容值:10uF;精度:±10%;额定电压:50V;材质(温度系数):X5R; | {"Supplier Part": "C7432781", "Manufacturer": "Chinocera(华瓷)", "Manufacturer Part": "HGC1206R5106K500NSPJ", "Designator": "C?", "Value": "10uF", "Name": "={Value}"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb1 (type 3) ---
+--- DOC: 元件位置图1 (type 3) ---
+
+================================================================================
+## PROJECT: 主控板\STM32G474-最小系统板V12.0.eprj2
+--- DEVICES (0) ---
+
+================================================================================
+## PROJECT: 主控板\STM32G474底板V9.0.eprj2
+--- DEVICES (0) ---
+
+================================================================================
+## PROJECT: 辅助电源\整流桥.eprj
+--- DEVICES (23) ---
+  sheet-symbol_a4 |  | {}
+  urb4812ymd-6wr3_c5369743 | 支持100%全国产，URB4812YMD-6WR3产品输出功率为6W,4:1超宽电压输入范围，效率高达91%，1500V | {"Supplier Part": "C5369743", "Manufacturer": "YLPTEC(易川)", "Manufacturer Part": "URB4812YMD-6WR3", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  urb4812ymd-6wr3 |  | {"Supplier Part": "C194128", "Manufacturer": "MORNSUN(金升阳)", "Manufacturer Part": "URB4812YMD-6WR3", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  urb4812ymd-30wr3 |  | {"Supplier Part": "C2684895", "Manufacturer": "MORNSUN(金升阳)", "Manufacturer Part": "URB4812YMD-30WR3", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  urb4812ymd-10wr3_c5369760 | 支持100%全国产，URB4812YMD-10WR3系列产品输出功率为10W,4:1超宽电压输入范围，效率高达91%，1 | {"Supplier Part": "C5369760", "Manufacturer": "YLPTEC(易川)", "Manufacturer Part": "URB4812YMD-10WR3", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  ground-gnd |  | {"Name": "GND"}
+  kf7.62-2p | 隔板类型:两面;间距:7.62mm;结构:1x2P;安装方式:直针;引脚位置:边脚;排数:1;额定电流:24A;额定电压 | {"Supplier Part": "C707824", "Manufacturer": "KEFA(科发)", "Manufacturer Part": "KF7.62-2P", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  cap_0805 |  | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  grm43dr72j104kw01l | 容值:100nF;精度:±10%;额定电压:630V;材质(温度系数):X7R; | {"Supplier Part": "C23743", "Manufacturer": "muRata(村田)", "Manufacturer Part": "GRM43DR72J104KW01L", "Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  fs55x106k101egg | 容值:10uF;精度:±10%;额定电压:100V;材质(温度系数):-; | {"Supplier Part": "C2843466", "Manufacturer": "PSA(信昌电陶)", "Manufacturer Part": "FS55X106K101EGG", "Designator": "U?", "Value": "10uF", "Name": "={Value}"}
+  power-vcc |  | {}
+  k7805-500r3_c86735 | 可正负配置  K7805-500R3是K7805-500、K7805-500R2升级型号 | {"Supplier Part": "C86735", "Manufacturer": "MORNSUN(金升阳)", "Manufacturer Part": "K7805-500R3", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  zx-xh2.54-3pzz | 插针结构:1x3P;间距:2.54mm;安装方式:直插;参考系列:XH;总PIN数:3P;排数:1;每排PIN数:3;行 | {"Supplier Part": "C7429633", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-XH2.54-3PZZ", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  zx-xh2.54-2pzz | 插针结构:1x2P;间距:2.54mm;安装方式:直插;参考系列:XH;总PIN数:2P;排数:1;每排PIN数:2;行 | {"Supplier Part": "C7429632", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-XH2.54-2PZZ", "Designator": "CN?", "Name": "={Manufacturer Part}"}
+  led_0805-r |  | {"Designator": "LED?"}
+  led_0603-r |  | {"Designator": "LED?"}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  kf7.62-4p | 隔板类型:两面;间距:7.62mm;结构:1x4P;安装方式:直针;引脚位置:边脚;排数:1;额定电流:24A;额定电压 | {"Supplier Part": "C707826", "Manufacturer": "KEFA(科发)", "Manufacturer Part": "KF7.62-4P", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  key_smd_12x12x7.3 |  | {"Designator": "SW?"}
+  xkb7070-z | 自锁/无锁:自锁;安装方式:直插;触点电流:100mA;额定电压 (AC):250V;额定电压 (DC):30V;带灯: | {"Supplier Part": "C318863", "Manufacturer": "XKB Connectivity(中国星坤)", "Manufacturer Part": "XKB7070-Z", "Designator": "SW?", "Name": "={Manufacturer Part}"}
+  m2螺丝 |  | {"Designator": "SCREW?"}
+  kbp206_c2494 | 正向压降(Vf):1.1V@2A;直流反向耐压(Vr):600V;整流电流:2A;正向浪涌电流(Ifsm):35A; | {"Supplier Part": "C2494", "Manufacturer": "MDD(辰达半导体)", "Manufacturer Part": "KBP206", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  eca2am102 | 容值:1000uF;精度:±20%;额定电压:100V; | {"Supplier Part": "C178408", "Manufacturer": "PANASONIC(松下)", "Manufacturer Part": "ECA2AM102", "Designator": "C?", "Value": "1000uF", "Name": "={Value}"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb1 (type 3) ---
+
+================================================================================
+## PROJECT: 辅助电源\辅助电源.eprj2
+--- DEVICES (21) ---
+  sheet-symbol_a4 |  | {}
+  urb4812ymd-6wr3_c5369743 | 支持100%全国产，URB4812YMD-6WR3产品输出功率为6W,4:1超宽电压输入范围，效率高达91%，1500V | {"Supplier Part": "C5369743", "Manufacturer": "YLPTEC(易川)", "Manufacturer Part": "URB4812YMD-6WR3", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  urb4812ymd-6wr3 |  | {"Supplier Part": "C194128", "Manufacturer": "MORNSUN(金升阳)", "Manufacturer Part": "URB4812YMD-6WR3", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  urb4812ymd-30wr3 |  | {"Supplier Part": "C2684895", "Manufacturer": "MORNSUN(金升阳)", "Manufacturer Part": "URB4812YMD-30WR3", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  urb4812ymd-10wr3_c5369760 | 支持100%全国产，URB4812YMD-10WR3系列产品输出功率为10W,4:1超宽电压输入范围，效率高达91%，1 | {"Supplier Part": "C5369760", "Manufacturer": "YLPTEC(易川)", "Manufacturer Part": "URB4812YMD-10WR3", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  ground-gnd |  | {"Name": "GND"}
+  kf7.62-2p | 隔板类型:两面;间距:7.62mm;结构:1x2P;安装方式:直针;引脚位置:边脚;排数:1;额定电流:24A;额定电压 | {"Supplier Part": "C707824", "Manufacturer": "KEFA(科发)", "Manufacturer Part": "KF7.62-2P", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  cap_0805 |  | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  grm43dr72j104kw01l | 容值:100nF;精度:±10%;额定电压:630V;材质(温度系数):X7R; | {"Supplier Part": "C23743", "Manufacturer": "muRata(村田)", "Manufacturer Part": "GRM43DR72J104KW01L", "Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  fs55x106k101egg | 容值:10uF;精度:±10%;额定电压:100V;材质(温度系数):-; | {"Supplier Part": "C2843466", "Manufacturer": "PSA(信昌电陶)", "Manufacturer Part": "FS55X106K101EGG", "Designator": "U?", "Value": "10uF", "Name": "={Value}"}
+  power-vcc |  | {}
+  k7805-500r3_c86735 | 可正负配置  K7805-500R3是K7805-500、K7805-500R2升级型号 | {"Supplier Part": "C86735", "Manufacturer": "MORNSUN(金升阳)", "Manufacturer Part": "K7805-500R3", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  zx-xh2.54-3pzz | 插针结构:1x3P;间距:2.54mm;安装方式:直插;参考系列:XH;总PIN数:3P;排数:1;每排PIN数:3;行 | {"Supplier Part": "C7429633", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-XH2.54-3PZZ", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  zx-xh2.54-2pzz | 插针结构:1x2P;间距:2.54mm;安装方式:直插;参考系列:XH;总PIN数:2P;排数:1;每排PIN数:2;行 | {"Supplier Part": "C7429632", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-XH2.54-2PZZ", "Designator": "CN?", "Name": "={Manufacturer Part}"}
+  led_0805-r |  | {"Designator": "LED?"}
+  led_0603-r |  | {"Designator": "LED?"}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  kf7.62-4p | 隔板类型:两面;间距:7.62mm;结构:1x4P;安装方式:直针;引脚位置:边脚;排数:1;额定电流:24A;额定电压 | {"Supplier Part": "C707826", "Manufacturer": "KEFA(科发)", "Manufacturer Part": "KF7.62-4P", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  key_smd_12x12x7.3 |  | {"Designator": "SW?"}
+  xkb7070-z | 自锁/无锁:自锁;安装方式:直插;触点电流:100mA;额定电压 (AC):250V;额定电压 (DC):30V;带灯: | {"Supplier Part": "C318863", "Manufacturer": "XKB Connectivity(中国星坤)", "Manufacturer Part": "XKB7070-Z", "Designator": "SW?", "Name": "={Manufacturer Part}"}
+  m2螺丝 |  | {"Designator": "SCREW?"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb1 (type 3) ---
+
+================================================================================
+## PROJECT: 采样\INA282.eprj
+--- DEVICES (25) ---
+  sheet-symbol_a4 |  | {}
+  ina282aidr | INA282 -14V 至 +80V、双向、高精度、低侧或高侧、高速、电压输出电流分流监控器 | {"Supplier Part": "C53319", "Manufacturer": "TI(德州仪器)", "Manufacturer Part": "INA282AIDR", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  led_0805-r |  | {"Designator": "LED?"}
+  power-vcc |  | {}
+  ground-gnd |  | {"Name": "GND"}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  ams1117-3.3_c6186 | 输出类型:固定;最大输入电压:-;输出电压:3.3V;最大输出电流:1A;电源纹波抑制比(PSRR):72dB@(120 | {"Supplier Part": "C6186", "Manufacturer": "AMS", "Manufacturer Part": "AMS1117-3.3", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  power-5v | Power-5V | {}
+  cl21a106kpfnnne | 容值:10uF;精度:±10%;额定电压:10V;材质(温度系数):X5R; | {"Supplier Part": "C17024", "Manufacturer": "SAMSUNG(三星)", "Manufacturer Part": "CL21A106KPFNNNE", "Designator": "C?", "Value": "10uF", "Name": "={Value}"}
+  0805w8f1002t5e_c17414 | 电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:125mW;最大工作电压:150V;温度系数:±100ppm/℃ | {"Supplier Part": "C17414", "Manufacturer": "UNI-ROYAL(厚声)", "Manufacturer Part": "0805W8F1002T5E", "Designator": "R?", "Value": "10kΩ", "Name": "={Value}"}
+  电阻康铜丝 |  | {"Designator": "U?"}
+  0805w8f3303t5e | 电阻类型:厚膜电阻;阻值:330kΩ;精度:±1%;功率:125mW;最大工作电压:150V;温度系数:±100ppm/ | {"Supplier Part": "C17629", "Manufacturer": "UNI-ROYAL(厚声)", "Manufacturer Part": "0805W8F3303T5E", "Designator": "R?", "Value": "330kΩ", "Name": "={Value}"}
+  1206w4f3303t5e | 电阻类型:厚膜电阻;阻值:330kΩ;精度:±1%;功率:250mW;最大工作电压:200V;温度系数:±100ppm/ | {"Supplier Part": "C17929", "Manufacturer": "UNI-ROYAL(厚声)", "Manufacturer Part": "1206W4F3303T5E", "Designator": "R?", "Value": "330kΩ", "Name": "={Value}"}
+  电阻330k-2w |  | {"Designator": "U?"}
+  m2螺丝 |  | {"Designator": "SCREW?"}
+  bwsma-ke-z001_c496549 | 连接器类型:板端;接口类型:内孔;端口数量:1;接口直径:-;接口长度/高度:-;频率-最大值:-;射频系列:SMA;阻 | {"Supplier Part": "C496549", "Manufacturer": "BAT WIRELESS(蝙蝠无线)", "Manufacturer Part": "BWSMA-KE-Z001", "Designator": "RF?", "Name": "={Manufacturer Part}"}
+  hdr-f_2.54_1x2p |  | {"Designator": "H?", "Supplier Part": "C49661"}
+  dbt10-7.62-2p-bk-p | 隔板类型:两面;间距:7.62mm;结构:1x2P;安装方式:直针;引脚位置:边脚;排数:1;额定电流:24A;额定电压 | {"Supplier Part": "C430662", "Manufacturer": "DORABO(地博电气)", "Manufacturer Part": "DBT10-7.62-2P-BK-P", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  zx-xh2.54-2pzz | 插针结构:1x2P;间距:2.54mm;安装方式:直插;参考系列:XH;总PIN数:2P;排数:1;每排PIN数:2;行 | {"Supplier Part": "C7429632", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-XH2.54-2PZZ", "Designator": "CN?", "Name": "={Manufacturer Part}"}
+  xkb8080-z | 自锁/无锁:自锁;安装方式:直插;触点电流:100mA;额定电压 (AC):250V;额定电压 (DC):30V;带灯: | {"Supplier Part": "C318860", "Manufacturer": "XKB Connectivity(中国星坤)", "Manufacturer Part": "XKB8080-Z", "Designator": "SW?", "Name": "={Manufacturer Part}"}
+  ptvs24vs1ur-n | 极性:单向;反向截止电压(Vrwm):24V;最大钳位电压:45V@90A;峰值脉冲电流(Ipp)@10/1000us: | {"Supplier Part": "C5148487", "Manufacturer": "BORN(伯恩半导体)", "Manufacturer Part": "PTVS24VS1UR-N", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  holr1206-1w-10mr-1%-75ppm | 电阻类型:采样电阻;阻值:10mΩ;精度:±1%;功率:1W;温度系数:±75ppm/℃;安装方式:贴片; | {"Supplier Part": "C601097", "Manufacturer": "Milliohm(毫欧)", "Manufacturer Part": "HoLR1206-1W-10mR-1%-75ppm", "Designator": "R?", "Value": "10mΩ", "Name": "={Value}"}
+  smbj10a_c908791 | 反向截止电压(Vrwm):10V;最大钳位电压:17V;峰值脉冲电流(Ipp)@10/1000us:35.3A;击穿电压 | {"Supplier Part": "C908791", "Manufacturer": "GOODWORK(固得沃克)", "Manufacturer Part": "SMBJ10A", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  smbj10a_c713714 | 反向截止电压(Vrwm):10V;最大钳位电压:17V;峰值脉冲电流(Ipp)@10/1000us:35.29A;击穿电 | {"Supplier Part": "C713714", "Manufacturer": "LGE(鲁光)", "Manufacturer Part": "SMBJ10A", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  hojlr2512-3w-5mr-1% | 电阻类型:采样电阻;阻值:5mΩ;精度:±1%;功率:3W;安装方式:贴片; | {"Supplier Part": "C2903482", "Manufacturer": "Milliohm(毫欧)", "Manufacturer Part": "HoJLR2512-3W-5mR-1%", "Designator": "R?", "Value": "5mΩ", "Name": "={Value}"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb6 (type 3) ---
+
+================================================================================
+## PROJECT: 采样\无源传感.eprj2
+--- DEVICES (31) ---
+  drawing-symbol_a4 |  | {}
+  0805w8f1002t5e_c17414 | 电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:125mW;最大工作电压:150V;温度系数:±100ppm/℃ | {"Supplier Part": "C17414", "Manufacturer": "UNI-ROYAL(厚声)", "Manufacturer Part": "0805W8F1002T5E", "Designator": "R?", "Value": "10kΩ", "Name": "={Value}"}
+  0805w8f2002t5e | 电阻类型:厚膜电阻;阻值:20kΩ;精度:±1%;功率:125mW;最大工作电压:150V;温度系数:±100ppm/℃ | {"Supplier Part": "C4328", "Manufacturer": "UNI-ROYAL(厚声)", "Manufacturer Part": "0805W8F2002T5E", "Designator": "R?", "Value": "20kΩ", "Name": "={Value}"}
+  lm358dr | 放大器数:双路;增益带宽积(GBP):700kHz;压摆率(SR):0.3V/us;输入偏置电流(Ib):20nA; | {"Supplier Part": "C5423", "Manufacturer": "TI(德州仪器)", "Manufacturer Part": "LM358DR", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  zmct103c | 类型:电流互感器;匝数比:-;额定输入电流:-;额定输出电流:-;频率范围:-;次级侧电感值:-; | {"Supplier Part": "C94571", "Manufacturer": "择明朗熙", "Manufacturer Part": "ZMCT103C", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  dbt10-7.62-2p-bk-p | 隔板类型:两面;间距:7.62mm;结构:1x2P;安装方式:直针;引脚位置:边脚;排数:1;额定电流:24A;额定电压 | {"Supplier Part": "C430662", "Manufacturer": "DORABO(地博电气)", "Manufacturer Part": "DBT10-7.62-2P-BK-P", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  0805w8f1001t5e | 电阻类型:厚膜电阻;阻值:1kΩ;精度:±1%;功率:125mW;最大工作电压:150V;温度系数:±100ppm/℃; | {"Supplier Part": "C17513", "Manufacturer": "UNI-ROYAL(厚声)", "Manufacturer Part": "0805W8F1001T5E", "Designator": "R?", "Value": "1kΩ", "Name": "={Value}"}
+  power-5v | Power-5V | {}
+  ncd0805r1 | 灯头类型:-;发光颜色:红色;正向电压(VF):1.6V~2.6V;功率:65mW;正向电流:20mA;主波长:615n | {"Supplier Part": "C84256", "Manufacturer": "国星光电", "Manufacturer Part": "NCD0805R1", "Designator": "LED?", "Name": "={Manufacturer Part}"}
+  ground-gnd |  | {"Name": "GND"}
+  arg05ftc0500 | 电阻类型:薄膜电阻;阻值:50Ω;精度:±1%;功率:125mW;最大工作电压:150V;温度系数:±25ppm/℃; | {"Supplier Part": "C2828866", "Manufacturer": "Viking(光颉)", "Manufacturer Part": "ARG05FTC0500", "Designator": "R?", "Value": "50Ω", "Name": "={Value}"}
+  zmpt107-1_c125191 | 类型:电压互感器;匝数比:1:1;额定输入电流:2mA;额定输出电流:2mA;频率范围:-;次级侧电感值:-; | {"Supplier Part": "C125191", "Manufacturer": "择明朗熙", "Manufacturer Part": "ZMPT107-1", "Designator": "L?", "Name": "={Manufacturer Part}"}
+  zmct101b | 匝数比:-;额定输入电流:-;次级侧电感值:-; | {"Supplier Part": "C970293", "Manufacturer": "择明朗熙", "Manufacturer Part": "ZMCT101B", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  mfr0w4f2002a50 | 电阻类型:金属膜电阻;阻值:20kΩ;精度:±1%;功率:250mW;温度系数:±50ppm/℃; | {"Supplier Part": "C58594", "Manufacturer": "UNI-ROYAL(厚声)", "Manufacturer Part": "MFR0W4F2002A50", "Designator": "R?", "Value": "20kΩ", "Name": "={Value}"}
+  mf1/8w-5k±1%-ot52 | 电阻类型:金属膜电阻;阻值:5kΩ;精度:±1%;功率:125mW;温度系数:±100ppm/℃; | {"Supplier Part": "C2903363", "Manufacturer": "VO(翔胜)", "Manufacturer Part": "MF1/8W-5K±1%-OT52", "Designator": "U?", "Value": "5kΩ", "Name": "={Value}"}
+  0805w8f8200t5e | 电阻类型:厚膜电阻;阻值:820Ω;精度:±1%;功率:125mW;最大工作电压:150V;温度系数:±100ppm/℃ | {"Supplier Part": "C17837", "Manufacturer": "UNI-ROYAL(厚声)", "Manufacturer Part": "0805W8F8200T5E", "Designator": "R?", "Value": "820Ω", "Name": "={Value}"}
+  rc0805fr-07750rl | 电阻类型:厚膜电阻;阻值:750Ω;精度:±1%;功率:125mW;最大工作电压:150V;温度系数:±100ppm/℃ | {"Supplier Part": "C114546", "Manufacturer": "YAGEO(国巨)", "Manufacturer Part": "RC0805FR-07750RL", "Designator": "R?", "Value": "750Ω", "Name": "={Value}"}
+  bwsma-ke-z001_c496549 | 连接器类型:板端;接口类型:内孔;端口数量:1;接口直径:-;接口长度/高度:-;频率-最大值:-;射频系列:SMA;阻 | {"Supplier Part": "C496549", "Manufacturer": "BAT WIRELESS(蝙蝠无线)", "Manufacturer Part": "BWSMA-KE-Z001", "Designator": "RF?", "Name": "={Manufacturer Part}"}
+  pz254v-11-02p | 插针结构:1x2P;间距:2.54mm;行距:-;圆针/方针:方针;安装方式:直插;排数:单排;总PIN位数:2P;额定 | {"Supplier Part": "C492401", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-11-02P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  netport-out | Netport-OUT | {}
+  0805w8f5600t5e | 电阻类型:厚膜电阻;阻值:560Ω;精度:±1%;功率:125mW;最大工作电压:150V;温度系数:±100ppm/℃ | {"Supplier Part": "C28636", "Manufacturer": "UNI-ROYAL(厚声)", "Manufacturer Part": "0805W8F5600T5E", "Designator": "R?", "Value": "560Ω", "Name": "={Value}"}
+  power-vcc |  | {}
+  zx-xh2.54-2pzz | 插针结构:1x2P;间距:2.54mm;安装方式:直插;参考系列:XH;总PIN数:2P;排数:1;每排PIN数:2;行 | {"Supplier Part": "C7429632", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-XH2.54-2PZZ", "Designator": "CN?", "Name": "={Manufacturer Part}"}
+  xkb8080-z | 自锁/无锁:自锁;安装方式:直插;触点电流:100mA;额定电压 (AC):250V;额定电压 (DC):30V;带灯: | {"Supplier Part": "C318860", "Manufacturer": "XKB Connectivity(中国星坤)", "Manufacturer Part": "XKB8080-Z", "Designator": "SW?", "Name": "={Manufacturer Part}"}
+  cl21a106kaynnne_c15850 | 容值:10uF;精度:±10%;额定电压:25V;材质(温度系数):X5R; | {"Supplier Part": "C15850", "Manufacturer": "SAMSUNG(三星)", "Manufacturer Part": "CL21A106KAYNNNE", "Designator": "C?", "Value": "10uF", "Name": "={Value}"}
+  cc0805krx7r9bb104 | 容值:100nF;精度:±10%;额定电压:50V;材质(温度系数):X7R; | {"Supplier Part": "C49678", "Manufacturer": "YAGEO(国巨)", "Manufacturer Part": "CC0805KRX7R9BB104", "Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  m2螺丝 |  | {"Designator": "SCREW?"}
+  grm21br61h106ke43l | 容值:10uF;精度:±10%;额定电压:50V;材质(温度系数):X5R; | {"Supplier Part": "C440198", "Manufacturer": "muRata(村田)", "Manufacturer Part": "GRM21BR61H106KE43L", "Designator": "C?", "Value": "10uF", "Name": "={Value}"}
+  cga0603x7r104k500jt | 容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R; | {"Supplier Part": "C6119867", "Manufacturer": "HRE(芯声)", "Manufacturer Part": "CGA0603X7R104K500JT", "Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  mf1w-100ω±1% t | 电阻类型:金属膜电阻;阻值:100Ω;精度:±1%;功率:1W;温度系数:±100ppm/℃; | {"Supplier Part": "C119469", "Manufacturer": "CCO(千志电子)", "Manufacturer Part": "MF1W-100Ω±1% T", "Designator": "R?", "Value": "100Ω", "Name": "={Value}"}
+  m3螺丝 |  | {"Designator": "SCREW?"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb1 (type 3) ---
+
+================================================================================
+## PROJECT: 采样\霍尔采样（电压+电流）.eprj2
+--- DEVICES (17) ---
+  sheet-symbol_a4 |  | {}
+  hvs-as3.3-5ma |  | {"Designator": "U?"}
+  hcs-lsp |  | {"Designator": "U?"}
+  power-vcc |  | {}
+  ground-gnd |  | {"Name": "GND"}
+  cap_0805 |  | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  ams1117-3.3_c6186 | 输出类型:固定;最大输入电压:-;输出电压:3.3V;最大输出电流:1A;电源纹波抑制比(PSRR):72dB@(120 | {"Supplier Part": "C6186", "Manufacturer": "AMS", "Manufacturer Part": "AMS1117-3.3", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  cr3w-22ω±5%-9t73 | 电阻类型:碳膜电阻;阻值:22Ω;精度:±5%;功率:3W;温度系数:±350ppm/℃; | {"Supplier Part": "C2903394", "Manufacturer": "VO(翔胜)", "Manufacturer Part": "CR3W-22Ω±5%-9T73", "Designator": "U?", "Value": "22Ω", "Name": "={Value}"}
+  bwsma-ke-z001_c496549 | 连接器类型:板端;接口类型:内孔;端口数量:1;接口直径:-;接口长度/高度:-;频率-最大值:-;射频系列:SMA;阻 | {"Supplier Part": "C496549", "Manufacturer": "BAT WIRELESS(蝙蝠无线)", "Manufacturer Part": "BWSMA-KE-Z001", "Designator": "RF?", "Name": "={Manufacturer Part}"}
+  zx-xh2.54-2pzz | 插针结构:1x2P;间距:2.54mm;安装方式:直插;参考系列:XH;总PIN数:2P;排数:1;每排PIN数:2;行 | {"Supplier Part": "C7429632", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-XH2.54-2PZZ", "Designator": "CN?", "Name": "={Manufacturer Part}"}
+  power-5v | Power-5V | {}
+  ncd0805r1 | 灯头类型:-;发光颜色:红色;正向电压(VF):1.6V~2.6V;功率:65mW;正向电流:20mA;主波长:615n | {"Supplier Part": "C84256", "Manufacturer": "国星光电", "Manufacturer Part": "NCD0805R1", "Designator": "LED?", "Name": "={Manufacturer Part}"}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  m2螺丝 |  | {"Designator": "SCREW?"}
+  hdr-f_2.54_1x2p |  | {"Designator": "H?", "Supplier Part": "C49661"}
+  xkb8080-z | 自锁/无锁:自锁;安装方式:直插;触点电流:100mA;额定电压 (AC):250V;额定电压 (DC):30V;带灯: | {"Supplier Part": "C318860", "Manufacturer": "XKB Connectivity(中国星坤)", "Manufacturer Part": "XKB8080-Z", "Designator": "SW?", "Name": "={Manufacturer Part}"}
+  dbt10-7.62-2p-bk-p | 隔板类型:两面;间距:7.62mm;结构:1x2P;安装方式:直针;引脚位置:边脚;排数:1;额定电流:24A;额定电压 | {"Supplier Part": "C430662", "Manufacturer": "DORABO(地博电气)", "Manufacturer Part": "DBT10-7.62-2P-BK-P", "Designator": "U?", "Name": "={Manufacturer Part}"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb5 (type 3) ---
+
+================================================================================
+## PROJECT: 采样\霍尔采样（电压）.eprj
+--- DEVICES (17) ---
+  sheet-symbol_a4 |  | {}
+  hvs-as3.3-5ma |  | {"Designator": "U?"}
+  hcs-lsp |  | {"Designator": "U?"}
+  power-vcc |  | {}
+  ground-gnd |  | {"Name": "GND"}
+  cap_0805 |  | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  ams1117-3.3_c6186 | 输出类型:固定;最大输入电压:-;输出电压:3.3V;最大输出电流:1A;电源纹波抑制比(PSRR):72dB@(120 | {"Supplier Part": "C6186", "Manufacturer": "AMS", "Manufacturer Part": "AMS1117-3.3", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  cr3w-22ω±5%-9t73 | 电阻类型:碳膜电阻;阻值:22Ω;精度:±5%;功率:3W;温度系数:±350ppm/℃; | {"Supplier Part": "C2903394", "Manufacturer": "VO(翔胜)", "Manufacturer Part": "CR3W-22Ω±5%-9T73", "Designator": "U?", "Value": "22Ω", "Name": "={Value}"}
+  bwsma-ke-z001_c496549 | 连接器类型:板端;接口类型:内孔;端口数量:1;接口直径:-;接口长度/高度:-;频率-最大值:-;射频系列:SMA;阻 | {"Supplier Part": "C496549", "Manufacturer": "BAT WIRELESS(蝙蝠无线)", "Manufacturer Part": "BWSMA-KE-Z001", "Designator": "RF?", "Name": "={Manufacturer Part}"}
+  zx-xh2.54-2pzz | 插针结构:1x2P;间距:2.54mm;安装方式:直插;参考系列:XH;总PIN数:2P;排数:1;每排PIN数:2;行 | {"Supplier Part": "C7429632", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-XH2.54-2PZZ", "Designator": "CN?", "Name": "={Manufacturer Part}"}
+  power-5v | Power-5V | {}
+  ncd0805r1 | 灯头类型:-;发光颜色:红色;正向电压(VF):1.6V~2.6V;功率:65mW;正向电流:20mA;主波长:615n | {"Supplier Part": "C84256", "Manufacturer": "国星光电", "Manufacturer Part": "NCD0805R1", "Designator": "LED?", "Name": "={Manufacturer Part}"}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  m2螺丝 |  | {"Designator": "SCREW?"}
+  hdr-f_2.54_1x2p |  | {"Designator": "H?", "Supplier Part": "C49661"}
+  xkb8080-z | 自锁/无锁:自锁;安装方式:直插;触点电流:100mA;额定电压 (AC):250V;额定电压 (DC):30V;带灯: | {"Supplier Part": "C318860", "Manufacturer": "XKB Connectivity(中国星坤)", "Manufacturer Part": "XKB8080-Z", "Designator": "SW?", "Name": "={Manufacturer Part}"}
+  dbt10-7.62-2p-bk-p | 隔板类型:两面;间距:7.62mm;结构:1x2P;安装方式:直针;引脚位置:边脚;排数:1;额定电流:24A;额定电压 | {"Supplier Part": "C430662", "Manufacturer": "DORABO(地博电气)", "Manufacturer Part": "DBT10-7.62-2P-BK-P", "Designator": "U?", "Name": "={Manufacturer Part}"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb5 (type 3) ---
+
+================================================================================
+## PROJECT: 采样\霍尔采样（电流）.eprj
+--- DEVICES (17) ---
+  sheet-symbol_a4 |  | {}
+  hvs-as3.3-5ma |  | {"Designator": "U?"}
+  hcs-lsp |  | {"Designator": "U?"}
+  power-vcc |  | {}
+  ground-gnd |  | {"Name": "GND"}
+  cap_0805 |  | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  ams1117-3.3_c6186 | 输出类型:固定;最大输入电压:-;输出电压:3.3V;最大输出电流:1A;电源纹波抑制比(PSRR):72dB@(120 | {"Supplier Part": "C6186", "Manufacturer": "AMS", "Manufacturer Part": "AMS1117-3.3", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  cr3w-22ω±5%-9t73 | 电阻类型:碳膜电阻;阻值:22Ω;精度:±5%;功率:3W;温度系数:±350ppm/℃; | {"Supplier Part": "C2903394", "Manufacturer": "VO(翔胜)", "Manufacturer Part": "CR3W-22Ω±5%-9T73", "Designator": "U?", "Value": "22Ω", "Name": "={Value}"}
+  bwsma-ke-z001_c496549 | 连接器类型:板端;接口类型:内孔;端口数量:1;接口直径:-;接口长度/高度:-;频率-最大值:-;射频系列:SMA;阻 | {"Supplier Part": "C496549", "Manufacturer": "BAT WIRELESS(蝙蝠无线)", "Manufacturer Part": "BWSMA-KE-Z001", "Designator": "RF?", "Name": "={Manufacturer Part}"}
+  zx-xh2.54-2pzz | 插针结构:1x2P;间距:2.54mm;安装方式:直插;参考系列:XH;总PIN数:2P;排数:1;每排PIN数:2;行 | {"Supplier Part": "C7429632", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-XH2.54-2PZZ", "Designator": "CN?", "Name": "={Manufacturer Part}"}
+  power-5v | Power-5V | {}
+  ncd0805r1 | 灯头类型:-;发光颜色:红色;正向电压(VF):1.6V~2.6V;功率:65mW;正向电流:20mA;主波长:615n | {"Supplier Part": "C84256", "Manufacturer": "国星光电", "Manufacturer Part": "NCD0805R1", "Designator": "LED?", "Name": "={Manufacturer Part}"}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  m2螺丝 |  | {"Designator": "SCREW?"}
+  hdr-f_2.54_1x2p |  | {"Designator": "H?", "Supplier Part": "C49661"}
+  xkb8080-z | 自锁/无锁:自锁;安装方式:直插;触点电流:100mA;额定电压 (AC):250V;额定电压 (DC):30V;带灯: | {"Supplier Part": "C318860", "Manufacturer": "XKB Connectivity(中国星坤)", "Manufacturer Part": "XKB8080-Z", "Designator": "SW?", "Name": "={Manufacturer Part}"}
+  dbt10-7.62-2p-bk-p | 隔板类型:两面;间距:7.62mm;结构:1x2P;安装方式:直针;引脚位置:边脚;排数:1;额定电流:24A;额定电压 | {"Supplier Part": "C430662", "Manufacturer": "DORABO(地博电气)", "Manufacturer Part": "DBT10-7.62-2P-BK-P", "Designator": "U?", "Name": "={Manufacturer Part}"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb5 (type 3) ---
+
+================================================================================
+## PROJECT: 驱动\IR2104.eprj
+--- DEVICES (13) ---
+  sheet-symbol_a4 |  | {}
+  ir2104strpbf-jsm | 驱动配置:高低侧;负载类型:MOSFET;峰值灌电流:600mA;峰值拉电流:300mA;电源电压:10V~20V; | {"Supplier Part": "C5804631", "Manufacturer": "JSMSEMI(杰盛微)", "Manufacturer Part": "IR2104STRPBF-JSM", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  power-vcc |  | {}
+  ground-gnd |  | {"Name": "GND"}
+  hdr-f_2.54_1x5p |  | {"Designator": "H?", "Supplier Part": "C50950"}
+  152ec0400 | 容值:10uF;精度:±20%;额定电压:50V;纹波电流:54mA@100kHz;等效串联电阻:-; | {"Supplier Part": "C6718381", "Manufacturer": "KNSCHA(科尼盛)", "Manufacturer Part": "152EC0400", "Designator": "U?", "Value": "10uF", "Name": "={Value}"}
+  cap_0805 |  | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  hdr-f_2.54_2x4 |  | {"Designator": "H?", "Supplier Part": "C92271"}
+  ss520_c2986111 | 正向压降(Vf):920mV@5A;直流反向耐压(Vr):200V;平均整流电流(Io):5A; | {"Supplier Part": "C2986111", "Manufacturer": "GOODWORK(固得沃克)", "Manufacturer Part": "SS520", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  ss14_c727050 | 二极管配置:独立式;正向压降(Vf):550mV@1A;直流反向耐压(Vr):40V;平均整流电流(Io):1A; | {"Supplier Part": "C727050", "Manufacturer": "TWGMC(台湾迪嘉)", "Manufacturer Part": "SS14", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  ncd0805r1 | 灯头类型:-;发光颜色:红色;正向电压(VF):1.6V~2.6V;功率:65mW;正向电流:20mA;主波长:615n | {"Supplier Part": "C84256", "Manufacturer": "国星光电", "Manufacturer Part": "NCD0805R1", "Designator": "LED?", "Name": "={Manufacturer Part}"}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  ams1117-3.3_c6186 | 输出类型:固定;最大输入电压:-;输出电压:3.3V;最大输出电流:1A;电源纹波抑制比(PSRR):72dB@(120 | {"Supplier Part": "C6186", "Manufacturer": "AMS", "Manufacturer Part": "AMS1117-3.3", "Designator": "U?", "Name": "={Manufacturer Part}"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb4 (type 3) ---
+
+================================================================================
+## PROJECT: 驱动\IR2110.eprj
+--- DEVICES (11) ---
+  sheet-symbol_a4 |  | {}
+  pz254v-11-05p | 插针结构:1x5P;间距:2.54mm;行距:-;圆针/方针:方针;安装类型:直插;排数:单排;总PIN位数:5P;额定 | {"Supplier Part": "C492404", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-11-05P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  power-vcc |  | {}
+  cap_0805 |  | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  ground-gnd |  | {"Name": "GND"}
+  ir2110strpbf | 驱动配置:半桥;负载类型:MOSFET；IGBT;驱动通道数:2;峰值灌电流:2A;峰值拉电流:2A;电源电压:3.3V | {"Supplier Part": "C2968", "Manufacturer": "Infineon(英飞凌)", "Manufacturer Part": "IR2110STRPBF", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  fr107_c2892324 | 二极管配置:-;正向压降(Vf):1.3V@1A;直流反向耐压(Vr):1kV;平均整流电流(Io):1A;反向恢复时间 | {"Supplier Part": "C2892324", "Manufacturer": "YONGYUTAI(永裕泰)", "Manufacturer Part": "FR107", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  pz254v-12-8p | 插针结构:2x4P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数: | {"Supplier Part": "C492421", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-8P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  152ec0400 | 容值:10uF;精度:±20%;额定电压:50V;纹波电流:54mA@100kHz;等效串联电阻:-; | {"Supplier Part": "C6718381", "Manufacturer": "KNSCHA(科尼盛)", "Manufacturer Part": "152EC0400", "Designator": "U?", "Value": "10uF", "Name": "={Value}"}
+  b1205s-1w_c478977 | 输入电压(DC):10.8V~13.2V;输出电压:5V;输出功率:1W; | {"Supplier Part": "C478977", "Manufacturer": "NYBOXING(尼博星)", "Manufacturer Part": "B1205S-1W", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb2 (type 3) ---
+--- DOC: pcb4 (type 3) ---
+
+================================================================================
+## PROJECT: 驱动\IR2113驱动电路.eprj2
+--- DEVICES (18) ---
+  sheet-symbol_a4 |  | {}
+  ir2113spbf | 驱动配置:半桥;负载类型:MOSFET；IGBT;驱动通道数:2;峰值灌电流:2A;峰值拉电流:2A;电源电压:3.3V | {"Supplier Part": "C537556", "Manufacturer": "Infineon(英飞凌)", "Manufacturer Part": "IR2113SPBF", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  si8261bcd-c-isr |  | {"Supplier Part": "C2836039", "Manufacturer": "SKYWORKS/SILICON LABS(芯科)", "Manufacturer Part": "SI8261BCD-C-ISR", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  ground-gnd |  | {"Name": "GND"}
+  power-vcc |  | {}
+  pz254v-11-05p | 插针结构:1x5P;间距:2.54mm;行距:-;圆针/方针:方针;安装类型:直插;排数:单排;总PIN位数:5P;额定 | {"Supplier Part": "C492404", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-11-05P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  zx-pz2.54-2-5pzz | 插针结构:2x5P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数: | {"Supplier Part": "C7501276", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-PZ2.54-2-5PZZ", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  pz254v-12-8p | 插针结构:2x4P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数: | {"Supplier Part": "C492421", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-8P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  cap_0805 |  | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  fr107_c2892324 | 二极管配置:-;正向压降(Vf):1.3V@1A;直流反向耐压(Vr):1kV;平均整流电流(Io):1A;反向恢复时间 | {"Supplier Part": "C2892324", "Manufacturer": "YONGYUTAI(永裕泰)", "Manufacturer Part": "FR107", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  01ec1385 | 容值:100uF;精度:±20%;额定电压:16V;纹波电流:170mA@100kHz;等效串联电阻:700mΩ@100 | {"Supplier Part": "C2831771", "Manufacturer": "KNSCHA(科尼盛)", "Manufacturer Part": "01EC1385", "Designator": "C?", "Value": "100uF", "Name": "={Value}"}
+  cyhcpl2630s(tp1) |  | {"Supplier Part": "C3018813", "Manufacturer": "OCIC(卓睿科)", "Manufacturer Part": "CYHCPL2630S(TP1)", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  hcpl2630sd | 输入类型:DC;电源电压:4.5V~5.5V;共模瞬变抗扰度CMTI:10kV/us;数据速率:10Mbit/s;传播延 | {"Supplier Part": "C46037", "Manufacturer": "onsemi(安森美)", "Manufacturer Part": "HCPL2630SD", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  power-5v | Power-5V | {}
+  ground-agnd |  | {"Name": "AGND"}
+  ss520_c2986111 | 正向压降(Vf):920mV@5A;直流反向耐压(Vr):200V;平均整流电流(Io):5A; | {"Supplier Part": "C2986111", "Manufacturer": "GOODWORK(固得沃克)", "Manufacturer Part": "SS520", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  ams1117-3.3_c5250992 | 输出类型：固定 输出极性：正 最大输入电压：18V 输出电压：3.3V 输出电流：1A 电源纹波抑制比(PSRR)：60 | {"Supplier Part": "C5250992", "Manufacturer": "TWGMC(台湾迪嘉)", "Manufacturer Part": "AMS1117-3.3", "Designator": "U?", "Name": "={Manufacturer Part}"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb2 (type 3) ---
+--- DOC: 拼板 (type 3) ---
+
+================================================================================
+## PROJECT: 驱动\IR2113驱动电路（带光耦HCPL2630SD隔离反相.eprj
+--- DEVICES (21) ---
+  sheet-symbol_a4 |  | {}
+  ir2113spbf | 驱动配置:半桥;负载类型:MOSFET；IGBT;驱动通道数:2;峰值灌电流:2A;峰值拉电流:2A;电源电压:3.3V | {"Supplier Part": "C537556", "Manufacturer": "Infineon(英飞凌)", "Manufacturer Part": "IR2113SPBF", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  si8261bcd-c-isr |  | {"Supplier Part": "C2836039", "Manufacturer": "SKYWORKS/SILICON LABS(芯科)", "Manufacturer Part": "SI8261BCD-C-ISR", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  ground-gnd |  | {"Name": "GND"}
+  power-vcc |  | {}
+  pz254v-11-05p | 插针结构:1x5P;间距:2.54mm;行距:-;圆针/方针:方针;安装类型:直插;排数:单排;总PIN位数:5P;额定 | {"Supplier Part": "C492404", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-11-05P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  zx-pz2.54-2-5pzz | 插针结构:2x5P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数: | {"Supplier Part": "C7501276", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-PZ2.54-2-5PZZ", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  pz254v-12-8p | 插针结构:2x4P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数: | {"Supplier Part": "C492421", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-8P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  cap_0805 |  | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  fr107_c2892324 | 二极管配置:-;正向压降(Vf):1.3V@1A;直流反向耐压(Vr):1kV;平均整流电流(Io):1A;反向恢复时间 | {"Supplier Part": "C2892324", "Manufacturer": "YONGYUTAI(永裕泰)", "Manufacturer Part": "FR107", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  01ec1385 | 容值:100uF;精度:±20%;额定电压:16V;纹波电流:170mA@100kHz;等效串联电阻:700mΩ@100 | {"Supplier Part": "C2831771", "Manufacturer": "KNSCHA(科尼盛)", "Manufacturer Part": "01EC1385", "Designator": "C?", "Value": "100uF", "Name": "={Value}"}
+  cyhcpl2630s(tp1) |  | {"Supplier Part": "C3018813", "Manufacturer": "OCIC(卓睿科)", "Manufacturer Part": "CYHCPL2630S(TP1)", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  hcpl2630sd | 输入类型:DC;电源电压:4.5V~5.5V;共模瞬变抗扰度CMTI:10kV/us;数据速率:10Mbit/s;传播延 | {"Supplier Part": "C46037", "Manufacturer": "onsemi(安森美)", "Manufacturer Part": "HCPL2630SD", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  power-5v | Power-5V | {}
+  ground-agnd |  | {"Name": "AGND"}
+  ss520_c2986111 | 正向压降(Vf):920mV@5A;直流反向耐压(Vr):200V;平均整流电流(Io):5A; | {"Supplier Part": "C2986111", "Manufacturer": "GOODWORK(固得沃克)", "Manufacturer Part": "SS520", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  ams1117-3.3_c5250992 | 输出类型：固定 输出极性：正 最大输入电压：18V 输出电压：3.3V 输出电流：1A 电源纹波抑制比(PSRR)：60 | {"Supplier Part": "C5250992", "Manufacturer": "TWGMC(台湾迪嘉)", "Manufacturer Part": "AMS1117-3.3", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  ll4148_c435829 | 二极管配置:-;正向压降(Vf):1V@10mA;直流反向耐压(Vr):75V;整流电流:200mA;反向恢复时间(tr | {"Supplier Part": "C435829", "Manufacturer": "MDD(辰达半导体)", "Manufacturer Part": "LL4148", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  sn74lvc2g04dbvr | 电源电压:1.65V~5.5V;供电电流(最大值):10uA;电路数:2;最大传播延迟(tpd):3.2ns@5V,50 | {"Supplier Part": "C10428", "Manufacturer": "TI(德州仪器)", "Manufacturer Part": "SN74LVC2G04DBVR", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  hgc1206r5106k500nspj | 容值:10uF;精度:±10%;额定电压:50V;材质(温度系数):X5R; | {"Supplier Part": "C7432781", "Manufacturer": "Chinocera(华瓷)", "Manufacturer Part": "HGC1206R5106K500NSPJ", "Designator": "C?", "Value": "10uF", "Name": "={Value}"}
+--- DOC: p1 (type 1) ---
+--- DOC: 拼板 (type 3) ---
+--- DOC: pcb2 (type 3) ---
+
+================================================================================
+## PROJECT: 驱动\IR2113驱动电路（带光耦HCPL2630SD隔离）.eprj
+--- DEVICES (21) ---
+  sheet-symbol_a4 |  | {}
+  ir2113spbf | 驱动配置:半桥;负载类型:MOSFET；IGBT;驱动通道数:2;峰值灌电流:2A;峰值拉电流:2A;电源电压:3.3V | {"Supplier Part": "C537556", "Manufacturer": "Infineon(英飞凌)", "Manufacturer Part": "IR2113SPBF", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  si8261bcd-c-isr |  | {"Supplier Part": "C2836039", "Manufacturer": "SKYWORKS/SILICON LABS(芯科)", "Manufacturer Part": "SI8261BCD-C-ISR", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  ground-gnd |  | {"Name": "GND"}
+  power-vcc |  | {}
+  pz254v-11-05p | 插针结构:1x5P;间距:2.54mm;行距:-;圆针/方针:方针;安装类型:直插;排数:单排;总PIN位数:5P;额定 | {"Supplier Part": "C492404", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-11-05P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  zx-pz2.54-2-5pzz | 插针结构:2x5P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数: | {"Supplier Part": "C7501276", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-PZ2.54-2-5PZZ", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  pz254v-12-8p | 插针结构:2x4P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数: | {"Supplier Part": "C492421", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-8P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  cap_0805 |  | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  fr107_c2892324 | 二极管配置:-;正向压降(Vf):1.3V@1A;直流反向耐压(Vr):1kV;平均整流电流(Io):1A;反向恢复时间 | {"Supplier Part": "C2892324", "Manufacturer": "YONGYUTAI(永裕泰)", "Manufacturer Part": "FR107", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  01ec1385 | 容值:100uF;精度:±20%;额定电压:16V;纹波电流:170mA@100kHz;等效串联电阻:700mΩ@100 | {"Supplier Part": "C2831771", "Manufacturer": "KNSCHA(科尼盛)", "Manufacturer Part": "01EC1385", "Designator": "C?", "Value": "100uF", "Name": "={Value}"}
+  cyhcpl2630s(tp1) |  | {"Supplier Part": "C3018813", "Manufacturer": "OCIC(卓睿科)", "Manufacturer Part": "CYHCPL2630S(TP1)", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  hcpl2630sd | 输入类型:DC;电源电压:4.5V~5.5V;共模瞬变抗扰度CMTI:10kV/us;数据速率:10Mbit/s;传播延 | {"Supplier Part": "C46037", "Manufacturer": "onsemi(安森美)", "Manufacturer Part": "HCPL2630SD", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  power-5v | Power-5V | {}
+  ground-agnd |  | {"Name": "AGND"}
+  ss520_c2986111 | 正向压降(Vf):920mV@5A;直流反向耐压(Vr):200V;平均整流电流(Io):5A; | {"Supplier Part": "C2986111", "Manufacturer": "GOODWORK(固得沃克)", "Manufacturer Part": "SS520", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  ams1117-3.3_c5250992 | 输出类型：固定 输出极性：正 最大输入电压：18V 输出电压：3.3V 输出电流：1A 电源纹波抑制比(PSRR)：60 | {"Supplier Part": "C5250992", "Manufacturer": "TWGMC(台湾迪嘉)", "Manufacturer Part": "AMS1117-3.3", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  ll4148_c435829 | 二极管配置:-;正向压降(Vf):1V@10mA;直流反向耐压(Vr):75V;整流电流:200mA;反向恢复时间(tr | {"Supplier Part": "C435829", "Manufacturer": "MDD(辰达半导体)", "Manufacturer Part": "LL4148", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  cga0603x5r106k100jt | 容值:10uF;精度:±10%;额定电压:10V;材质(温度系数):X5R; | {"Supplier Part": "C6119842", "Manufacturer": "HRE(芯声)", "Manufacturer Part": "CGA0603X5R106K100JT", "Designator": "C?", "Value": "10uF", "Name": "={Value}"}
+  hgc1206r5106k500nspj | 容值:10uF;精度:±10%;额定电压:50V;材质(温度系数):X5R; | {"Supplier Part": "C7432781", "Manufacturer": "Chinocera(华瓷)", "Manufacturer Part": "HGC1206R5106K500NSPJ", "Designator": "C?", "Value": "10uF", "Name": "={Value}"}
+--- DOC: p1 (type 1) ---
+--- DOC: 拼板 (type 3) ---
+--- DOC: pcb2 (type 3) ---
+
+================================================================================
+## PROJECT: 驱动\TLP250.eprj2
+--- DEVICES (13) ---
+  sheet-symbol_a4 |  | {}
+  tlp250h(tp1,f) | 输入类型:DC;电源电压:10V~30V;共模瞬变抗扰度CMTI:40kV/us;传播延迟tpLH/tpHL:500ns | {"Supplier Part": "C3002258", "Manufacturer": "TOSHIBA(东芝)", "Manufacturer Part": "TLP250H(TP1,F)", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  b1212s-1wr3_c7465190 | B1212S-1WR3型号是定电压输入,隔离非稳压单路输出的DC/DC模块电源产品；输入电压12Vdc，输出电压12Vd | {"Supplier Part": "C7465190", "Manufacturer": "EVISUN(易成)", "Manufacturer Part": "B1212S-1WR3", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  power-vcc |  | {}
+  ground-gnd |  | {"Name": "GND"}
+  0805w8f1002t5e_c17414 | 电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:125mW;最大工作电压:150V;温度系数:±100ppm/℃ | {"Supplier Part": "C17414", "Manufacturer": "UNI-ROYAL(厚声)", "Manufacturer Part": "0805W8F1002T5E", "Designator": "R?", "Value": "10kΩ", "Name": "={Value}"}
+  cga0805x5r476m100mt | 容值:47uF;精度:±20%;额定电压:10V;温度系数:X5R; | {"Supplier Part": "C6119904", "Manufacturer": "HRE(芯声)", "Manufacturer Part": "CGA0805X5R476M100MT", "Designator": "C?", "Value": "47uF", "Name": "={Value}"}
+  hgc1206r5106k500nspj | 容值:10uF;精度:±10%;额定电压:50V;温度系数:X5R; | {"Supplier Part": "C7432781", "Manufacturer": "Chinocera(华瓷)", "Manufacturer Part": "HGC1206R5106K500NSPJ", "Designator": "C?", "Value": "10uF", "Name": "={Value}"}
+  us1g-e3/61t | 二极管配置:-;正向压降(Vf):1V@1A;直流反向耐压(Vr):400V;平均整流电流(Io):1A;反向恢复时间( | {"Supplier Part": "C82645", "Manufacturer": "VISHAY(威世)", "Manufacturer Part": "US1G-E3/61T", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  pz254v-11-05p | 插针结构:1x5P;间距:2.54mm;行距:-;圆针/方针:方针;安装类型:直插;排数:单排;总PIN位数:5P;额定 | {"Supplier Part": "C492404", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-11-05P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  pz254v-12-8p | 插针结构:2x4P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数: | {"Supplier Part": "C492421", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-8P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  xh-5aw | 插针结构:1x5P;间距:2.54mm;安装方式:弯插;参考系列:XH;总PIN数:5P;排数:1;每排PIN数:5;行 | {"Supplier Part": "C2908614", "Manufacturer": "HCTL(华灿天禄)", "Manufacturer Part": "XH-5AW", "Designator": "CN?", "Name": "={Manufacturer Part}"}
+  pz254r-12-8p | 插针结构:2x4P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装方式:弯插;排数:双排;总PIN位数: | {"Supplier Part": "C492432", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254R-12-8P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb1 (type 3) ---
+--- DOC: pcb1_1 (type 3) ---
+
+================================================================================
+## PROJECT: 驱动\UCC21520驱动.eprj2
+--- DEVICES (0) ---
+
+================================================================================
+## PROJECT: 驱动\光耦隔离驱动去自举电路二极管版.eprj
+--- DEVICES (17) ---
+  01ec1385 | 容值:100uF;精度:±20%;额定电压:16V;纹波电流:170mA@100kHz;等效串联电阻:700mΩ@100 | {"Supplier Part": "C2831771", "Manufacturer": "KNSCHA(科尼盛)", "Manufacturer Part": "01EC1385", "Designator": "C?", "Value": "100uF", "Name": "={Value}"}
+  b1212s-1wr3_c7465190 | B1212S-1WR3型号是定电压输入,隔离非稳压单路输出的DC/DC模块电源产品；输入电压12Vdc，输出电压12Vd | {"Supplier Part": "C7465190", "Manufacturer": "EVISUN(易成)", "Manufacturer Part": "B1212S-1WR3", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  cap_0805 |  | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  fr107_c2892324 | 二极管配置:-;正向压降(Vf):1.3V@1A;直流反向耐压(Vr):1kV;平均整流电流(Io):1A;反向恢复时间 | {"Supplier Part": "C2892324", "Manufacturer": "YONGYUTAI(永裕泰)", "Manufacturer Part": "FR107", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  ground-gnd |  | {"Name": "GND"}
+  hcpl2630sd | 输入类型:DC;电源电压:4.5V~5.5V;共模瞬变抗扰度CMTI:10kV/us;数据速率:10Mbit/s;传播延 | {"Supplier Part": "C46037", "Manufacturer": "onsemi(安森美)", "Manufacturer Part": "HCPL2630SD", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  ir2113spbf | 驱动配置:半桥;负载类型:MOSFET；IGBT;驱动通道数:2;峰值灌电流:2A;峰值拉电流:2A;电源电压:3.3V | {"Supplier Part": "C537556", "Manufacturer": "Infineon(英飞凌)", "Manufacturer Part": "IR2113SPBF", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  ll4148_c435829 | 二极管配置:-;正向压降(Vf):1V@10mA;直流反向耐压(Vr):75V;整流电流:200mA;反向恢复时间(tr | {"Supplier Part": "C435829", "Manufacturer": "MDD(辰达半导体)", "Manufacturer Part": "LL4148", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  power-5v | Power-5V | {}
+  power-vcc |  | {}
+  pz254v-11-05p | 插针结构:1x5P;间距:2.54mm;行距:-;圆针/方针:方针;安装类型:直插;排数:单排;总PIN位数:5P;额定 | {"Supplier Part": "C492404", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-11-05P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  pz254v-12-8p | 插针结构:2x4P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数: | {"Supplier Part": "C492421", "Manufacturer": "XFCN(兴飞)", "Manufacturer Part": "PZ254V-12-8P", "Designator": "H?", "Name": "={Manufacturer Part}"}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+  sheet-symbol_a4 |  | {}
+  ss520_c2986111 | 正向压降(Vf):920mV@5A;直流反向耐压(Vr):200V;平均整流电流(Io):5A; | {"Supplier Part": "C2986111", "Manufacturer": "GOODWORK(固得沃克)", "Manufacturer Part": "SS520", "Designator": "D?", "Name": "={Manufacturer Part}"}
+  cl21a106kaynnne_c15850 | 容值:10uF;精度:±10%;额定电压:25V;材质(温度系数):X5R; | {"Supplier Part": "C15850", "Manufacturer": "SAMSUNG(三星)", "Manufacturer Part": "CL21A106KAYNNNE", "Designator": "C?", "Value": "10uF", "Name": "={Value}"}
+  ncd0805r1 | 灯头类型:-;发光颜色:红色;正向电压(VF):1.6V~2.6V;功率:65mW;正向电流:20mA;主波长:615n | {"Supplier Part": "C84256", "Manufacturer": "国星光电", "Manufacturer Part": "NCD0805R1", "Designator": "LED?", "Name": "={Manufacturer Part}"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb1 (type 3) ---
+
+================================================================================
+## PROJECT: 驱动\推挽驱动.eprj
+--- DEVICES (23) ---
+  sheet-symbol_a4 |  | {}
+  ucc27324d | 驱动配置:低边;负载类型:MOSFET;电源电压:4.5V~15V;峰值灌电流:4A;峰值拉电流:4A; | {"Supplier Part": "C354528", "Manufacturer": "TI(德州仪器)", "Manufacturer Part": "UCC27324D", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  irfb4410pbf | 类型:N沟道;漏源电压(Vdss):100V;连续漏极电流(Id):96A;功率(Pd):250W;导通电阻(RDS(o | {"Supplier Part": "C2631", "Manufacturer": "Infineon(英飞凌)", "Manufacturer Part": "IRFB4410PBF", "Designator": "Q?", "Name": "={Manufacturer Part}"}
+  res_0805 |  | {"Designator": "R?", "Supplier Part": "C319941", "Value": "10K", "Name": "={Value}"}
+  cap_0805 | 容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R; | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  ground-gnd |  | {"Name": "GND"}
+  power-vcc |  | {}
+  b3p-vh(lf)(sn) | 参考系列:VH;间距:3.96mm;插针结构:1x3P;排数:1;每排PIN数:3;行距:-;安装方式:-;触头材质:黄 | {"Supplier Part": "C160316", "Manufacturer": "JST", "Manufacturer Part": "B3P-VH(LF)(SN)", "Designator": "CN?", "Name": "={Manufacturer Part}"}
+  hdr-f_2.54_2x10 |  | {"Designator": "H?", "Supplier Part": "C30867"}
+  rc100m471lo16*26th-2a1e | 容值:470uF;精度:±20%;额定电压:100V;纹波电流:1.98A@100kHz; | {"Supplier Part": "C365811", "Manufacturer": "BERYL(绿宝石)", "Manufacturer Part": "RC100M471LO16*26TH-2A1E", "Designator": "C?", "Value": "470uF", "Name": "={Value}"}
+  cap_1206 |  | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  m3螺丝 |  | {"Designator": "TP?"}
+  kf7.62-2p | 隔板类型:两面;间距:7.62mm;结构:1x2P;安装方式:直针;引脚位置:边脚;排数:1;额定电流:24A;额定电压 | {"Supplier Part": "C707824", "Manufacturer": "KEFA(科发)", "Manufacturer Part": "KF7.62-2P", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  wj35h-8.25-3p-13-00a | 黑色 | {"Supplier Part": "C3031459", "Manufacturer": "KANGNEX(康奈克斯电气)", "Manufacturer Part": "WJ35H-8.25-3P-13-00A", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  hdr-f_2.54_2x2 |  | {"Designator": "H?", "Supplier Part": "C92273"}
+  xy2500v-f-3.5-3p | 连接器类型:板端/插座-闭口;结构:1x3P;间距:3.5mm;颜色:绿色;安装方式:直针;排数:1;每排PIN数:3; | {"Supplier Part": "C880555", "Manufacturer": "XINLAIYA(新莱亚)", "Manufacturer Part": "XY2500V-F-3.5-3P", "Designator": "CN?", "Name": "={Manufacturer Part}"}
+  dbt50b-9.5-3p-bk-p |  | {"Supplier Part": "C729812", "Manufacturer": "DORABO(地博电气)", "Manufacturer Part": "DBT50B-9.5-3P-BK-P", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  dbt10-7.62-3p-gn-p | 隔板类型:两面;间距:7.62mm;结构:1x3P;安装方式:直针;引脚位置:边脚;排数:1;额定电流:24A;额定电压 | {"Supplier Part": "C479936", "Manufacturer": "DORABO(地博电气)", "Manufacturer Part": "DBT10-7.62-3P-GN-P", "Designator": "U?", "Name": "={Manufacturer Part}"}
+  xkb8080-z | 自锁/无锁:自锁;安装方式:直插;触点电流:100mA;额定电压 (AC):250V;额定电压 (DC):30V;带灯: | {"Supplier Part": "C318860", "Manufacturer": "XKB Connectivity(中国星坤)", "Manufacturer Part": "XKB8080-Z", "Designator": "SW?", "Name": "={Manufacturer Part}"}
+  zx-xh2.54-2pzz | 插针结构:1x2P;间距:2.54mm;安装方式:直插;参考系列:XH;总PIN数:2P;排数:1;每排PIN数:2;行 | {"Supplier Part": "C7429632", "Manufacturer": "Megastar(兆星)", "Manufacturer Part": "ZX-XH2.54-2PZZ", "Designator": "CN?", "Name": "={Manufacturer Part}"}
+  cap_0805 |  | {"Designator": "C?", "Value": "100nF", "Name": "={Value}"}
+  ncd0805r1 | 灯头类型:-;发光颜色:红色;正向电压(VF):1.6V~2.6V;功率:65mW;正向电流:20mA;主波长:615n | {"Supplier Part": "C84256", "Manufacturer": "国星光电", "Manufacturer Part": "NCD0805R1", "Designator": "LED?", "Name": "={Manufacturer Part}"}
+  res_0805 |  | {"Designator": "R?", "Value": "10K", "Name": "={Value}"}
+--- DOC: p1 (type 1) ---
+--- DOC: pcb1 (type 3) ---

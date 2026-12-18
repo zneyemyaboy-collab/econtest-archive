@@ -1,0 +1,14 @@
+# 构建与临时输出
+/build/
+/tmp/
+/work/
+/MDK-ARM/G474/
+
+# 外部仿真目录联接，不纳入本固件仓库
+/电力电子主拓扑仿真/
+
+# Keil 本机生成文件
+/MDK-ARM/*.log
+/MDK-ARM/build_log.txt
+/MDK-ARM/JLinkLog.txt
+/MDK-ARM/*.uvguix.*

@@ -1,0 +1,156 @@
+﻿[
+  {
+    "inductance_uh_each": 250.0,
+    "kp_i": 7.5,
+    "kr_i": 200.0,
+    "pf": 0.992543480239514,
+    "input_current_thd_pct": 5.1153522772577,
+    "input_current_peak_a": 4.71637123904323,
+    "line_rms_v": [
+      32.080887508801744,
+      32.08185322599234,
+      32.08119595118657
+    ],
+    "line_thd_max_pct": 0.011608269963899204,
+    "phase_current_rms_a": [
+      2.0050482017291085,
+      2.0050892819183135,
+      2.0051085592485123
+    ],
+    "inductor_current_peak_max_a": 3.9005138890719446,
+    "pfc_mod_abs_max": 0.8803221196424954,
+    "passes_short_screen": true
+  },
+  {
+    "inductance_uh_each": 225.0,
+    "kp_i": 6.75,
+    "kr_i": 180.0,
+    "pf": 0.9911997079367705,
+    "input_current_thd_pct": 5.252759096880574,
+    "input_current_peak_a": 4.74710061979876,
+    "line_rms_v": [
+      32.0718220934625,
+      32.07279447664952,
+      32.07200148506179
+    ],
+    "line_thd_max_pct": 0.010583421661285253,
+    "phase_current_rms_a": [
+      2.004476097227295,
+      2.004525659739309,
+      2.0045368715038934
+    ],
+    "inductor_current_peak_max_a": 3.9396468832964557,
+    "pfc_mod_abs_max": 0.880112553844448,
+    "passes_short_screen": true
+  },
+  {
+    "inductance_uh_each": 200.0,
+    "kp_i": 6.0,
+    "kr_i": 160.0,
+    "pf": 0.9893345814685357,
+    "input_current_thd_pct": 5.424920180333732,
+    "input_current_peak_a": 4.786885995993671,
+    "line_rms_v": [
+      32.06261814669884,
+      32.06351301746199,
+      32.06276878098314
+    ],
+    "line_thd_max_pct": 0.010894292211592537,
+    "phase_current_rms_a": [
+      2.0039012671848724,
+      2.003947782447321,
+      2.0039571969614336
+    ],
+    "inductor_current_peak_max_a": 3.989506970031572,
+    "pfc_mod_abs_max": 0.8798930580191382,
+    "passes_short_screen": true
+  },
+  {
+    "inductance_uh_each": 175.0,
+    "kp_i": 5.25,
+    "kr_i": 140.0,
+    "pf": 0.9866388167361567,
+    "input_current_thd_pct": 5.646800489184615,
+    "input_current_peak_a": 4.842218857000848,
+    "line_rms_v": [
+      32.05316686987689,
+      32.05399494557946,
+      32.05331464750252
+    ],
+    "line_thd_max_pct": 0.014954275006706735,
+    "phase_current_rms_a": [
+      2.00331183498798,
+      2.003354354005171,
+      2.003363589963902
+    ],
+    "inductor_current_peak_max_a": 4.054413263349656,
+    "pfc_mod_abs_max": 0.8796628225077223,
+    "passes_short_screen": true
+  },
+  {
+    "inductance_uh_each": 150.0,
+    "kp_i": 4.5,
+    "kr_i": 120.0,
+    "pf": 0.9825367987150172,
+    "input_current_thd_pct": 5.943362588591202,
+    "input_current_peak_a": 4.921354940842672,
+    "line_rms_v": [
+      32.04351426081318,
+      32.04429166900377,
+      32.04360752735804
+    ],
+    "line_thd_max_pct": 0.016483855051103544,
+    "phase_current_rms_a": [
+      2.002707331218376,
+      2.0027500903965074,
+      2.0027559194806717
+    ],
+    "inductor_current_peak_max_a": 4.1489507653220326,
+    "pfc_mod_abs_max": 0.8793853128188629,
+    "passes_short_screen": true
+  },
+  {
+    "inductance_uh_each": 125.0,
+    "kp_i": 3.75,
+    "kr_i": 100.0,
+    "pf": 0.9758582724387441,
+    "input_current_thd_pct": 6.359362018835162,
+    "input_current_peak_a": 5.039205779176974,
+    "line_rms_v": [
+      32.03336864288155,
+      32.034026046109666,
+      32.0334005428257
+    ],
+    "line_thd_max_pct": 0.025072180934841065,
+    "phase_current_rms_a": [
+      2.00207317326791,
+      2.0021122675185343,
+      2.0021142612242246
+    ],
+    "inductor_current_peak_max_a": 4.283087595380999,
+    "pfc_mod_abs_max": 0.8790523366908986,
+    "passes_short_screen": false
+  },
+  {
+    "inductance_uh_each": 100.0,
+    "kp_i": 3.0,
+    "kr_i": 80.0,
+    "pf": 0.96393931768207,
+    "input_current_thd_pct": 6.98423449545572,
+    "input_current_peak_a": 5.231375260370617,
+    "line_rms_v": [
+      32.02244664624606,
+      32.02308239492678,
+      32.02245081561451
+    ],
+    "line_thd_max_pct": 0.013285770014206085,
+    "phase_current_rms_a": [
+      2.001389844177819,
+      2.001429318202793,
+      2.0014295786907015
+    ],
+    "inductor_current_peak_max_a": 4.506537458376827,
+    "pfc_mod_abs_max": 0.8785766282113078,
+    "passes_short_screen": false
+  }
+]

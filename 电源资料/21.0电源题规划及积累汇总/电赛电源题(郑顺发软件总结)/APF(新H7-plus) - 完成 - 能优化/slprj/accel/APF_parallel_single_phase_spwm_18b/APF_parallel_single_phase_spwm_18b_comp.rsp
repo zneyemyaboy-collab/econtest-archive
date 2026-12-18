@@ -1,0 +1,7 @@
+﻿-I"C:\Users\liaoliusheng\Desktop\电赛资料\电源资料\21.0电源题规划及积累汇总\电赛电源题(郑顺发软件总结)\APF(新H7-plus) - 完成 - 能优化"
+-I"C:\Users\liaoliusheng\Desktop\电赛资料\电源资料\21.0电源题规划及积累汇总\电赛电源题(郑顺发软件总结)\APF(新H7-plus) - 完成 - 能优化\slprj\accel\APF_parallel_single_phase_spwm_18b"
+-I"C:\Program Files\MATLAB\R2024b\extern\include"
+-I"C:\Program Files\MATLAB\R2024b\simulink\include"
+-I"C:\Program Files\MATLAB\R2024b\rtw\c\src"
+-I"C:\Program Files\MATLAB\R2024b\toolbox\physmod\powersys\facts\facts"
+-I"C:\Program Files\MATLAB\R2024b\toolbox\physmod\powersys\DR\DR"

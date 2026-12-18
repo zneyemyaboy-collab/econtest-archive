@@ -1,0 +1,9 @@
+#ifndef APF_parallel_single_phase_spwm_18b_acc_types_h_
+#define APF_parallel_single_phase_spwm_18b_acc_types_h_
+typedef struct P_RMS_APF_parallel_single_phase_spwm_18b_T_
+P_RMS_APF_parallel_single_phase_spwm_18b_T ; typedef struct
+P_TrueRMS_APF_parallel_single_phase_spwm_18b_T_
+P_TrueRMS_APF_parallel_single_phase_spwm_18b_T ; typedef struct
+P_APF_parallel_single_phase_spwm_18b_T_
+P_APF_parallel_single_phase_spwm_18b_T ;
+#endif

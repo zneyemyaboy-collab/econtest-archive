@@ -1,0 +1,122 @@
+#include "spwm.h"
+
+uint8_t PWM_flag;
+
+//高级定时器1SPWM配置
+void TIM1_SPWM_Init(u32 arr, u32 psc)
+{
+    GPIO_InitTypeDef GPIO_InitStructure;
+    TIM_TimeBaseInitTypeDef TIM_TimeBaseStructure;
+    TIM_OCInitTypeDef TIM_OCStruct;
+    TIM_BDTRInitTypeDef TIM_BDTRStruct;
+
+    // 使能定时器1和GPIO时钟
+    RCC_APB2PeriphClockCmd(RCC_APB2Periph_TIM1, ENABLE);
+    RCC_AHB1PeriphClockCmd(RCC_AHB1Periph_GPIOE, ENABLE);
+
+    // 将GPIO引脚复用为定时器功能
+    GPIO_PinAFConfig(GPIOE, GPIO_PinSource8, GPIO_AF_TIM1);
+    GPIO_PinAFConfig(GPIOE, GPIO_PinSource9, GPIO_AF_TIM1);
+    GPIO_PinAFConfig(GPIOE, GPIO_PinSource10, GPIO_AF_TIM1);
+    GPIO_PinAFConfig(GPIOE, GPIO_PinSource11, GPIO_AF_TIM1);
+
+    // 配置GPIO引脚
+    GPIO_InitStructure.GPIO_Pin = GPIO_Pin_8 | GPIO_Pin_9 | GPIO_Pin_10 | GPIO_Pin_11; // PE9, PE11, PE13
+    GPIO_InitStructure.GPIO_Mode = GPIO_Mode_AF;
+    GPIO_InitStructure.GPIO_Speed = GPIO_Speed_100MHz;
+    GPIO_InitStructure.GPIO_OType = GPIO_OType_PP;
+    GPIO_InitStructure.GPIO_PuPd = GPIO_PuPd_NOPULL;
+    GPIO_Init(GPIOE, &GPIO_InitStructure);
+		
+    // 定时器基本配置
+		TIM_DeInit(TIM1);
+    TIM_TimeBaseStructure.TIM_Prescaler = psc;      //定时器分频
+    TIM_TimeBaseStructure.TIM_Period = arr;         //自动重装载值
+    TIM_TimeBaseStructure.TIM_ClockDivision = TIM_CKD_DIV1;
+    TIM_TimeBaseStructure.TIM_CounterMode = TIM_CounterMode_Up; //向上计数模式
+    TIM_TimeBaseInit(TIM1, &TIM_TimeBaseStructure);
+    TIM_ITConfig(TIM1,TIM_IT_Update,ENABLE);
+		
+    // PWM通道配置
+    TIM_OCStruct.TIM_OCMode = TIM_OCMode_PWM1;
+    TIM_OCStruct.TIM_OutputState = TIM_OutputState_Enable;
+    TIM_OCStruct.TIM_OutputNState = TIM_OutputNState_Enable;
+    TIM_OCStruct.TIM_OCPolarity = TIM_OCPolarity_High;     //互补输出比较极性高
+    TIM_OCStruct.TIM_OCNPolarity = TIM_OCPolarity_High;    //输出比较极性高
+    TIM_OCStruct.TIM_OCIdleState = TIM_OCIdleState_Reset;  //当MOE=0重置输出比较空闲状态
+    TIM_OCStruct.TIM_OCNIdleState = TIM_OCNIdleState_Reset;
+    TIM_OCStruct.TIM_Pulse = arr/2;     /*占空比*/
+    TIM_OCStruct.TIM_OutputState = TIM_OutputState_Enable;
+		TIM_OCStruct.TIM_OutputNState = TIM_OutputNState_Enable;
+    TIM_OC1Init(TIM1, &TIM_OCStruct);
+    TIM_OC2Init(TIM1, &TIM_OCStruct);
+		TIM_OC1PreloadConfig(TIM1, TIM_OCPreload_Enable); // 预装载
+    TIM_OC2PreloadConfig(TIM1, TIM_OCPreload_Enable);
+
+    /*自动输出使能，断开，死区时间和锁定配置
+     *死区时间计算请参见参考手册*/
+    TIM_BDTRStruct.TIM_OSSRState = TIM_OSSRState_Enable;
+    TIM_BDTRStruct.TIM_OSSIState = TIM_OSSIState_Enable;
+    TIM_BDTRStruct.TIM_LOCKLevel = TIM_LOCKLevel_1;
+    TIM_BDTRStruct.TIM_DeadTime = 0x50;
+    TIM_BDTRStruct.TIM_Break = TIM_Break_Disable;
+    TIM_BDTRStruct.TIM_BreakPolarity = TIM_BreakPolarity_High;
+    TIM_BDTRStruct.TIM_AutomaticOutput = TIM_AutomaticOutput_Disable;
+    TIM_BDTRConfig(TIM1, &TIM_BDTRStruct);
+
+    // 使能定时器1
+    TIM_Cmd(TIM1, ENABLE);
+		
+	  CtrlPWM1Outputs(0);   //关闭PWM输出
+}
+
+void CtrlPWM1Outputs(uint8_t mode)
+{
+	 if(mode==1)
+	 {
+		  // 开启PWM通道
+			TIM_OC1PreloadConfig(TIM1, TIM_OCPreload_Enable);//预装载
+			TIM_OC2PreloadConfig(TIM1, TIM_OCPreload_Enable);
+			TIM_CtrlPWMOutputs(TIM1, ENABLE);  
+			PWM_flag=1;
+	 }
+	 else
+	 {
+		  // 关闭所有PWM输出
+		  PWM_flag=0;
+			TIM_OC1PreloadConfig(TIM1, TIM_OCPreload_Disable);//预装载
+			TIM_OC2PreloadConfig(TIM1, TIM_OCPreload_Disable);
+			TIM_CtrlPWMOutputs(TIM1, DISABLE);
+	 }
+}
+
+//通用定时器3中断初始化
+//arr：自动重装值。
+//psc：时钟预分频数
+//定时器溢出时间计算方法:Tout=((arr+1)*(psc+1))/Ft us.
+//Ft=定时器工作频率,单位:Mhz
+//这里使用的是定时器3!
+void TIM3_Int_Init(u16 arr,u16 psc)
+{
+	TIM_TimeBaseInitTypeDef TIM_TimeBaseInitStructure;
+	NVIC_InitTypeDef NVIC_InitStructure;
+	
+	RCC_APB1PeriphClockCmd(RCC_APB1Periph_TIM3,ENABLE);  ///使能TIM3时钟
+	
+  TIM_TimeBaseInitStructure.TIM_Period = arr; 	//自动重装载值
+	TIM_TimeBaseInitStructure.TIM_Prescaler=psc;  //定时器分频
+	TIM_TimeBaseInitStructure.TIM_CounterMode=TIM_CounterMode_Up; //向上计数模式
+	TIM_TimeBaseInitStructure.TIM_ClockDivision=TIM_CKD_DIV1; 
+	
+	TIM_TimeBaseInit(TIM3,&TIM_TimeBaseInitStructure);
+	
+	TIM_ITConfig(TIM3,TIM_IT_Update,ENABLE); //允许定时器3更新中断
+	TIM_Cmd(TIM3,ENABLE); //使能定时器3
+	
+	NVIC_InitStructure.NVIC_IRQChannel=TIM3_IRQn; //定时器3中断
+	NVIC_InitStructure.NVIC_IRQChannelPreemptionPriority=0x01; //抢占优先级1
+	NVIC_InitStructure.NVIC_IRQChannelSubPriority=0x03; //子优先级3
+	NVIC_InitStructure.NVIC_IRQChannelCmd=ENABLE;
+	NVIC_Init(&NVIC_InitStructure);
+	
+}

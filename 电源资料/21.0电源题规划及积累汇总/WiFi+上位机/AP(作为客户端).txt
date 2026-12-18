@@ -1,0 +1,15 @@
+AT+RESTORE //恢复出厂设置
+
+AT+CWMODE=2 //配置ESP8266模块为AP模式(即路由器模式，可以发出WiFi)
+
+AT+RST    //重启模块使AT+CWMODE=2模式生效
+
+AT+CWSAP="ESP","12345678",1,4//修改WiFi名称和密码等参数
+
+AT+CIPMUX=0 //启动单连接
+
+AT+CIPSTART="TCP","192.168.4.2",8086
+
+AT+CIPMODE=1
+
+AT+CIPSEND

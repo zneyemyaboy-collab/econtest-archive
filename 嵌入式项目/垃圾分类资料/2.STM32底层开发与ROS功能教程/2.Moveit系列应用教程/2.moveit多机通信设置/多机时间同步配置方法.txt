@@ -1,0 +1,23 @@
+服务器端（提供标准时间的一端）
+   ①sudo apt-get install ntp
+
+   ②在/etc/ntp.conf添加如下内容：
+       restrict 192.168.0.0 mask 255.255.255.0 nomodify notrap
+       server 127.127.1.0  
+       fudge 127.127.1.0 stratum 10
+       注意：ip地址192.168.0.0 应该设置为你的客户端的ip地址的网段，如果你的客户端的ip地址网段不是192.168.0.0需要自行更改
+
+
+     ③sudo /etc/init.d/ntp start
+        sudo service ntp start
+
+
+
+客户端（把服务器的时间设置为本地时间）：
+     ①sudo apt-get install ntp
+        sudo apt-get install ntpdate
+
+     ②运行：sudo  ntpdate  192.168.0.123  即可同步时间
+     注意：ip地址192.168.0.123应该更改为你的服务器端的ip地址
+
+注意：如果使用的是我们的小车和我们提供的虚拟机镜像，环境都是设置好的，只需要在客户端执行“sudo  ntpdate ip地址”即可同步时间

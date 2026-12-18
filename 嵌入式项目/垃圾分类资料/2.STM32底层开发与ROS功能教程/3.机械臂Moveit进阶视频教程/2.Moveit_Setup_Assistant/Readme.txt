@@ -1,0 +1,5 @@
+本次视频为第二部分，总共分为三个视频，可按需查看，视频中提及的下节Moveit_Config对应第三节的视频3.1 3.2
+视频中演示的夹爪示例图形可见文件内夹爪示例图形.pdf
+arm_demo.zip中含有本次视频中示例的arm_test.cpp，launch启动文件，CMakeLists以及Package.xml
+需拷贝替换至机械臂wheeltec_arm工作空间内的arm_demo文件夹再进行编译即可按照视频中运行test.launch
+需注意test.launch默认启动六自由度机械臂麦轮小车中的demo.launch（需确保的运行环境中含有功能包mini_mec_six_arm_moveit_config），如果想启动其他车型可对应修改路径

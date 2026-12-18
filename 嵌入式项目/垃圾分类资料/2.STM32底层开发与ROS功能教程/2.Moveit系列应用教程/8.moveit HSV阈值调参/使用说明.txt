@@ -1,0 +1,6 @@
+HSV调参运行命令：
+roslaunch wheeltec_arm_six    color_hsv_adjust.launch
+
+之后将想要调参的颜色放入rgb摄像头视野内，根据弹窗的二值图像及rgb图像进行hsv参数的调节。
+
+可以参考《六自由度机械臂小车使用手册》第二章的第九小节。

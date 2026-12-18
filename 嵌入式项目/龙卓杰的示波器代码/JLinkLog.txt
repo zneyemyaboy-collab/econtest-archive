@@ -1,0 +1,473 @@
+T4A54 004:612.061   SEGGER J-Link V7.94l Log File
+T4A54 004:612.192   DLL Compiled: Feb 29 2024 10:21:21
+T4A54 004:612.214   Logging started @ 2024-03-05 12:25
+T4A54 004:612.233   Process: D:\keil5\UV4\UV4.exe
+T4A54 004:612.257 - 4612.254ms
+T4A54 004:612.281 JLINK_SetWarnOutHandler(...)
+T4A54 004:612.301 - 0.022ms
+T4A54 004:612.322 JLINK_OpenEx(...)
+T4A54 004:614.371   
+  ***** Error: 
+T4A54 004:614.398   Cannot connect to J-Link.
+T4A54 004:614.450 - 2.126ms returns "Cannot connect to J-Link."
+T4A54 004:614.604 
+  ***** Warning: 
+T4A54 004:614.622 API Error: API JLINK_GetHardwareVersion function called before JLINKARM_Open()
+T4A54 004:614.641 JLINK_GetHardwareVersion()
+T4A54 004:616.129   
+  ***** Error: 
+T4A54 004:616.150   Cannot connect to J-Link.
+T4A54 004:616.180 - 1.539ms
+T4A54 005:767.577 JLINK_GetDLLVersion()
+T4A54 005:767.633 - 0.059ms returns 79412
+T4A54 005:767.669 
+  ***** Warning: 
+T4A54 005:767.705 API Error: API JLINK_CORE_GetFound function called before JLINKARM_Open()
+T4A54 005:767.744 JLINK_CORE_GetFound()
+T4A54 005:770.617   
+  ***** Error: 
+T4A54 005:770.664   Cannot connect to J-Link.
+T4A54 005:770.750 - 3.006ms
+T4A54 005:770.786 
+  ***** Warning: 
+T4A54 005:770.822 API Error: API JLINK_GetDebugInfo function called before JLINKARM_Open()
+T4A54 005:770.862 JLINK_GetDebugInfo(0x100 = JLINKARM_ROM_TABLE_ADDR_INDEX)
+T4A54 005:773.658   
+  ***** Error: 
+T4A54 005:773.714   Cannot connect to J-Link.
+T4A54 005:773.787 - 2.926ms
+T4A54 005:773.821 
+  ***** Warning: 
+T4A54 005:773.857 API Error: API JLINK_GetDebugInfo function called before JLINKARM_Open()
+T4A54 005:773.897 JLINK_GetDebugInfo(0x10F = JLINKARM_DEBUG_INFO_HAS_CORTEX_M_SECURITY_EXT_INDEX)
+T4A54 005:775.412   
+  ***** Error: 
+T4A54 005:775.431   Cannot connect to J-Link.
+T4A54 005:775.456 - 1.560ms
+T4A54 007:202.263 
+  ***** Warning: 
+T4A54 007:202.297 API Error: API JLINK_SetSpeed function called before JLINKARM_Open()
+T4A54 007:202.317 JLINK_SetSpeed(50000)
+T4A54 007:203.830   
+  ***** Error: 
+T4A54 007:203.856   Cannot connect to J-Link.
+T4A54 007:203.899 - 1.582ms
+T4A54 007:203.912 JLINK_HasError()
+T4A54 007:203.929 
+  ***** Warning: 
+T4A54 007:203.945 API Error: API JLINK_WriteMem function called before JLINKARM_Open()
+T4A54 007:203.961 JLINK_WriteMem(0x20000000, 0xA Bytes, ...)
+T4A54 007:205.274   
+  ***** Error: 
+T4A54 007:205.299   Cannot connect to J-Link.
+T4A54 007:205.333 - 1.372ms
+T4A54 007:205.349 
+  ***** Warning: 
+T4A54 007:205.365 API Error: API JLINK_ReadMem function called before JLINKARM_Open()
+T4A54 007:205.381 JLINK_ReadMem(0x20000000, 0xA Bytes, ...)
+T4A54 007:206.671   
+  ***** Error: 
+T4A54 007:206.692   Cannot connect to J-Link.
+T4A54 007:206.719 - 1.338ms
+T4A54 007:206.732 
+  ***** Warning: 
+T4A54 007:206.746 API Error: API JLINK_SetSpeed function called before JLINKARM_Open()
+T4A54 007:206.762 JLINK_SetSpeed(33000)
+T4A54 007:207.944   
+  ***** Error: 
+T4A54 007:207.961   Cannot connect to J-Link.
+T4A54 007:207.985 - 1.223ms
+T4A54 007:207.997 JLINK_HasError()
+T4A54 007:208.009 
+  ***** Warning: 
+T4A54 007:208.023 API Error: API JLINK_WriteMem function called before JLINKARM_Open()
+T4A54 007:208.038 JLINK_WriteMem(0x20000000, 0xA Bytes, ...)
+T4A54 007:209.287   
+  ***** Error: 
+T4A54 007:209.306   Cannot connect to J-Link.
+T4A54 007:209.332 - 1.293ms
+T4A54 007:209.344 
+  ***** Warning: 
+T4A54 007:209.359 API Error: API JLINK_ReadMem function called before JLINKARM_Open()
+T4A54 007:209.375 JLINK_ReadMem(0x20000000, 0xA Bytes, ...)
+T4A54 007:210.548   
+  ***** Error: 
+T4A54 007:210.565   Cannot connect to J-Link.
+T4A54 007:210.589 - 1.214ms
+T4A54 007:210.601 
+  ***** Warning: 
+T4A54 007:210.615 API Error: API JLINK_SetSpeed function called before JLINKARM_Open()
+T4A54 007:210.630 JLINK_SetSpeed(25000)
+T4A54 007:211.909   
+  ***** Error: 
+T4A54 007:211.926   Cannot connect to J-Link.
+T4A54 007:211.951 - 1.320ms
+T4A54 007:211.963 JLINK_HasError()
+T4A54 007:211.974 
+  ***** Warning: 
+T4A54 007:211.989 API Error: API JLINK_WriteMem function called before JLINKARM_Open()
+T4A54 007:212.038 JLINK_WriteMem(0x20000000, 0xA Bytes, ...)
+T4A54 007:213.350   
+  ***** Error: 
+T4A54 007:213.369   Cannot connect to J-Link.
+T4A54 007:213.398 - 1.360ms
+T4A54 007:213.410 
+  ***** Warning: 
+T4A54 007:213.425 API Error: API JLINK_ReadMem function called before JLINKARM_Open()
+T4A54 007:213.441 JLINK_ReadMem(0x20000000, 0xA Bytes, ...)
+T4A54 007:214.749   
+  ***** Error: 
+T4A54 007:214.767   Cannot connect to J-Link.
+T4A54 007:214.793 - 1.352ms
+T4A54 007:214.805 
+  ***** Warning: 
+T4A54 007:214.820 API Error: API JLINK_SetSpeed function called before JLINKARM_Open()
+T4A54 007:214.836 JLINK_SetSpeed(20000)
+T4A54 007:216.011   
+  ***** Error: 
+T4A54 007:216.029   Cannot connect to J-Link.
+T4A54 007:216.053 - 1.217ms
+T4A54 007:216.064 JLINK_HasError()
+T4A54 007:216.075 
+  ***** Warning: 
+T4A54 007:216.089 API Error: API JLINK_WriteMem function called before JLINKARM_Open()
+T4A54 007:216.105 JLINK_WriteMem(0x20000000, 0xA Bytes, ...)
+T4A54 007:217.384   
+  ***** Error: 
+T4A54 007:217.401   Cannot connect to J-Link.
+T4A54 007:217.426 - 1.321ms
+T4A54 007:217.438 
+  ***** Warning: 
+T4A54 007:217.453 API Error: API JLINK_ReadMem function called before JLINKARM_Open()
+T4A54 007:217.469 JLINK_ReadMem(0x20000000, 0xA Bytes, ...)
+T4A54 007:218.792   
+  ***** Error: 
+T4A54 007:218.813   Cannot connect to J-Link.
+T4A54 007:218.843 - 1.373ms
+T4A54 007:218.855 
+  ***** Warning: 
+T4A54 007:218.869 API Error: API JLINK_SetSpeed function called before JLINKARM_Open()
+T4A54 007:218.885 JLINK_SetSpeed(10000)
+T4A54 007:220.064   
+  ***** Error: 
+T4A54 007:220.081   Cannot connect to J-Link.
+T4A54 007:220.109 - 1.224ms
+T4A54 007:220.120 JLINK_HasError()
+T4A54 007:220.132 
+  ***** Warning: 
+T4A54 007:220.145 API Error: API JLINK_WriteMem function called before JLINKARM_Open()
+T4A54 007:220.161 JLINK_WriteMem(0x20000000, 0xA Bytes, ...)
+T4A54 007:221.657   
+  ***** Error: 
+T4A54 007:221.683   Cannot connect to J-Link.
+T4A54 007:221.710 - 1.550ms
+T4A54 007:221.723 
+  ***** Warning: 
+T4A54 007:221.737 API Error: API JLINK_ReadMem function called before JLINKARM_Open()
+T4A54 007:221.753 JLINK_ReadMem(0x20000000, 0xA Bytes, ...)
+T4A54 007:223.087   
+  ***** Error: 
+T4A54 007:223.105   Cannot connect to J-Link.
+T4A54 007:223.131 - 1.378ms
+T4A54 007:223.143 
+  ***** Warning: 
+T4A54 007:223.157 API Error: API JLINK_SetSpeed function called before JLINKARM_Open()
+T4A54 007:223.173 JLINK_SetSpeed(5000)
+T4A54 007:224.405   
+  ***** Error: 
+T4A54 007:224.424   Cannot connect to J-Link.
+T4A54 007:224.449 - 1.276ms
+T4A54 007:224.460 JLINK_HasError()
+T4A54 007:224.472 
+  ***** Warning: 
+T4A54 007:224.486 API Error: API JLINK_WriteMem function called before JLINKARM_Open()
+T4A54 007:224.501 JLINK_WriteMem(0x20000000, 0xA Bytes, ...)
+T4A54 007:225.861   
+  ***** Error: 
+T4A54 007:225.878   Cannot connect to J-Link.
+T4A54 007:225.904 - 1.403ms
+T4A54 007:225.916 
+  ***** Warning: 
+T4A54 007:225.930 API Error: API JLINK_ReadMem function called before JLINKARM_Open()
+T4A54 007:225.945 JLINK_ReadMem(0x20000000, 0xA Bytes, ...)
+T4A54 007:227.114   
+  ***** Error: 
+T4A54 007:227.131   Cannot connect to J-Link.
+T4A54 007:227.155 - 1.209ms
+T4A54 007:227.166 
+  ***** Warning: 
+T4A54 007:227.181 API Error: API JLINK_SetSpeed function called before JLINKARM_Open()
+T4A54 007:227.196 JLINK_SetSpeed(3000)
+T4A54 007:228.529   
+  ***** Error: 
+T4A54 007:228.547   Cannot connect to J-Link.
+T4A54 007:228.573 - 1.377ms
+T4A54 007:228.584 JLINK_HasError()
+T4A54 007:228.595 
+  ***** Warning: 
+T4A54 007:228.609 API Error: API JLINK_WriteMem function called before JLINKARM_Open()
+T4A54 007:228.624 JLINK_WriteMem(0x20000000, 0xA Bytes, ...)
+T4A54 007:229.844   
+  ***** Error: 
+T4A54 007:229.862   Cannot connect to J-Link.
+T4A54 007:229.889 - 1.264ms
+T4A54 007:229.901 
+  ***** Warning: 
+T4A54 007:229.916 API Error: API JLINK_ReadMem function called before JLINKARM_Open()
+T4A54 007:229.931 JLINK_ReadMem(0x20000000, 0xA Bytes, ...)
+T4A54 007:231.233   
+  ***** Error: 
+T4A54 007:231.250   Cannot connect to J-Link.
+T4A54 007:231.278 - 1.347ms
+T4A54 007:231.290 
+  ***** Warning: 
+T4A54 007:231.309 API Error: API JLINK_SetSpeed function called before JLINKARM_Open()
+T4A54 007:231.323 JLINK_SetSpeed(2000)
+T4A54 007:232.503   
+  ***** Error: 
+T4A54 007:232.520   Cannot connect to J-Link.
+T4A54 007:232.544 - 1.220ms
+T4A54 007:232.554 JLINK_HasError()
+T4A54 007:232.565 
+  ***** Warning: 
+T4A54 007:232.580 API Error: API JLINK_WriteMem function called before JLINKARM_Open()
+T4A54 007:232.595 JLINK_WriteMem(0x20000000, 0xA Bytes, ...)
+T4A54 007:233.962   
+  ***** Error: 
+T4A54 007:233.980   Cannot connect to J-Link.
+T4A54 007:234.005 - 1.409ms
+T4A54 007:234.016 
+  ***** Warning: 
+T4A54 007:234.030 API Error: API JLINK_ReadMem function called before JLINKARM_Open()
+T4A54 007:234.045 JLINK_ReadMem(0x20000000, 0xA Bytes, ...)
+T4A54 007:235.214   
+  ***** Error: 
+T4A54 007:235.231   Cannot connect to J-Link.
+T4A54 007:235.255 - 1.210ms
+T4A54 007:235.267 
+  ***** Warning: 
+T4A54 007:235.281 API Error: API JLINK_SetSpeed function called before JLINKARM_Open()
+T4A54 007:235.296 JLINK_SetSpeed(1000)
+T4A54 007:236.658   
+  ***** Error: 
+T4A54 007:236.678   Cannot connect to J-Link.
+T4A54 007:236.706 - 1.410ms
+T4A54 007:236.717 JLINK_HasError()
+T4A54 007:236.729 
+  ***** Warning: 
+T4A54 007:236.743 API Error: API JLINK_WriteMem function called before JLINKARM_Open()
+T4A54 007:236.758 JLINK_WriteMem(0x20000000, 0xA Bytes, ...)
+T4A54 007:237.974   
+  ***** Error: 
+T4A54 007:237.993   Cannot connect to J-Link.
+T4A54 007:238.018 - 1.260ms
+T4A54 007:238.029 
+  ***** Warning: 
+T4A54 007:238.044 API Error: API JLINK_ReadMem function called before JLINKARM_Open()
+T4A54 007:238.059 JLINK_ReadMem(0x20000000, 0xA Bytes, ...)
+T4A54 007:239.409   
+  ***** Error: 
+T4A54 007:239.427   Cannot connect to J-Link.
+T4A54 007:239.453 - 1.393ms
+T4A54 007:239.465 
+  ***** Warning: 
+T4A54 007:239.478 API Error: API JLINK_SetSpeed function called before JLINKARM_Open()
+T4A54 007:239.493 JLINK_SetSpeed(500)
+T4A54 007:240.669   
+  ***** Error: 
+T4A54 007:240.685   Cannot connect to J-Link.
+T4A54 007:240.709 - 1.215ms
+T4A54 007:240.720 JLINK_HasError()
+T4A54 007:240.731 
+  ***** Warning: 
+T4A54 007:240.745 API Error: API JLINK_WriteMem function called before JLINKARM_Open()
+T4A54 007:240.760 JLINK_WriteMem(0x20000000, 0xA Bytes, ...)
+T4A54 007:242.086   
+  ***** Error: 
+T4A54 007:242.105   Cannot connect to J-Link.
+T4A54 007:242.129 - 1.369ms
+T4A54 007:242.141 
+  ***** Warning: 
+T4A54 007:242.155 API Error: API JLINK_ReadMem function called before JLINKARM_Open()
+T4A54 007:242.170 JLINK_ReadMem(0x20000000, 0xA Bytes, ...)
+T4A54 007:243.441   
+  ***** Error: 
+T4A54 007:243.508   Cannot connect to J-Link.
+T4A54 007:243.533 - 1.362ms
+T4A54 007:243.545 
+  ***** Warning: 
+T4A54 007:243.559 API Error: API JLINK_SetSpeed function called before JLINKARM_Open()
+T4A54 007:243.574 JLINK_SetSpeed(200)
+T4A54 007:244.855   
+  ***** Error: 
+T4A54 007:244.873   Cannot connect to J-Link.
+T4A54 007:244.899 - 1.325ms
+T4A54 007:244.910 JLINK_HasError()
+T4A54 007:244.921 
+  ***** Warning: 
+T4A54 007:244.935 API Error: API JLINK_WriteMem function called before JLINKARM_Open()
+T4A54 007:244.950 JLINK_WriteMem(0x20000000, 0xA Bytes, ...)
+T4A54 007:246.186   
+  ***** Error: 
+T4A54 007:246.203   Cannot connect to J-Link.
+T4A54 007:246.228 - 1.277ms
+T4A54 007:246.239 
+  ***** Warning: 
+T4A54 007:246.253 API Error: API JLINK_ReadMem function called before JLINKARM_Open()
+T4A54 007:246.269 JLINK_ReadMem(0x20000000, 0xA Bytes, ...)
+T4A54 007:247.609   
+  ***** Error: 
+T4A54 007:247.626   Cannot connect to J-Link.
+T4A54 007:247.650 - 1.382ms
+T4A54 007:247.662 
+  ***** Warning: 
+T4A54 007:247.677 API Error: API JLINK_SetSpeed function called before JLINKARM_Open()
+T4A54 007:247.692 JLINK_SetSpeed(100)
+T4A54 007:248.856   
+  ***** Error: 
+T4A54 007:248.877   Cannot connect to J-Link.
+T4A54 007:248.901 - 1.209ms
+T4A54 007:248.911 JLINK_HasError()
+T4A54 007:248.922 
+  ***** Warning: 
+T4A54 007:248.939 API Error: API JLINK_WriteMem function called before JLINKARM_Open()
+T4A54 007:249.003 JLINK_WriteMem(0x20000000, 0xA Bytes, ...)
+T4A54 007:250.280   
+  ***** Error: 
+T4A54 007:250.297   Cannot connect to J-Link.
+T4A54 007:250.321 - 1.317ms
+T4A54 007:250.333 
+  ***** Warning: 
+T4A54 007:250.346 API Error: API JLINK_ReadMem function called before JLINKARM_Open()
+T4A54 007:250.362 JLINK_ReadMem(0x20000000, 0xA Bytes, ...)
+T4A54 007:251.592   
+  ***** Error: 
+T4A54 007:251.609   Cannot connect to J-Link.
+T4A54 007:251.632 - 1.270ms
+T4A54 007:251.644 
+  ***** Warning: 
+T4A54 007:251.657 API Error: API JLINK_SetSpeed function called before JLINKARM_Open()
+T4A54 007:251.673 JLINK_SetSpeed(50)
+T4A54 007:253.113   
+  ***** Error: 
+T4A54 007:253.132   Cannot connect to J-Link.
+T4A54 007:253.158 - 1.485ms
+T4A54 007:253.169 JLINK_HasError()
+T4A54 007:253.181 
+  ***** Warning: 
+T4A54 007:253.200 API Error: API JLINK_WriteMem function called before JLINKARM_Open()
+T4A54 007:253.214 JLINK_WriteMem(0x20000000, 0xA Bytes, ...)
+T4A54 007:254.437   
+  ***** Error: 
+T4A54 007:254.454   Cannot connect to J-Link.
+T4A54 007:254.480 - 1.265ms
+T4A54 007:254.491 
+  ***** Warning: 
+T4A54 007:254.505 API Error: API JLINK_ReadMem function called before JLINKARM_Open()
+T4A54 007:254.521 JLINK_ReadMem(0x20000000, 0xA Bytes, ...)
+T4A54 007:255.765   
+  ***** Error: 
+T4A54 007:255.781   Cannot connect to J-Link.
+T4A54 007:255.805 - 1.285ms
+T4A54 007:255.817 
+  ***** Warning: 
+T4A54 007:255.831 API Error: API JLINK_SetSpeed function called before JLINKARM_Open()
+T4A54 007:255.846 JLINK_SetSpeed(20)
+T4A54 007:256.984   
+  ***** Error: 
+T4A54 007:257.001   Cannot connect to J-Link.
+T4A54 007:257.024 - 1.177ms
+T4A54 007:257.035 JLINK_HasError()
+T4A54 007:257.045 
+  ***** Warning: 
+T4A54 007:257.060 API Error: API JLINK_WriteMem function called before JLINKARM_Open()
+T4A54 007:257.074 JLINK_WriteMem(0x20000000, 0xA Bytes, ...)
+T4A54 007:258.353   
+  ***** Error: 
+T4A54 007:258.373   Cannot connect to J-Link.
+T4A54 007:258.399 - 1.324ms
+T4A54 007:258.411 
+  ***** Warning: 
+T4A54 007:258.426 API Error: API JLINK_ReadMem function called before JLINKARM_Open()
+T4A54 007:258.441 JLINK_ReadMem(0x20000000, 0xA Bytes, ...)
+T4A54 007:259.621   
+  ***** Error: 
+T4A54 007:259.637   Cannot connect to J-Link.
+T4A54 007:259.660 - 1.218ms
+T4A54 007:259.671 
+  ***** Warning: 
+T4A54 007:259.685 API Error: API JLINK_SetSpeed function called before JLINKARM_Open()
+T4A54 007:259.701 JLINK_SetSpeed(10)
+T4A54 007:260.998   
+  ***** Error: 
+T4A54 007:261.017   Cannot connect to J-Link.
+T4A54 007:261.043 - 1.342ms
+T4A54 007:261.054 JLINK_HasError()
+T4A54 007:261.066 
+  ***** Warning: 
+T4A54 007:261.081 API Error: API JLINK_WriteMem function called before JLINKARM_Open()
+T4A54 007:261.098 JLINK_WriteMem(0x20000000, 0xA Bytes, ...)
+T4A54 007:262.313   
+  ***** Error: 
+T4A54 007:262.332   Cannot connect to J-Link.
+T4A54 007:262.363 - 1.264ms
+T4A54 007:262.374 
+  ***** Warning: 
+T4A54 007:262.389 API Error: API JLINK_ReadMem function called before JLINKARM_Open()
+T4A54 007:262.405 JLINK_ReadMem(0x20000000, 0xA Bytes, ...)
+T4A54 007:263.748   
+  ***** Error: 
+T4A54 007:263.765   Cannot connect to J-Link.
+T4A54 007:263.791 - 1.386ms
+T4A54 007:263.802 
+  ***** Warning: 
+T4A54 007:263.817 API Error: API JLINK_SetSpeed function called before JLINKARM_Open()
+T4A54 007:263.832 JLINK_SetSpeed(5)
+T4A54 007:265.018   
+  ***** Error: 
+T4A54 007:265.035   Cannot connect to J-Link.
+T4A54 007:265.058 - 1.226ms
+T4A54 007:265.069 JLINK_HasError()
+T4A54 007:265.081 
+  ***** Warning: 
+T4A54 007:265.094 API Error: API JLINK_WriteMem function called before JLINKARM_Open()
+T4A54 007:265.109 JLINK_WriteMem(0x20000000, 0xA Bytes, ...)
+T4A54 007:266.382   
+  ***** Error: 
+T4A54 007:266.400   Cannot connect to J-Link.
+T4A54 007:266.425 - 1.315ms
+T4A54 007:266.437 
+  ***** Warning: 
+T4A54 007:266.450 API Error: API JLINK_ReadMem function called before JLINKARM_Open()
+T4A54 007:266.465 JLINK_ReadMem(0x20000000, 0xA Bytes, ...)
+T4A54 007:267.677   
+  ***** Error: 
+T4A54 007:267.697   Cannot connect to J-Link.
+T4A54 007:267.721 - 1.255ms
+T4A54 007:268.819 JLINK_IsOpen()
+T4A54 007:268.837 - 0.018ms returns 0x00
+T4A54 007:268.852 JLINK_EMU_SelectByUSBSN(SerialNo = 0)
+T4A54 007:269.305 - 0.456ms returns 0xFFFFFFFF
+T4A54 007:269.317 JLINK_EnableLog(...)
+T4A54 007:269.328 - 0.010ms
+T4A54 007:269.337 JLINK_SetLogFile(...)
+T4A54 007:269.347 - 0.009ms
+T4A54 007:269.357 JLINK_SetWarnOutHandler(...)
+T4A54 007:269.367 - 0.009ms
+T4A54 007:269.377 JLINK_OpenEx(...)
+T4A54 007:270.745   
+  ***** Error: 
+T4A54 007:270.765   Cannot connect to J-Link.
+T4A54 007:270.798 - 1.421ms returns "Cannot connect to J-Link."
+T4A54 007:270.933 
+  ***** Warning: 
+T4A54 007:270.954 API Error: API JLINK_GetHardwareVersion function called before JLINKARM_Open()
+T4A54 007:270.969 JLINK_GetHardwareVersion()
+T4A54 007:272.149   
+  ***** Error: 
+T4A54 007:272.165   Cannot connect to J-Link.
+T4A54 007:272.193 - 1.224ms
+T4A54 030:183.546 JLINK_Close()
+T4A54 030:183.636 - 0.087ms
+T4A54 030:183.648   
+T4A54 030:183.660   Closed

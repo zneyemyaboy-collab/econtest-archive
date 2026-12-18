@@ -1,0 +1,839 @@
+{
+  "schematics": {
+    "f2eb4c305fc940c986b6146c47c1463c": {
+      "name": "Schematic1",
+      "sheets": [
+        {
+          "name": "P1",
+          "id": 1,
+          "uuid": "b15ad9d20d5644f29859a0961f3f6636"
+        }
+      ]
+    }
+  },
+  "pcbs": {
+    "003d11ed3e3f4d939b26f224e9f3f8c0": "PCB1",
+    "729b19d97a294392a70596f8c39f9afe": "PCB1_1"
+  },
+  "panels": {},
+  "symbols": {
+    "00c86a52b7e14461bf68e8585f8f7323": {
+      "source": "f2baecf085944dad81faf9a0fd6bfcea|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "Sheet-Symbol_A4",
+      "version": "1689648571",
+      "type": 20
+    },
+    "90a883f1902242659d101fa5296daed6": {
+      "source": "8dae140f9fce4a90a6964d5a3c57319a|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"光耦\",\"逻辑输出光耦\"]",
+      "title": "TLP250H(TP1,F)",
+      "version": "1715381088",
+      "type": 2
+    },
+    "6cfb85184a9c461990c67416716956e3": {
+      "source": "177f02e929ec4be980e57893ddaeec10|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"电源模块\",\"隔离电源模块\"]",
+      "title": "B1212S-1WR3_C7465190",
+      "version": "1735203083",
+      "type": 2
+    },
+    "05107eb271b741d7be17204103da97d1": {
+      "source": "c1b8b751a29345708c24bcef9a67e2b3|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "Power-VCC",
+      "version": "1659060554",
+      "type": 18
+    },
+    "32ffdb116fc24cf1859d84a25527843c": {
+      "source": "542d01b8b25e4236a453d7437c3944df|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[]",
+      "title": "Ground-GND",
+      "version": "1684225550",
+      "type": 18
+    },
+    "885a2c137fd847d88d51fb1fe92d5689": {
+      "source": "77ef2a0f689c42309b6f2c668fcf3542|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "10KΩ (1002) ±1%",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"电阻\",\"贴片电阻\"]",
+      "title": "0805W8F1002T5E",
+      "version": "1742666322",
+      "type": 2
+    },
+    "744d1b4a90544306bc419963929503d0": {
+      "source": "d39685ffe9e6432ebb8277ee78c32ba3|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"电容\",\"贴片电容(MLCC)\"]",
+      "title": "CGA0805X5R476M100MT",
+      "version": "1742386847",
+      "type": 2
+    },
+    "e5c2fdd5a6a0489280af14f4da4832a3": {
+      "source": "c46a2e7b5a63408babc6a15443158fb1|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"电容\",\"贴片电容(MLCC)\"]",
+      "title": "HGC1206R5106K500NSPJ",
+      "version": "1725990512",
+      "type": 2
+    },
+    "c8de31d37acf47228efd0eb25622c20d": {
+      "source": "a8ddd49c2c3d47008c7f6c04b088b8c4|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"二极管\",\"快恢复/高效率二极管\"]",
+      "title": "US1G-E3/61T",
+      "version": "1702632303",
+      "type": 2
+    },
+    "0a171c5df860423a9a5497e38ed372a4": {
+      "source": "e72c8f693a1c421a831918eb9fefd065|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"连接器\",\"排针\"]",
+      "title": "PZ254V-11-05P",
+      "version": "1709514006",
+      "type": 2
+    },
+    "dbd1723493144e03aeb5bc9ed7d38f30": {
+      "source": "a7d880290ecd4f37a1781d59c83f7060|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"连接器\",\"排针\"]",
+      "title": "PZ254V-12-8P",
+      "version": "1709514005",
+      "type": 2
+    },
+    "a5d55411990349ac8a6676c1fc246150": {
+      "source": "d890e13bf724464ba6d24a5b226e7bcb|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Connectors\",\"Wire To Board Connector\"]",
+      "title": "XH-5AW_C2908614",
+      "version": "1720691106",
+      "type": 2
+    },
+    "c3384c98bcd1480aa7e02a2aa974d804": {
+      "source": "4dddb7010a4c4165907f44852f17d5e1|0819f05c4eef4c71ace90d822a990e87",
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"Connectors\",\"Pin Headers\"]",
+      "title": "PZ254R-12-8P",
+      "version": "1741164332",
+      "type": 2
+    }
+  },
+  "footprints": {
+    "1f26ea1d452844f394d8f1e2da77d200": {
+      "title": "SMD-8_L9.6-W6.4-P2.54-LS9.6-BL",
+      "source": "1a35d3432cc442299e7f0ca1f24059a6|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1651318244",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"SMD-8\"]"
+    },
+    "277a1fbcc8194e2fb34271b1dfc7588c": {
+      "title": "PWRM-TH_4P-P2.54_B1212S",
+      "source": "5a039c2e638043a2a86e49cea78348c1|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1724977924",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"PWRM-TH\"]"
+    },
+    "e40789bb2a4c4a138225778dcb42bb32": {
+      "title": "R0805",
+      "source": "6cfdf2d0c1ca4752bd1a0125f55b71e9|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1667381300",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"RES-SMD\"]"
+    },
+    "60f2f7432d344bd59578e7aa18315f08": {
+      "title": "C0805",
+      "source": "ccb32feceadc4298b406326a506ce8e7|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1720420805",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"CAP-SMD\"]"
+    },
+    "109c377a5a85445caae7560526dc2a92": {
+      "title": "C1206",
+      "source": "f9883b5edc654f83a19cf28e812ef37d|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1675328481",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"CAP-SMD\"]"
+    },
+    "cbfebac4125c4f82a5e1db66f6e3af55": {
+      "title": "SMA_L4.4-W2.8-LS5.4-RD",
+      "source": "ecca913011dd4e3f852523a57d3616c9|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1739609270",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"SMA\"]"
+    },
+    "26ad94852c2c44ef8e39cc10cdf4cd8f": {
+      "title": "HDR-TH_5P-P2.54-V-M",
+      "source": "5674daca25334cc8852b80aa853eefb5|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1665381245",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"HDR-TH\"]"
+    },
+    "c34074743cbd46f0b46198f73896ba3b": {
+      "title": "HDR-TH_8P-P2.54-V-M-R2-C4-S2.54",
+      "source": "da86b9a84c454839b59e50c09b3e0e51|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1653985862",
+      "type": 4,
+      "desc": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"HDR-TH\"]"
+    },
+    "557f95f1b03544b49ef11a3772a99ad6": {
+      "title": "CONN-TH_5P-P2.54_XH-5AW_C2908614",
+      "source": "a484105ff8684784a2d12191fe06080c|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1651678266",
+      "type": 4,
+      "desc": ";弯插,P=2.54mm;CONN-TH-5P;CONN-TH;CONN-TH_5P-P2.54",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"CONN-TH_5P\",\"\"]"
+    },
+    "de5faae985f7481baaa4295913bd06e6": {
+      "title": "HDR-TH_8P-P2.54-H-M-R2-C4-S2.54",
+      "source": "7dd5e2c02eed4f449dc4a18d124aab34|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1735711983",
+      "type": 4,
+      "desc": ";弯插,P=2.54mm;插件,P=2.54mm",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "custom_tags": "[\"HDR-TH\",\"\"]"
+    }
+  },
+  "devices": {
+    "a29c315d80f7417298b07cabb5c5c7ed": {
+      "title": "Sheet-Symbol_A4",
+      "attributes": {
+        "Symbol": "00c86a52b7e14461bf68e8585f8f7323",
+        "@Page Name": "",
+        "@Create Date": "",
+        "@Page Count": "",
+        "@Page No": "",
+        "@Project Name": "",
+        "@Schematic Name": "",
+        "@Update Date": "",
+        "Company": "嘉立创EDA",
+        "Device": "",
+        "Drawed": "",
+        "Page Size": "A4",
+        "Part Number": "",
+        "Reviewed": "",
+        "Version": "V1.0",
+        "Footprint": "",
+        "Border": "1",
+        "Title Block Position": "3",
+        "Width": "1170",
+        "Height": "825",
+        "Region Start": "1",
+        "X Region Count": "6",
+        "Y Region Count": "4",
+        "Color": "",
+        "Blade Width": "10",
+        "Title Block": "1",
+        "@Board Name": "",
+        "@Create Time": "",
+        "@Update Time": "",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "4b872d674c0b4b0e8ede0a73cf1a0316|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1664282381",
+      "custom_tags": "[\"\",\"\"]"
+    },
+    "b87ca32c5ebf44dea6895b680fb3ed82": {
+      "title": "TLP250H(TP1,F)",
+      "attributes": {
+        "LCSC Part Name": "DC输入 1通道 隔离电压(rms):3750V",
+        "Supplier Part": "C3002258",
+        "Manufacturer": "TOSHIBA(东芝)",
+        "Manufacturer Part": "TLP250H(TP1,F)",
+        "Supplier Footprint": "SOP-8-2.54mm",
+        "JLCPCB Part Class": "扩展库",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20161130/1480498800441.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "90a883f1902242659d101fa5296daed6",
+        "Designator": "U?",
+        "Footprint": "1f26ea1d452844f394d8f1e2da77d200",
+        "3D Model": "1f4f3a02f26c43d485c9eca6d39920d4",
+        "3D Model Title": "SMD-8_L9.6-W6.4-H4.5-LS9.6-P2.54",
+        "3D Model Transform": "377.952,381.889,0,90,0,0,0,0,0",
+        "Input Type": "DC",
+        "Supply Voltage": "10V~30V",
+        "Isolation Voltage(rms)": "3.75kV",
+        "Common Mode Transient Immunity (CMTI)": "40kV/us",
+        "Propagation Delay tpLH/tpHL": "500ns；500ns",
+        "Number of Channels": "1",
+        "Operating Temperature": "-40℃~+125℃",
+        "Name": "={Manufacturer Part}",
+        "Description": "输入类型:DC;电源电压:10V~30V;共模瞬变抗扰度CMTI:40kV/us;传播延迟tpLH/tpHL:500ns；500ns;"
+      },
+      "description": "输入类型:DC;电源电压:10V~30V;共模瞬变抗扰度CMTI:40kV/us;传播延迟tpLH/tpHL:500ns；500ns;",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20230106/56B32E860FECF398D0C2588EADF9884D.jpg"
+      ],
+      "source": "58e09989f02349279190350493f51bb4|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1652544010",
+      "custom_tags": "[\"光耦\",\"逻辑输出光耦\"]"
+    },
+    "c31824e0e71c4cfd8136af4867022284": {
+      "title": "B1212S-1WR3_C7465190",
+      "attributes": {
+        "LCSC Part Name": "DC-DC输入12V输出12V 84mA 1W输出短路保护",
+        "Supplier Part": "C7465190",
+        "Manufacturer": "EVISUN(易成)",
+        "Manufacturer Part": "B1212S-1WR3",
+        "Supplier Footprint": "SIP-4",
+        "JLCPCB Part Class": "扩展库",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20230718/BF3EB05DF14EA4A594DA80D4BE82711A.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "6cfb85184a9c461990c67416716956e3",
+        "Designator": "U?",
+        "Footprint": "277a1fbcc8194e2fb34271b1dfc7588c",
+        "TYPE": "-",
+        "Number of channel": "-",
+        "Power": "1W",
+        "input voltage (Vdc)": "10.8V~13.2V",
+        "Conversion Efficiency": "82%",
+        "Output Voltage": "12V",
+        "Output Current (Max)": "84mA",
+        "Maximum Capacitive Load": "560uF",
+        "Insulated Voltage": "1.5kV",
+        "Protective function": "短路保护",
+        "Operating Temperature range": "-",
+        "Name": "={Manufacturer Part}",
+        "Description": "B1212S-1WR3型号是定电压输入,隔离非稳压单路输出的DC/DC模块电源产品；输入电压12Vdc，输出电压12Vdc，输出电流84mA，小体积高效率，低纹波系数和低噪音；输出可持续短路保护，自恢复;该系列产品是专门针对板上电源系统中需要产生一组与输入电源隔离的电压的应用场合而设计的。该产品适用于：1)输入电源的电压比较稳定（电压变化范围±10%Vin）；2)输入输出之间要求隔离（隔离电压≤1500VDC）；3)对输出电压稳定度要求不高；4)典型应用：纯数字电路场合，一般低频模拟电路场合，继电器驱动电"
+      },
+      "description": "B1212S-1WR3型号是定电压输入,隔离非稳压单路输出的DC/DC模块电源产品；输入电压12Vdc，输出电压12Vdc，输出电流84mA，小体积高效率，低纹波系数和低噪音；输出可持续短路保护，自恢复;该系列产品是专门针对板上电源系统中需要产生一组与输入电源隔离的电压的应用场合而设计的。该产品适用于：1)输入电源的电压比较稳定（电压变化范围±10%Vin）；2)输入输出之间要求隔离（隔离电压≤1500VDC）；3)对输出电压稳定度要求不高；4)典型应用：纯数字电路场合，一般低频模拟电路场合，继电器驱动电",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20230725/2C1EEA284C3C762973E69B426E920A5B.jpg"
+      ],
+      "source": "9e13d17948d04f13a2ff68cedd4be1f5|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1724978403",
+      "custom_tags": "[\"电源模块\",\"隔离电源模块\"]"
+    },
+    "c1fa7ef0696d4ed3a5f5fbc193a5bf35": {
+      "title": "Power-VCC",
+      "attributes": {
+        "Symbol": "05107eb271b741d7be17204103da97d1",
+        "Global Net Name": "VCC",
+        "Footprint": "",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "b381658129d94456b54f23250ef5a375|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1659060554",
+      "custom_tags": "[]"
+    },
+    "6fa1905c78f4452e8fc606019c6a30eb": {
+      "title": "Ground-GND",
+      "attributes": {
+        "Global Net Name": "GND",
+        "Name": "GND",
+        "Symbol": "32ffdb116fc24cf1859d84a25527843c",
+        "3D Model": "",
+        "3D Model Title": "",
+        "3D Model Transform": "",
+        "Footprint": "",
+        "Description": ""
+      },
+      "description": "",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        ""
+      ],
+      "source": "9a64ac5790a940f7ae40fc736dc6faff|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1684225550",
+      "custom_tags": "[]"
+    },
+    "66ac62ae624641dd821baf5138e0a831": {
+      "title": "0805W8F1002T5E_C17414",
+      "attributes": {
+        "LCSC Part Name": "10kΩ ±1% 125mW 厚膜电阻",
+        "Supplier Part": "C17414",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0805W8F1002T5E",
+        "Supplier Footprint": "0805",
+        "JLCPCB Part Class": "基础库",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "885a2c137fd847d88d51fb1fe92d5689",
+        "Designator": "R?",
+        "Footprint": "e40789bb2a4c4a138225778dcb42bb32",
+        "3D Model": "37a81e68749a4138bd2dfa6897b24b85",
+        "3D Model Title": "R0805_L2.0-W1.3-H0.6",
+        "3D Model Transform": "78.74,51.181,0,0,0,0,0,-0.0005,0",
+        "Type": "厚膜电阻",
+        "Value": "10kΩ",
+        "Tolerance": "±1%",
+        "Power(Watts)": "125mW",
+        "Overload Voltage (Max)": "150V",
+        "Temperature Coefficient": "±100ppm/℃",
+        "Operating Temperature Range": "-55℃~+155℃",
+        "Name": "={Value}",
+        "Description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:125mW;最大工作电压:150V;温度系数:±100ppm/℃;"
+      },
+      "description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:125mW;最大工作电压:150V;温度系数:±100ppm/℃;",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20221228/9FAC57B04CBA608011C05FA2B3C494C9.jpg"
+      ],
+      "source": "e9c34dedae26495c91dced1a655b8614|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1658348574",
+      "custom_tags": "[\"电阻\",\"贴片电阻\"]"
+    },
+    "954590c5e39c498f8ebc373b17919dab": {
+      "title": "CGA0805X5R476M100MT",
+      "attributes": {
+        "LCSC Part Name": "47uF ±20% 10V",
+        "Supplier Part": "C6119904",
+        "Manufacturer": "HRE(芯声)",
+        "Manufacturer Part": "CGA0805X5R476M100MT",
+        "Supplier Footprint": "0805",
+        "JLCPCB Part Class": "扩展库",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "744d1b4a90544306bc419963929503d0",
+        "Designator": "C?",
+        "Footprint": "60f2f7432d344bd59578e7aa18315f08",
+        "3D Model": "1ba041120af144c991958decab20d241",
+        "3D Model Title": "C0805_L2.0-W1.3-H1.3",
+        "3D Model Transform": "78.74,51.181,0,0,0,0,0,0.0005,0",
+        "Value": "47uF",
+        "Tolerance": "±20%",
+        "Voltage Rating": "10V",
+        "Temperature Coefficient": "X5R",
+        "Name": "={Value}",
+        "Description": "容值:47uF;精度:±20%;额定电压:10V;温度系数:X5R;"
+      },
+      "description": "容值:47uF;精度:±20%;额定电压:10V;温度系数:X5R;",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20230729/4740DA14D741F59ED79B7C75B5F26003.jpg"
+      ],
+      "source": "8d32d425d0ae4ad4a69b31873705811e|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1712652004",
+      "custom_tags": "[\"电容\",\"贴片电容(MLCC)\"]"
+    },
+    "5238ae9e751d411d8fb304f65f969a55": {
+      "title": "HGC1206R5106K500NSPJ",
+      "attributes": {
+        "LCSC Part Name": "10uF ±10% 50V",
+        "Supplier Part": "C7432781",
+        "Manufacturer": "Chinocera(华瓷)",
+        "Manufacturer Part": "HGC1206R5106K500NSPJ",
+        "Supplier Footprint": "1206",
+        "JLCPCB Part Class": "扩展库",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20240320/FAC3FEC40A78BC5CCCE96C232A94D860.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "e5c2fdd5a6a0489280af14f4da4832a3",
+        "Designator": "C?",
+        "Footprint": "109c377a5a85445caae7560526dc2a92",
+        "3D Model": "e4be705b945545a48e666415e3682bd8",
+        "3D Model Title": "C1206_L3.2-W1.6-H1.3",
+        "3D Model Transform": "125.984,62.992,0,0,0,0,0,0,0",
+        "Value": "10uF",
+        "Tolerance": "±10%",
+        "Voltage Rating": "50V",
+        "Temperature Coefficient": "X5R",
+        "Name": "={Value}",
+        "Description": "容值:10uF;精度:±10%;额定电压:50V;温度系数:X5R;"
+      },
+      "description": "容值:10uF;精度:±10%;额定电压:50V;温度系数:X5R;",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20230914/B96355D3DB2552C2B557AE29155A37F0.jpg"
+      ],
+      "source": "9130f0109bb441868bb5c395529e4ee7|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1722933602",
+      "custom_tags": "[\"电容\",\"贴片电容(MLCC)\"]"
+    },
+    "47611120f7cd41519d077cecc5a86ea4": {
+      "title": "US1G-E3/61T",
+      "attributes": {
+        "LCSC Part Name": "电压:400V 电流:1A",
+        "Supplier Part": "C82645",
+        "Manufacturer": "VISHAY(威世)",
+        "Manufacturer Part": "US1G-E3/61T",
+        "Supplier Footprint": "SMA(DO-214AC)",
+        "JLCPCB Part Class": "扩展库",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20190819/C413446_1880FD04E780FB71028A3D23B37F1386.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "c8de31d37acf47228efd0eb25622c20d",
+        "Designator": "D?",
+        "Footprint": "cbfebac4125c4f82a5e1db66f6e3af55",
+        "3D Model": "4f1e9ef2303f48b48aa8ce0cacf8d7b1",
+        "3D Model Title": "SMA_L4.4-W2.8-LS5.4-RD",
+        "3D Model Transform": "204.724,102.362,0,0,0,0,0,0,0",
+        "Diode Configuration": "-",
+        "Forward Voltage (Vf@If)": "1V@1A",
+        "Reverse Voltage (Vr)": "400V",
+        "Average Rectified Current (Io)": "1A",
+        "Reverse Leakage Current": "10uA@400V",
+        "Reverse Recovery Time (trr)": "50ns",
+        "Operating Temperature": "-55℃~+150℃@(Tj)",
+        "Name": "={Manufacturer Part}",
+        "Description": "二极管配置:-;正向压降(Vf):1V@1A;直流反向耐压(Vr):400V;平均整流电流(Io):1A;反向恢复时间(trr):50ns;"
+      },
+      "description": "二极管配置:-;正向压降(Vf):1V@1A;直流反向耐压(Vr):400V;平均整流电流(Io):1A;反向恢复时间(trr):50ns;",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20221231/D7CA4DA1F0DA2B4DE075B45C52E69DD6.jpg"
+      ],
+      "source": "0539102024cc4b31883b480ade3a3129|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1657743617",
+      "custom_tags": "[\"二极管\",\"快恢复/高效率二极管\"]"
+    },
+    "ae05cfb72207432190b28bb4bce7268e": {
+      "title": "PZ254V-11-05P",
+      "attributes": {
+        "LCSC Part Name": "间距:2.54mm 1x5P 直插 方针",
+        "Supplier Part": "C492404",
+        "Manufacturer": "XFCN(兴飞)",
+        "Manufacturer Part": "PZ254V-11-05P",
+        "Supplier Footprint": "插件,P=2.54mm",
+        "JLCPCB Part Class": "扩展库",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200309/C492404_E51533260F8710EFF5D4617281164C1D.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "0a171c5df860423a9a5497e38ed372a4",
+        "Designator": "H?",
+        "Footprint": "26ad94852c2c44ef8e39cc10cdf4cd8f",
+        "3D Model": "47d466e4a34f4fc5bc626cf773a24dd5",
+        "3D Model Title": "HDR-TH_5P-P2.54-M-LI-1X5P",
+        "3D Model Transform": "499.999,100,0,0,0,0,0,0,-118.11",
+        "Pin Structure": "1x5P",
+        "Pitch": "2.54mm",
+        "Row Spacing": "-",
+        "Circluar Pins/Square Pins": "方针",
+        "Mounting Type": "直插",
+        "Number of Rows": "单排",
+        "Number of Pins": "5P",
+        "Current Rating (Max)": "-",
+        "Voltage Rating (Max)": "-",
+        "Length of Mating Pin": "6mm",
+        "Insulation Height": "2.5mm",
+        "Length of End Connection Pin": "3mm",
+        "Contact Material": "黄铜",
+        "Contact Plating": "-",
+        "Operating Temperature Range": "-40℃~+105℃",
+        "Color": "黑色",
+        "Name": "={Manufacturer Part}",
+        "Description": "插针结构:1x5P;间距:2.54mm;行距:-;圆针/方针:方针;安装类型:直插;排数:单排;总PIN位数:5P;额定电流:-;额定电压:-;配合针长度:6mm;塑高:2.5mm;端接针长度:3mm;触头材质:黄铜;触头镀层:-;工作温度范围:-40℃~+105℃;颜色:黑色;"
+      },
+      "description": "插针结构:1x5P;间距:2.54mm;行距:-;圆针/方针:方针;安装类型:直插;排数:单排;总PIN位数:5P;额定电流:-;额定电压:-;配合针长度:6mm;塑高:2.5mm;端接针长度:3mm;触头材质:黄铜;触头镀层:-;工作温度范围:-40℃~+105℃;颜色:黑色;",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20240304/C2FAA86C28A6ED6E39FA3DB90DB70BBE.jpg"
+      ],
+      "source": "a39f9c9126e24625a6e7edb3fdff00c6|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1651093834",
+      "custom_tags": "[\"连接器\",\"排针\"]"
+    },
+    "3832f0e397574bbc8e5c5a49255422a2": {
+      "title": "PZ254V-12-8P",
+      "attributes": {
+        "LCSC Part Name": "间距:2.54mm 2x4P 直插 方针",
+        "Supplier Part": "C492421",
+        "Manufacturer": "XFCN(兴飞)",
+        "Manufacturer Part": "PZ254V-12-8P",
+        "Supplier Footprint": "插件,P=2.54mm",
+        "JLCPCB Part Class": "扩展库",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200309/C492421_DC8A206AF99CD7755BD4A5B0BC48200B.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "dbd1723493144e03aeb5bc9ed7d38f30",
+        "Designator": "H?",
+        "Footprint": "c34074743cbd46f0b46198f73896ba3b",
+        "3D Model": "9655140a9899454ea9d6a6732d55fb0e",
+        "3D Model Title": "HDR-TH_8P-P2.54-M-LI-2X4P",
+        "3D Model Transform": "399.999,200,0,0,0,0,0,0,-118.11",
+        "Pin Structure": "2x4P",
+        "Pitch": "2.54mm",
+        "Row Spacing": "2.54mm",
+        "Circluar Pins/Square Pins": "方针",
+        "Mounting Type": "直插",
+        "Number of Rows": "双排",
+        "Number of Pins": "8P",
+        "Current Rating (Max)": "-",
+        "Voltage Rating (Max)": "-",
+        "Length of Mating Pin": "6mm",
+        "Insulation Height": "2.5mm",
+        "Length of End Connection Pin": "3mm",
+        "Contact Material": "黄铜",
+        "Contact Plating": "-",
+        "Operating Temperature Range": "-40℃~+105℃",
+        "Color": "黑色",
+        "Name": "={Manufacturer Part}",
+        "Description": "插针结构:2x4P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数:8P;额定电流:-;额定电压:-;配合针长度:6mm;塑高:2.5mm;端接针长度:3mm;触头材质:黄铜;触头镀层:-;工作温度范围:-40℃~+105℃;颜色:黑色;"
+      },
+      "description": "插针结构:2x4P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装类型:直插;排数:双排;总PIN位数:8P;额定电流:-;额定电压:-;配合针长度:6mm;塑高:2.5mm;端接针长度:3mm;触头材质:黄铜;触头镀层:-;工作温度范围:-40℃~+105℃;颜色:黑色;",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20240304/1332C0AC4757FE8F981260006EBE811A.jpg"
+      ],
+      "source": "021dc290aa724095937ce459b29dbb64|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1654803879",
+      "custom_tags": "[\"连接器\",\"排针\"]"
+    },
+    "ef565e97142f4c268a939f3df6e1ad1c": {
+      "title": "XH-5AW",
+      "attributes": {
+        "LCSC Part Name": "1x5P 间距:2.54mm 弯插 系列:XH",
+        "Supplier Part": "C2908614",
+        "Manufacturer": "HCTL(华灿天禄)",
+        "Manufacturer Part": "XH-5AW",
+        "Supplier Footprint": "弯插,P=2.5mm",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20230711/B565BAF3B11666EF6B81B3605408F2BD.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "a5d55411990349ac8a6676c1fc246150",
+        "Designator": "CN?",
+        "Footprint": "557f95f1b03544b49ef11a3772a99ad6",
+        "3D Model": "a1cd2669ab33486283ac2299a64a7ffe",
+        "3D Model Title": "CONN-TH_5P-P2.54_XH-5AW_C2908614",
+        "3D Model Transform": "590.55,303.936,0,0,0,0,0,139.764,-118.11",
+        "Pins Structure": "1x5P",
+        "Pitch": "2.54mm",
+        "Mounting Style": "弯插",
+        "Reference Series": "XH",
+        "Number of Pins": "5P",
+        "Number of Rows": "1",
+        "Number of PINs Per Row": "5",
+        "Row Spacing": "-",
+        "Current Rating (Max)": "3A",
+        "Contact Material": "黄铜",
+        "Contact Plating": "锡",
+        "Operating Temperature Range": "-25℃~+85℃",
+        "Name": "={Manufacturer Part}",
+        "Description": "插针结构:1x5P;间距:2.54mm;安装方式:弯插;参考系列:XH;总PIN数:5P;排数:1;每排PIN数:5;行距:-;额定电流:3A;触头材质:黄铜;触头镀层:锡;工作温度范围:-25℃~+85℃;"
+      },
+      "description": "插针结构:1x5P;间距:2.54mm;安装方式:弯插;参考系列:XH;总PIN数:5P;排数:1;每排PIN数:5;行距:-;额定电流:3A;触头材质:黄铜;触头镀层:锡;工作温度范围:-25℃~+85℃;",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20230107/2D3AC0484F4AB34B03FC1D9E440DDFE2.jpg"
+      ],
+      "source": "70616b44202c4b84bb60d633dd897d4e|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1654895198",
+      "custom_tags": "[\"Connectors\",\"Wire To Board Connector\"]"
+    },
+    "98d1ff8b1a754957b2d0e391bc784875": {
+      "title": "PZ254R-12-8P",
+      "attributes": {
+        "LCSC Part Name": "2x4P 间距:2.54mm 方针 弯插",
+        "Supplier Part": "C492432",
+        "Manufacturer": "XFCN(兴飞)",
+        "Manufacturer Part": "PZ254R-12-8P",
+        "Supplier Footprint": "弯插,P=2.54mm",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20200309/C492432_F55471C7391A7FE3415CB31C718B6320.pdf",
+        "Supplier": "LCSC",
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Symbol": "c3384c98bcd1480aa7e02a2aa974d804",
+        "Designator": "H?",
+        "Footprint": "de5faae985f7481baaa4295913bd06e6",
+        "3D Model": "833cc0a592024b80843147feeb5ae110",
+        "3D Model Title": "HDR-TH_8P-P2.54-M-WI-2X4P",
+        "3D Model Transform": "399.999,507.873,0,0,0,0,0,-190.945,-118.11",
+        "Pin Structure": "2x4P",
+        "Pitch": "2.54mm",
+        "Row Spacing": "2.54mm",
+        "Circluar Pins/Square Pins": "方针",
+        "Mounting Type": "弯插",
+        "Number of Rows": "双排",
+        "Number of Pins": "8P",
+        "Current Rating": "-",
+        "Voltage Rating (Max)": "-",
+        "Length of Mating Pin": "6mm",
+        "Insulation Height": "2.5mm",
+        "Contact Material": "黄铜",
+        "Contact Plating": "-",
+        "Operating Temperature": "-40℃~+105℃",
+        "Color": "黑色",
+        "Name": "={Manufacturer Part}",
+        "Description": "插针结构:2x4P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装方式:弯插;排数:双排;总PIN位数:8P;额定电流:-;额定电压:-;配合针长度:6mm;塑高:2.5mm;触头材质:黄铜;触头镀层:-;工作温度:-40℃~+105℃;颜色:黑色;"
+      },
+      "description": "插针结构:2x4P;间距:2.54mm;行距:2.54mm;圆针/方针:方针;安装方式:弯插;排数:双排;总PIN位数:8P;额定电流:-;额定电压:-;配合针长度:6mm;塑高:2.5mm;触头材质:黄铜;触头镀层:-;工作温度:-40℃~+105℃;颜色:黑色;",
+      "tags": {
+        "parent_tag": [],
+        "child_tag": []
+      },
+      "images": [
+        "https://alimg.szlcsc.com/upload/public/product/middle/20240304/19211E61FC7AF8C3C2C336A5BAC8D311.jpg"
+      ],
+      "source": "055a93913a814596b744ab3a445202f8|0819f05c4eef4c71ace90d822a990e87",
+      "version": "1654803878",
+      "custom_tags": "[\"Connectors\",\"Pin Headers\"]"
+    }
+  },
+  "boards": {
+    "Board1": {
+      "schematic": "f2eb4c305fc940c986b6146c47c1463c",
+      "pcb": "003d11ed3e3f4d939b26f224e9f3f8c0"
+    }
+  },
+  "config": {
+    "title": "TLP250",
+    "cbbProject": 0,
+    "defaultSheet": "a29c315d80f7417298b07cabb5c5c7ed",
+    "editorVersion": "2.2.36.7"
+  }
+}

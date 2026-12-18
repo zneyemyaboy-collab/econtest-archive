@@ -1,0 +1,7 @@
+{
+  "cmake.useCMakePresets": "always",
+  "cmake.configureOnOpen": false,
+  "C_Cpp.default.compileCommands": "${workspaceFolder}/build/gcc-debug/compile_commands.json",
+  "files.encoding": "utf8bom",
+  "files.autoGuessEncoding": false
+}

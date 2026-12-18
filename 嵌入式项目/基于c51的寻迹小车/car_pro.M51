@@ -1,0 +1,394 @@
+BL51 BANKED LINKER/LOCATER V6.22                                                        08/15/2025  13:58:02  PAGE 1
+
+
+BL51 BANKED LINKER/LOCATER V6.22, INVOKED BY:
+C:\KEIL_V5\C51\BIN\BL51.EXE beep.obj, key.obj, main.obj, motor.obj, seg.obj TO car_pro RAMSIZE (256)
+
+
+MEMORY MODEL: SMALL
+
+
+INPUT MODULES INCLUDED:
+  beep.obj (BEEP)
+  key.obj (KEY)
+  main.obj (MAIN)
+  motor.obj (MOTOR)
+  seg.obj (SEG)
+  C:\KEIL_V5\C51\LIB\C51S.LIB (?C_STARTUP)
+  C:\KEIL_V5\C51\LIB\C51S.LIB (?C?SIDIV)
+  C:\KEIL_V5\C51\LIB\C51S.LIB (?C_INIT)
+  C:\KEIL_V5\C51\LIB\C51S.LIB (?C?UIDIV)
+
+
+LINK MAP OF MODULE:  car_pro (BEEP)
+
+
+            TYPE    BASE      LENGTH    RELOCATION   SEGMENT NAME
+            -----------------------------------------------------
+
+            * * * * * * *   D A T A   M E M O R Y   * * * * * * *
+            REG     0000H     0008H     ABSOLUTE     "REG BANK 0"
+            DATA    0008H     0010H     UNIT         ?DT?SEG
+            DATA    0018H     0002H     UNIT         ?DT?MAIN
+            DATA    001AH     0002H     UNIT         ?DT?_CAR_LEFT_CTRL?MOTOR
+            DATA    001CH     0002H     UNIT         ?DT?_DISPAY_SEG?SEG
+            IDATA   001EH     0001H     UNIT         ?STACK
+
+            * * * * * * *   C O D E   M E M O R Y   * * * * * * *
+            CODE    0000H     0003H     ABSOLUTE     
+                    0003H     07FDH                  *** GAP ***
+            CODE    0800H     0098H     UNIT         ?PR?CAR_FIND_LINE?MOTOR
+            CODE    0898H     008FH     UNIT         ?PR?_DISPAY_SEG?SEG
+            CODE    0927H     008CH     UNIT         ?C_C51STARTUP
+            CODE    09B3H     008BH     UNIT         ?C?LIB_CODE
+            CODE    0A3EH     0053H     UNIT         ?PR?_KEY_GET_VALUE?KEY
+            CODE    0A91H     003EH     UNIT         ?PR?_CAR_LEFT_CTRL?MOTOR
+            CODE    0ACFH     002FH     UNIT         ?PR?MAIN?MAIN
+            CODE    0AFEH     0017H     UNIT         ?C_INITSEG
+            CODE    0B15H     0016H     UNIT         ?PR?_DELAY_MS?KEY
+            CODE    0B2BH     000CH     UNIT         ?PR?_BEEP_CTRL?BEEP
+            CODE    0B37H     0009H     UNIT         ?PR?CAR_ADVANCE?MOTOR
+            CODE    0B40H     0009H     UNIT         ?PR?CAR_BACK?MOTOR
+            CODE    0B49H     0009H     UNIT         ?PR?CAR_LEFT?MOTOR
+            CODE    0B52H     0009H     UNIT         ?PR?CAR_RIGHT?MOTOR
+
+
+
+OVERLAY MAP OF MODULE:   car_pro (BEEP)
+
+
+SEGMENT
+  +--> CALLED SEGMENT
+BL51 BANKED LINKER/LOCATER V6.22                                                      08/15/2025  13:58:02  PAGE 2
+
+
+---------------------
+?C_C51STARTUP
+  +--> ?PR?MAIN?MAIN
+  +--> ?C_INITSEG
+
+?PR?MAIN?MAIN
+  +--> ?PR?CAR_FIND_LINE?MOTOR
+  +--> ?PR?_KEY_GET_VALUE?KEY
+  +--> ?PR?_DELAY_MS?KEY
+  +--> ?PR?CAR_ADVANCE?MOTOR
+
+?PR?CAR_FIND_LINE?MOTOR
+  +--> ?PR?_DELAY_MS?KEY
+
+
+
+UNRESOLVED EXTERNAL SYMBOLS:
+   DISPLAY
+
+
+
+SYMBOL TABLE OF MODULE:  car_pro (BEEP)
+
+  VALUE           TYPE          NAME
+  ----------------------------------
+
+  -------         MODULE        BEEP
+  C:0000H         SYMBOL        _ICE_DUMMY_
+  D:0080H         PUBLIC        P0
+  D:0090H         PUBLIC        P1
+  D:00B0H         PUBLIC        P3
+  D:00A8H         PUBLIC        IE
+  D:00B8H         PUBLIC        IP
+  D:0098H         PUBLIC        SCON
+  D:0088H         PUBLIC        TCON
+  C:0B2BH         PUBLIC        _beep_ctrl
+  D:00C8H         PUBLIC        T2CON
+  D:00D0H         PUBLIC        PSW
+  -------         PROC          _BEEP_CTRL
+  D:0006H         SYMBOL        beep_state
+  C:0B2BH         LINE#         8
+  C:0B2BH         LINE#         9
+  C:0B2BH         LINE#         10
+  C:0B2FH         LINE#         11
+  C:0B2FH         LINE#         12
+  C:0B32H         LINE#         13
+  C:0B33H         LINE#         15
+  C:0B33H         LINE#         16
+  C:0B36H         LINE#         17
+  C:0B36H         LINE#         19
+  -------         ENDPROC       _BEEP_CTRL
+  -------         ENDMOD        BEEP
+
+  -------         MODULE        KEY
+  C:0000H         SYMBOL        _ICE_DUMMY_
+  D:0090H         PUBLIC        P1
+  D:00B0H         PUBLIC        P3
+BL51 BANKED LINKER/LOCATER V6.22                                                      08/15/2025  13:58:02  PAGE 3
+
+
+  D:00A8H         PUBLIC        IE
+  D:00B8H         PUBLIC        IP
+  D:0098H         PUBLIC        SCON
+  D:0088H         PUBLIC        TCON
+  C:0B15H         PUBLIC        _delay_ms
+  D:00C8H         PUBLIC        T2CON
+  C:0A3EH         PUBLIC        _key_get_value
+  D:00D0H         PUBLIC        PSW
+  -------         PROC          _KEY_GET_VALUE
+  D:0006H         SYMBOL        key_num
+  C:0A3EH         LINE#         8
+  C:0A3EH         LINE#         9
+  C:0A3EH         LINE#         10
+  C:0A42H         LINE#         11
+  C:0A4FH         LINE#         12
+  C:0A55H         LINE#         13
+  C:0A62H         LINE#         14
+  C:0A68H         LINE#         15
+  C:0A78H         LINE#         16
+  C:0A7EH         LINE#         17
+  C:0A8CH         LINE#         18
+  C:0A90H         LINE#         19
+  -------         ENDPROC       _KEY_GET_VALUE
+  -------         PROC          _DELAY_MS
+  D:0006H         SYMBOL        n
+  -------         DO            
+  D:0005H         SYMBOL        i
+  -------         ENDDO         
+  C:0B15H         LINE#         22
+  C:0B15H         LINE#         23
+  C:0B15H         LINE#         25
+  C:0B1FH         LINE#         26
+  C:0B2AH         LINE#         27
+  -------         ENDPROC       _DELAY_MS
+  -------         ENDMOD        KEY
+
+  -------         MODULE        MAIN
+  C:0000H         SYMBOL        _ICE_DUMMY_
+  D:0090H         PUBLIC        P1
+  D:00A0H         PUBLIC        P2
+  D:00B0H         PUBLIC        P3
+  D:00A8H         PUBLIC        IE
+  D:00B8H         PUBLIC        IP
+  C:0ACFH         PUBLIC        main
+  D:0098H         PUBLIC        SCON
+  D:0088H         PUBLIC        TCON
+  D:0018H         PUBLIC        num
+  D:00C8H         PUBLIC        T2CON
+  D:00D0H         PUBLIC        PSW
+  -------         PROC          MAIN
+  C:0ACFH         LINE#         9
+  C:0ACFH         LINE#         10
+  C:0ACFH         LINE#         11
+  C:0ACFH         LINE#         12
+  C:0ACFH         LINE#         13
+  C:0AD2H         LINE#         14
+  C:0ADCH         LINE#         15
+BL51 BANKED LINKER/LOCATER V6.22                                                      08/15/2025  13:58:02  PAGE 4
+
+
+  C:0ADCH         LINE#         16
+  C:0AE2H         LINE#         17
+  C:0AECH         LINE#         18
+  C:0AECH         LINE#         19
+  C:0AEFH         LINE#         20
+  C:0AF9H         LINE#         21
+  C:0AF9H         LINE#         22
+  C:0AFCH         LINE#         23
+  -------         ENDPROC       MAIN
+  -------         ENDMOD        MAIN
+
+  -------         MODULE        MOTOR
+  C:0000H         SYMBOL        _ICE_DUMMY_
+  D:0090H         PUBLIC        P1
+  D:00A0H         PUBLIC        P2
+  D:00B0H         PUBLIC        P3
+  B:00A0H.0       PUBLIC        LA
+  B:00A0H.1       PUBLIC        LB
+  D:00A8H         PUBLIC        IE
+  B:00A0H.2       PUBLIC        RA
+  B:00A0H.3       PUBLIC        RB
+  D:00B8H         PUBLIC        IP
+  B:00A0H.4       PUBLIC        REDL
+  C:0B40H         PUBLIC        car_back
+  B:00A0H.5       PUBLIC        REDR
+  D:0098H         PUBLIC        SCON
+  D:0088H         PUBLIC        TCON
+  C:0B52H         PUBLIC        car_right
+  C:0B49H         PUBLIC        car_left
+  C:0800H         PUBLIC        car_find_line
+  C:0A91H         PUBLIC        _car_left_ctrl
+  D:00C8H         PUBLIC        T2CON
+  C:0B37H         PUBLIC        car_advance
+  D:00D0H         PUBLIC        PSW
+  -------         PROC          CAR_ADVANCE
+  C:0B37H         LINE#         6
+  C:0B37H         LINE#         7
+  C:0B37H         LINE#         8
+  C:0B39H         LINE#         9
+  C:0B3BH         LINE#         10
+  C:0B3DH         LINE#         11
+  C:0B3FH         LINE#         12
+  -------         ENDPROC       CAR_ADVANCE
+  -------         PROC          CAR_BACK
+  C:0B40H         LINE#         14
+  C:0B40H         LINE#         15
+  C:0B40H         LINE#         16
+  C:0B42H         LINE#         17
+  C:0B44H         LINE#         18
+  C:0B46H         LINE#         19
+  C:0B48H         LINE#         20
+  -------         ENDPROC       CAR_BACK
+  -------         PROC          CAR_LEFT
+  C:0B49H         LINE#         22
+  C:0B49H         LINE#         23
+  C:0B49H         LINE#         24
+  C:0B4BH         LINE#         25
+BL51 BANKED LINKER/LOCATER V6.22                                                      08/15/2025  13:58:02  PAGE 5
+
+
+  C:0B4DH         LINE#         26
+  C:0B4FH         LINE#         27
+  C:0B51H         LINE#         28
+  -------         ENDPROC       CAR_LEFT
+  -------         PROC          CAR_RIGHT
+  C:0B52H         LINE#         30
+  C:0B52H         LINE#         31
+  C:0B52H         LINE#         32
+  C:0B54H         LINE#         33
+  C:0B56H         LINE#         34
+  C:0B58H         LINE#         35
+  C:0B5AH         LINE#         36
+  -------         ENDPROC       CAR_RIGHT
+  -------         PROC          _CAR_LEFT_CTRL
+  D:001AH         SYMBOL        duty
+  C:0A91H         LINE#         42
+  C:0A95H         LINE#         43
+  C:0A95H         LINE#         44
+  C:0AABH         LINE#         45
+  C:0AABH         LINE#         46
+  C:0AB1H         LINE#         47
+  C:0AB1H         LINE#         49
+  C:0AB3H         LINE#         50
+  C:0AB5H         LINE#         52
+  C:0AB7H         LINE#         53
+  C:0AB9H         LINE#         54
+  C:0AC6H         LINE#         55
+  C:0AC8H         LINE#         56
+  -------         ENDPROC       _CAR_LEFT_CTRL
+  -------         PROC          CAR_FIND_LINE
+  C:0800H         LINE#         66
+  C:0800H         LINE#         67
+  C:0800H         LINE#         68
+  C:0806H         LINE#         69
+  C:0806H         LINE#         70
+  C:0811H         LINE#         71
+  C:081AH         LINE#         72
+  C:0825H         LINE#         73
+  C:0829H         LINE#         74
+  C:082BH         LINE#         75
+  C:0831H         LINE#         76
+  C:0831H         LINE#         77
+  C:0839H         LINE#         78
+  C:083AH         LINE#         79
+  C:0840H         LINE#         80
+  C:0840H         LINE#         81
+  C:084BH         LINE#         82
+  C:0854H         LINE#         83
+  C:085DH         LINE#         84
+  C:0866H         LINE#         85
+  C:0868H         LINE#         86
+  C:0869H         LINE#         87
+  C:086FH         LINE#         88
+  C:086FH         LINE#         89
+  C:0878H         LINE#         90
+  C:0881H         LINE#         91
+  C:0883H         LINE#         92
+BL51 BANKED LINKER/LOCATER V6.22                                                      08/15/2025  13:58:02  PAGE 6
+
+
+  C:088EH         LINE#         93
+  C:0897H         LINE#         94
+  C:0897H         LINE#         95
+  -------         ENDPROC       CAR_FIND_LINE
+  -------         ENDMOD        MOTOR
+
+  -------         MODULE        SEG
+  C:0000H         SYMBOL        _ICE_DUMMY_
+  D:0080H         PUBLIC        P0
+  D:0090H         PUBLIC        P1
+  D:00B0H         PUBLIC        P3
+  B:0090H.3       PUBLIC        W0
+  B:0090H.2       PUBLIC        W1
+  B:0090H.1       PUBLIC        W2
+  B:0090H.0       PUBLIC        W3
+  D:0008H         PUBLIC        table
+  D:00A8H         PUBLIC        IE
+  D:00B8H         PUBLIC        IP
+  C:0898H         PUBLIC        _dispay_seg
+  D:0098H         PUBLIC        SCON
+  D:0088H         PUBLIC        TCON
+  D:00C8H         PUBLIC        T2CON
+  D:00D0H         PUBLIC        PSW
+  -------         PROC          _DISPAY_SEG
+  D:001CH         SYMBOL        n
+  C:0898H         LINE#         12
+  C:089CH         LINE#         13
+  C:089CH         LINE#         14
+  C:08A4H         LINE#         16
+  C:08B9H         LINE#         17
+  C:08BBH         LINE#         18
+  C:08C2H         LINE#         20
+  C:08DBH         LINE#         21
+  C:08DDH         LINE#         22
+  C:08DFH         LINE#         23
+  C:08E6H         LINE#         25
+  C:08FFH         LINE#         26
+  C:0901H         LINE#         27
+  C:0903H         LINE#         28
+  C:090AH         LINE#         30
+  C:091CH         LINE#         31
+  C:091EH         LINE#         32
+  C:0920H         LINE#         33
+  -------         ENDPROC       _DISPAY_SEG
+  -------         ENDMOD        SEG
+
+  -------         MODULE        ?C?SIDIV
+  C:09B3H         PUBLIC        ?C?SIDIV
+  -------         ENDMOD        ?C?SIDIV
+
+  -------         MODULE        ?C?UIDIV
+  C:09E9H         PUBLIC        ?C?UIDIV
+  -------         ENDMOD        ?C?UIDIV
+
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?_BEEP_CTRL?BEEP
+
+BL51 BANKED LINKER/LOCATER V6.22                                                      08/15/2025  13:58:02  PAGE 7
+
+
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?CAR_BACK?MOTOR
+
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?CAR_LEFT?MOTOR
+
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?CAR_RIGHT?MOTOR
+
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?_CAR_LEFT_CTRL?MOTOR
+
+*** WARNING L16: UNCALLED SEGMENT, IGNORED FOR OVERLAY PROCESS
+    SEGMENT: ?PR?_DISPAY_SEG?SEG
+
+*** WARNING L1: UNRESOLVED EXTERNAL SYMBOL
+    SYMBOL:  DISPLAY
+    MODULE:  main.obj (MAIN)
+
+*** WARNING L2: REFERENCE MADE TO UNRESOLVED EXTERNAL
+    SYMBOL:  DISPLAY
+    MODULE:  main.obj (MAIN)
+    ADDRESS: 0AFAH
+
+******************************************************************************
+* RESTRICTED VERSION WITH 0800H BYTE CODE SIZE LIMIT; USED: 0243H BYTE (28%) *
+******************************************************************************
+
+Program Size: data=31.0 xdata=0 code=862
+LINK/LOCATE RUN COMPLETE.  8 WARNING(S),  0 ERROR(S)
