@@ -1,0 +1,2897 @@
+ACVoltageSource | dir=down flip=on
+   T1  = (+0, -20)   x:med(1pin) y:low(1forced) adj=10
+   T2  = (+0, ?)   x:high(6pins) y:unk adj=10  ybound=+25(hit 3/10)
+------------------------------------------------------------------------------------------
+ACVoltageSource | dir=right flip=off
+   T2  = (?, +0)   x:unk y:med(1pin) adj=3  xbound=-45(hit 3/3)
+------------------------------------------------------------------------------------------
+ACVoltageSource | dir=up flip=off
+   T1  = (+0, ?)   x:high(2pins) y:unk adj=5  ybound=-25(hit 3/5)
+   T2  = (+0, ?)   x:high(4pins) y:unk adj=5  ybound=+25(hit 3/5)
+------------------------------------------------------------------------------------------
+Abs | dir=down flip=off
+   T1  = (+0, ?)   x:med(4forced) y:unk adj=4  ybound=-40(hit 4/4)
+   T2  = (+0, ?)   x:med(4forced) y:unk adj=4  ybound=+25(hit 4/4)
+------------------------------------------------------------------------------------------
+Abs | dir=right flip=off
+   T1  = (?, +0)   x:unk y:high(11pins) adj=20  xbound=-35(hit 9/15)
+   T2  = (?, +0)   x:unk y:high(8pins) adj=18  xbound=+25(hit 1/18)
+------------------------------------------------------------------------------------------
+Abs | dir=right flip=on
+   T1  = (?, +0)   x:unk y:high(4pins) adj=5  xbound=+65(hit 1/5)
+------------------------------------------------------------------------------------------
+AmbientTemperature | dir=up flip=off
+   T1  = (+0, ?)   x:med(24forced) y:unk adj=24  ybound=-25(hit 24/24)
+------------------------------------------------------------------------------------------
+AmbientTemperature | dir=up flip=on
+   T1  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=+20(hit 1/1)
+------------------------------------------------------------------------------------------
+Ammeter | dir=down flip=off
+   T1  = (+0, ?)   x:med(1pin) y:unk adj=1  ybound=+75(hit 1/1)
+   T2  = (+0, ?)   x:low(1forced) y:unk adj=1
+------------------------------------------------------------------------------------------
+Ammeter | dir=down flip=on
+   T1  = (+0, ?)   x:med(1pin) y:unk adj=3  ybound=-25(hit 3/3)
+   T2  = (+0, ?)   x:med(1pin) y:unk adj=3  ybound=+25(hit 3/3)
+------------------------------------------------------------------------------------------
+Ammeter | dir=left flip=off
+   T1  = (-25, +0)   x:med(9forced) y:med(24forced) adj=33
+   T2  = (?, +0)   x:unk y:high(2pins) adj=53  xbound=+20(hit 2/52)
+   T3  = (+0, -15)   x:high(5pins) y:high(2pins) adj=56
+------------------------------------------------------------------------------------------
+Ammeter | dir=left flip=on
+   T3  = (+0, ?)   x:high(6pins) y:unk adj=6  ybound=-60(hit 6/6)
+------------------------------------------------------------------------------------------
+Ammeter | dir=right flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=8  xbound=+30(hit 2/4)
+   T2  = (?, +0)   x:unk y:med(1pin) adj=5  xbound=-20(hit 1/5)
+   T3  = (+0, ?)   x:high(3pins) y:unk adj=29  ybound=+20(hit 1/16)
+------------------------------------------------------------------------------------------
+Ammeter | dir=right flip=on
+   T1  = (?, +0)   x:unk y:med(11forced) adj=11  xbound=-20(hit 1/9)
+        NOTE: x ambiguous [-30.0, -45.0, -50.0] (cov 2)
+   T2  = (?, +0)   x:unk y:med(1pin) adj=12  xbound=+30(hit 2/12)
+   T3  = (+0, ?)   x:high(3pins) y:unk adj=13  ybound=+20(hit 2/8)
+------------------------------------------------------------------------------------------
+Ammeter | dir=up flip=off
+   T1  = (+0, ?)   x:med(16forced) y:unk adj=16  ybound=-20(hit 1/16)
+   T2  = (+0, +20)   x:med(1pin) y:low(1forced) adj=16
+   T3  = (?, +0)   x:unk y:high(4pins) adj=5  xbound=+20(hit 1/3)
+------------------------------------------------------------------------------------------
+AngleSensor | dir=down flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+80(hit 1/1)
+   T2  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=+25(hit 1/1)
+------------------------------------------------------------------------------------------
+AngleSensor | dir=down flip=on
+   T1  = (?, +0)   x:unk y:high(2pins) adj=3  xbound=+55(hit 1/3)
+   T2  = (+0, ?)   x:med(3forced) y:unk adj=3  ybound=-25(hit 1/3)
+------------------------------------------------------------------------------------------
+AngleSensor | dir=right flip=off
+   T1  = (+0, ?)   x:high(6pins) y:unk adj=11  ybound=-30(hit 5/11)
+   T2  = (?, +0)   x:unk y:high(6pins) adj=8  xbound=+25(hit 8/8)
+------------------------------------------------------------------------------------------
+AngleSensor | dir=right flip=on
+   T1  = (+0, ?)   x:med(2forced) y:unk adj=2  ybound=-65(hit 1/2)
+------------------------------------------------------------------------------------------
+Breaker | dir=left flip=off
+   T1  = (-20, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T3  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=-25(hit 1/1)
+------------------------------------------------------------------------------------------
+Breaker | dir=right flip=on
+   T1  = (-35, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T3  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=+35(hit 1/1)
+------------------------------------------------------------------------------------------
+CScript | dir=up flip=off
+   T1  = (-50, -5)   x:low(1forced) y:med(1pin) adj=3  UNEXPLAINED=1
+   T2  = (+55, +5)   x:med(2forced) y:med(1pin) adj=7  UNEXPLAINED=4
+------------------------------------------------------------------------------------------
+Capacitor | dir=down flip=off
+   T1  = (+0, ?)   x:med(1pin) y:unk adj=1  ybound=+40(hit 1/1)
+   T2  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=-40(hit 1/1)
+------------------------------------------------------------------------------------------
+Capacitor | dir=down flip=on
+   T1  = (+0, ?)   x:high(10pins) y:unk adj=124  ybound=-10(hit 1/106)
+   T2  = (+0, ?)   x:high(12pins) y:unk adj=129  ybound=+10(hit 1/111)
+------------------------------------------------------------------------------------------
+Capacitor | dir=left flip=off
+   T1  = (-30, +0)   x:med(2forced) y:med(3forced) adj=5
+   T2  = (+30, +0)   x:med(2forced) y:med(3forced) adj=5
+------------------------------------------------------------------------------------------
+Capacitor | dir=left flip=on
+   T1  = (?, +0)   x:unk y:med(1pin) adj=3  xbound=+35(hit 1/3)
+   T2  = (?, +0)   x:unk y:med(1pin) adj=3  xbound=-50(hit 1/3)
+------------------------------------------------------------------------------------------
+Capacitor | dir=right flip=on
+   T1  = (?, +0)   x:unk y:high(4pins) adj=4  xbound=-30(hit 1/4)
+   T2  = (?, +0)   x:unk y:high(3pins) adj=5  xbound=+30(hit 1/5)
+------------------------------------------------------------------------------------------
+Capacitor | dir=up flip=off
+   T1  = (+0, ?)   x:high(6pins) y:unk adj=12  ybound=-20(hit 5/11)
+   T2  = (+0, ?)   x:high(5pins) y:unk adj=11  ybound=+20(hit 5/10)
+------------------------------------------------------------------------------------------
+Clock | dir=right flip=off
+   T1  = (+35, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+CombinatorialLogic | dir=right flip=off
+   T2  = (+25, ?)   x:med(2forced) y:unk adj=2  ybound=+0(hit 2/2)
+------------------------------------------------------------------------------------------
+Comparator | dir=left flip=on
+   T2  = (?, -5)   x:unk y:med(1pin) adj=1  xbound=-35(hit 1/1)
+------------------------------------------------------------------------------------------
+Comparator | dir=right flip=off
+   T1  = (?, -5)   x:unk y:high(9pins) adj=12  xbound=-35(hit 6/11)
+   T2  = (?, +5)   x:unk y:high(16pins) adj=16  xbound=-35(hit 5/16)
+   T3  = (+30, +0)   x:med(7forced) y:med(7forced) adj=14
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-10,-20;10,20]] | dir=left flip=off
+   T1  = (+0, ?)   x:low(1forced) y:unk adj=1
+   T2  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=+75(hit 1/1)
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-15,-15;15,15]] | dir=up flip=off
+   T1  = (-10, ?)   x:med(1pin) y:unk adj=1  ybound=-25(hit 1/1)
+   T2  = (-10, ?)   x:med(1pin) y:unk adj=1  ybound=+25(hit 1/1)
+   T3  = (+10, ?)   x:med(1pin) y:unk adj=1  ybound=-25(hit 1/1)
+   T4  = (+10, ?)   x:med(1pin) y:unk adj=1  ybound=+25(hit 1/1)
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-20,-10;20,10]] | dir=down flip=on
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-40(hit 1/1)
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-20,-10;20,10]] | dir=up flip=off
+   T1  = (+0, +0)   x:low(1forced) y:high(2pins) adj=4
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-20,-10;20,10]] | dir=up flip=on
+   T1  = (?, ?)   x:unk y:unk adj=2  UNEXPLAINED=2
+        NOTE: x ambiguous [35.0, 0.0] (cov 1)
+        NOTE: y ambiguous [0.0, -20.0] (cov 1)
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-20,-15;20,15]] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+50(hit 1/1)
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-20,-20;20,20]] | dir=up flip=off
+   T2  = (+40, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T3  = (?, +0)   x:unk y:high(6pins) adj=6  xbound=-50(hit 5/6)
+   T4  = (?, +10)   x:unk y:high(6pins) adj=6  xbound=-40(hit 5/6)
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-25,-10;25,10]] | dir=down flip=on
+   T1  = (?, +0)   x:unk y:low(1forced) adj=1  xbound=-65(hit 1/1)
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-25,-20;25,20]] | dir=up flip=off
+   T1  = (-40, ?)   x:low(1forced) y:unk adj=1  ybound=-15(hit 1/1)
+   T2  = (-40, ?)   x:low(1forced) y:unk adj=1  ybound=+15(hit 1/1)
+   T3  = (?, +0)   x:unk y:low(1forced) adj=1  xbound=+70(hit 1/1)
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-25,-25;25,25]] | dir=up flip=off
+   T3  = (?, +15)   x:unk y:med(1pin) adj=1  xbound=-65(hit 1/1)
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-25,-35;25,35]] | dir=up flip=off
+   T3  = (+55, ?)   x:low(1forced) y:unk adj=1  ybound=+30(hit 1/1)
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-25,-95;25,95]] | dir=up flip=off
+   T1  = (-55, ?)   x:low(1forced) y:unk adj=1  ybound=-80(hit 1/1)
+   T2  = (-55, ?)   x:low(1forced) y:unk adj=1  ybound=+80(hit 1/1)
+   T3  = (+55, ?)   x:low(1forced) y:unk adj=1  ybound=-80(hit 1/1)
+   T4  = (+55, ?)   x:low(1forced) y:unk adj=1  ybound=+80(hit 1/1)
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-30,-15;30,15]] | dir=up flip=off
+   T2  = (?, +0)   x:unk y:low(1forced) adj=1
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-30,-20;30,20]] | dir=up flip=off
+   T2  = (?, +10)   x:unk y:med(1pin) adj=1  xbound=-50(hit 1/1)
+   T3  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+45(hit 1/1)
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-30,-20;30,20]] | dir=up flip=on
+   T3  = (?, -10)   x:unk y:med(1pin) adj=1  xbound=-50(hit 1/1)
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-30,-30;30,30]] | dir=down flip=on
+   T1  = (+20, ?)   x:med(2forced) y:unk adj=2
+   T5  = (+0, ?)   x:high(2pins) y:unk adj=2  ybound=-55(hit 1/2)
+   T6  = (+0, ?)   x:high(2pins) y:unk adj=2  ybound=+55(hit 1/2)
+   T7  = (?, +0)   x:unk y:low(1forced) adj=1  xbound=-70(hit 1/1)
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-30,-30;30,30]] | dir=up flip=off
+   T1  = (-20, ?)   x:med(2forced) y:unk adj=2
+   T2  = (?, -10)   x:unk y:med(1pin) adj=1  xbound=-65(hit 1/1)
+   T3  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-55(hit 1/1)
+   T4  = (?, +10)   x:unk y:med(1pin) adj=1  xbound=-45(hit 1/1)
+   T5  = (+0, ?)   x:high(2pins) y:unk adj=2  ybound=-55(hit 1/2)
+   T6  = (+0, ?)   x:high(2pins) y:unk adj=2  ybound=+55(hit 1/2)
+   T7  = (?, +0)   x:unk y:low(1forced) adj=1
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-30,-60;30,60]] | dir=down flip=on
+   T1  = (+0, ?)   x:med(3forced) y:unk adj=3
+   T5  = (?, -50)   x:unk y:med(2forced) adj=2  xbound=-80(hit 2/2)
+   T6  = (?, +50)   x:unk y:med(3forced) adj=3  xbound=-80(hit 3/3)
+   T7  = (-55, ?)   x:med(3forced) y:unk adj=3  ybound=+0(hit 3/3)
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-35,-35;35,35]] | dir=up flip=off
+   T1  = (-50, ?)   x:med(4forced) y:unk adj=4  ybound=+45(hit 4/4)
+   T4  = (+50, ?)   x:med(4forced) y:unk adj=4  ybound=-25(hit 4/4)
+   T5  = (+40, ?)   x:med(4forced) y:unk adj=4  ybound=+10(hit 4/4)
+   T7  = (+40, ?)   x:med(4forced) y:unk adj=4  ybound=+30(hit 4/4)
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-35,-55;35,55]] | dir=up flip=on
+   T3  = (?, +15)   x:unk y:low(1forced) adj=1
+   T5  = (?, -25)   x:unk y:med(1pin) adj=1  xbound=-55(hit 1/1)
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-40,-25;40,25]] | dir=up flip=off
+   T2  = (?, +15)   x:unk y:low(1forced) adj=1
+   T3  = (-60, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-40,-35;40,35]] | dir=down flip=off
+   T2  = (?, +25)   x:unk y:med(1pin) adj=1  xbound=-55(hit 1/1)
+   T4  = (?, -25)   x:unk y:med(1pin) adj=1  xbound=-55(hit 1/1)
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-50,-35;50,35]] | dir=up flip=off
+   T3  = (?, +0)   x:unk y:med(1pin) adj=1
+------------------------------------------------------------------------------------------
+Constant [Frame=[-10,-10;10,10]] | dir=left flip=on
+   T1  = (?, +0)   x:unk y:med(1pin) adj=8  xbound=+20(hit 1/8)
+------------------------------------------------------------------------------------------
+Constant [Frame=[-10,-10;10,10]] | dir=right flip=off
+   T1  = (+15, +0)   x:med(14forced) y:high(64pins) adj=97
+------------------------------------------------------------------------------------------
+Constant [Frame=[-10,-10;10,10]] | dir=right flip=on
+   T1  = (-25, ?)   x:med(3forced) y:unk adj=3  ybound=+0(hit 3/3)
+------------------------------------------------------------------------------------------
+Constant [Frame=[-15,-10;15,10]] | dir=left flip=on
+   T1  = (+40, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+Constant [Frame=[-15,-10;15,10]] | dir=right flip=off
+   T1  = (?, +0)   x:unk y:high(10pins) adj=15  xbound=+25(hit 8/14)
+------------------------------------------------------------------------------------------
+Constant [Frame=[-20,-10;20,10]] | dir=left flip=on
+   T1  = (?, +0)   x:unk y:high(2pins) adj=2  xbound=+30(hit 1/2)
+------------------------------------------------------------------------------------------
+Constant [Frame=[-20,-10;20,10]] | dir=right flip=off
+   T1  = (?, +0)   x:unk y:high(5pins) adj=10  xbound=+30(hit 5/10)
+------------------------------------------------------------------------------------------
+Constant [Frame=[-20,-10;20,10]] | dir=right flip=on
+   T1  = (?, +0)   x:unk y:med(1pin) adj=2  xbound=-35(hit 1/2)
+------------------------------------------------------------------------------------------
+Constant [Frame=[-25,-10;25,10]] | dir=left flip=on
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+35(hit 1/1)
+------------------------------------------------------------------------------------------
+Constant [Frame=[-25,-10;25,10]] | dir=right flip=off
+   T1  = (?, +0)   x:unk y:high(2pins) adj=4  xbound=+40(hit 1/4)
+------------------------------------------------------------------------------------------
+Constant [Frame=[-30,-10;30,10]] | dir=right flip=off
+   T1  = (?, +0)   x:unk y:high(3pins) adj=9  xbound=+40(hit 3/9)
+------------------------------------------------------------------------------------------
+Constant [Frame=[-35,-10;35,10]] | dir=right flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+45(hit 1/1)
+------------------------------------------------------------------------------------------
+Constant [Frame=[-40,-10;40,10]] | dir=right flip=off
+   T1  = (+45, +0)   x:med(3forced) y:high(5pins) adj=8
+------------------------------------------------------------------------------------------
+Constant [Frame=[-55,-10;55,10]] | dir=right flip=off
+   T1  = (?, +0)   x:unk y:low(1forced) adj=1
+------------------------------------------------------------------------------------------
+Constant [Frame=[-60,-10;60,10]] | dir=right flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+70(hit 1/1)
+------------------------------------------------------------------------------------------
+ConstantRelationalOperator [Frame=[-20,-10;20,10]] | dir=left flip=on
+   T1  = (?, +0)   x:unk y:high(2pins) adj=2  xbound=-40(hit 2/2)
+   T2  = (?, +0)   x:unk y:high(2pins) adj=2  xbound=+35(hit 2/2)
+------------------------------------------------------------------------------------------
+ConstantRelationalOperator [Frame=[-20,-10;20,10]] | dir=right flip=off
+   T1  = (-35, +0)   x:low(1forced) y:high(26pins) adj=29
+   T2  = (?, +0)   x:unk y:high(10pins) adj=12  xbound=+30(hit 4/12)
+------------------------------------------------------------------------------------------
+ConstantRelationalOperator [Frame=[-20,-10;20,10]] | dir=right flip=on
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+40(hit 1/1)
+------------------------------------------------------------------------------------------
+ConstantRelationalOperator [Frame=[-25,-10;25,10]] | dir=right flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=2  xbound=-45(hit 1/2)
+   T2  = (?, +0)   x:unk y:med(2forced) adj=2  xbound=+40(hit 1/2)
+        NOTE: x ambiguous [50.0, 40.0] (cov 1)
+------------------------------------------------------------------------------------------
+ConstantRelationalOperator [Frame=[-30,-10;30,10]] | dir=right flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1
+   T2  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+60(hit 1/1)
+------------------------------------------------------------------------------------------
+ConstantRelationalOperator [Frame=[-55,-10;55,10]] | dir=right flip=off
+   T2  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+70(hit 1/1)
+------------------------------------------------------------------------------------------
+ConstantTemperatureGnd | dir=down flip=on
+   T1  = (+0, -20)   x:med(2forced) y:low(1forced) adj=3
+------------------------------------------------------------------------------------------
+ControlledForce | dir=right flip=on
+   T1  = (+0, ?)   x:high(4pins) y:unk adj=4  ybound=-30(hit 4/4)
+------------------------------------------------------------------------------------------
+ControlledRotationalSpeed | dir=up flip=off
+   T1  = (-55, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T2  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=-55(hit 1/1)
+------------------------------------------------------------------------------------------
+ControlledRotationalSpeed | dir=up flip=on
+   T1  = (-60, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T2  = (+0, ?)   x:low(1forced) y:unk adj=1
+------------------------------------------------------------------------------------------
+ControlledTorque | dir=left flip=off
+   T3  = (+0, ?)   x:med(9forced) y:unk adj=9  ybound=-25(hit 6/8)
+------------------------------------------------------------------------------------------
+ControlledTorque | dir=left flip=on
+   T3  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=-40(hit 1/1)
+------------------------------------------------------------------------------------------
+ControlledTorque | dir=right flip=on
+   T1  = (+0, ?)   x:med(6forced) y:unk adj=6  ybound=-40(hit 6/6)
+   T2  = (?, +0)   x:unk y:high(2pins) adj=6  xbound=-45(hit 6/6)
+------------------------------------------------------------------------------------------
+ControlledTorque | dir=up flip=on
+   T2  = (+0, ?)   x:med(5forced) y:unk adj=5  ybound=+45(hit 1/1)
+------------------------------------------------------------------------------------------
+CurrentSource | dir=down flip=off
+   T1  = (+0, ?)   x:high(2pins) y:unk adj=2  ybound=-80(hit 2/2)
+   T2  = (+0, ?)   x:med(2forced) y:unk adj=2  ybound=+65(hit 2/2)
+------------------------------------------------------------------------------------------
+CurrentSource | dir=down flip=on
+   T1  = (+0, ?)   x:high(10pins) y:unk adj=10  ybound=+40(hit 8/8)
+   T2  = (+0, ?)   x:high(8pins) y:unk adj=10  ybound=-40(hit 4/8)
+------------------------------------------------------------------------------------------
+CurrentSource | dir=left flip=on
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-70(hit 1/1)
+   T2  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+65(hit 1/1)
+------------------------------------------------------------------------------------------
+CurrentSource | dir=up flip=off
+   T1  = (+0, ?)   x:high(2pins) y:unk adj=2  ybound=+40(hit 2/2)
+   T2  = (+0, ?)   x:high(2pins) y:unk adj=2  ybound=-40(hit 2/2)
+------------------------------------------------------------------------------------------
+CurrentSource | dir=up flip=on
+   T1  = (+0, ?)   x:med(1pin) y:unk adj=13  ybound=-45(hit 9/13)
+   T2  = (+0, ?)   x:med(1pin) y:unk adj=13  ybound=+45(hit 6/13)
+   T3  = (+25, +0)   x:low(1forced) y:high(4pins) adj=11
+------------------------------------------------------------------------------------------
+DCVoltageSource | dir=down flip=on
+   T1  = (+0, -20)   x:high(6pins) y:med(1pin) adj=27
+   T2  = (+0, +20)   x:high(21pins) y:med(1pin) adj=30
+------------------------------------------------------------------------------------------
+DCVoltageSource | dir=left flip=off
+   T2  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+45(hit 1/1)
+------------------------------------------------------------------------------------------
+DCVoltageSource | dir=right flip=on
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-50(hit 1/1)
+   T2  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+50(hit 1/1)
+------------------------------------------------------------------------------------------
+DCVoltageSource | dir=up flip=off
+   T1  = (+0, ?)   x:high(14pins) y:unk adj=34  ybound=-25(hit 5/28)
+   T2  = (+0, ?)   x:high(19pins) y:unk adj=34  ybound=+25(hit 5/29)
+------------------------------------------------------------------------------------------
+Delay | dir=left flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+40(hit 1/1)
+   T2  = (?, +0)   x:unk y:med(2forced) adj=2  xbound=-30(hit 1/2)
+        NOTE: x ambiguous [-30.0, -40.0] (cov 1)
+------------------------------------------------------------------------------------------
+Delay | dir=right flip=off
+   T1  = (-30, +0)   x:med(1pin) y:med(1pin) adj=16
+   T2  = (?, +0)   x:unk y:high(3pins) adj=28  xbound=+25(hit 4/28)
+------------------------------------------------------------------------------------------
+Delay | dir=right flip=on
+   T1  = (?, +0)   x:unk y:med(1pin) adj=2  xbound=+55(hit 1/1)
+   T2  = (?, +0)   x:unk y:med(2forced) adj=2  xbound=-50(hit 1/2)
+        NOTE: x ambiguous [-50.0, -55.0] (cov 1)
+------------------------------------------------------------------------------------------
+Diode | dir=down flip=off
+   T1  = (+0, ?)   x:high(85pins) y:unk adj=136  ybound=+20(hit 48/129)
+   T2  = (+0, ?)   x:high(82pins) y:unk adj=135  ybound=-20(hit 47/129)
+------------------------------------------------------------------------------------------
+Diode | dir=down flip=on
+   T1  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=-40(hit 1/1)
+   T2  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=+45(hit 1/1)
+------------------------------------------------------------------------------------------
+Diode | dir=left flip=off
+   T1  = (?, +0)   x:unk y:high(2pins) adj=15  xbound=-20(hit 3/13)
+   T2  = (?, +0)   x:unk y:high(6pins) adj=16  xbound=+15(hit 1/15)
+------------------------------------------------------------------------------------------
+Diode | dir=left flip=on
+   T1  = (+20, +0)   x:med(3forced) y:low(1forced) adj=4
+   T2  = (?, +0)   x:unk y:high(3pins) adj=4  xbound=-20(hit 3/4)
+------------------------------------------------------------------------------------------
+Diode | dir=right flip=off
+   T1  = (?, +0)   x:unk y:high(3pins) adj=7  xbound=+25(hit 1/6)
+   T2  = (?, +0)   x:unk y:med(1pin) adj=6  xbound=-25(hit 1/6)
+------------------------------------------------------------------------------------------
+Diode | dir=right flip=on
+   T1  = (?, +0)   x:unk y:high(6pins) adj=10  xbound=-25(hit 1/9)
+   T2  = (?, +0)   x:unk y:med(1pin) adj=10  xbound=+30(hit 1/10)
+------------------------------------------------------------------------------------------
+Diode | dir=up flip=on
+   T1  = (+0, +15)   x:high(9pins) y:med(6forced) adj=68
+   T2  = (+0, -15)   x:high(9pins) y:med(6forced) adj=67
+------------------------------------------------------------------------------------------
+DiscreteTransferFunction [Frame=[-30,-15;30,15]] | dir=left flip=on
+   T2  = (+45, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+DiscreteTransferFunction [Frame=[-30,-15;30,15]] | dir=right flip=off
+   T2  = (+50, +0)   x:med(4forced) y:med(2forced) adj=6
+------------------------------------------------------------------------------------------
+Display [Frame=[-11,-11;11,11]] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:high(2pins) adj=2  xbound=-30(hit 2/2)
+------------------------------------------------------------------------------------------
+Display [Frame=[-21,-11;21,11]] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:high(5pins) adj=5  xbound=-60(hit 4/5)
+------------------------------------------------------------------------------------------
+Display [Frame=[-26,-11;26,11]] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:high(2pins) adj=2  xbound=-60(hit 2/2)
+------------------------------------------------------------------------------------------
+Display [Frame=[-31,-11;31,11]] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:high(3pins) adj=13  xbound=-50(hit 4/11)
+------------------------------------------------------------------------------------------
+Display [Frame=[-31,-11;31,11]] | dir=up flip=on
+   T1  = (-50, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+Display [Frame=[-31,-31;31,31]] | dir=up flip=off
+   T1  = (-55, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+Display [Frame=[-36,-11;36,11]] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=2  xbound=-55(hit 1/1)
+------------------------------------------------------------------------------------------
+EdgeDetection | dir=down flip=on
+   T1  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=+70(hit 1/1)
+   T2  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=-80(hit 1/1)
+------------------------------------------------------------------------------------------
+EdgeDetection | dir=right flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=2  xbound=-35(hit 2/2)
+   T2  = (?, +0)   x:unk y:high(2pins) adj=2  xbound=+35(hit 2/2)
+------------------------------------------------------------------------------------------
+EdgeDetection | dir=right flip=on
+   T1  = (+35, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T2  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-30(hit 1/1)
+------------------------------------------------------------------------------------------
+ForceSensor | dir=down flip=on
+   T1  = (?, +0)   x:unk y:high(4pins) adj=4  xbound=+30(hit 2/4)
+   T2  = (+0, ?)   x:med(2forced) y:unk adj=2  ybound=-45(hit 2/2)
+------------------------------------------------------------------------------------------
+From | dir=down flip=off
+   T1  = (+0, ?)   x:med(2forced) y:unk adj=2  ybound=+15(hit 2/2)
+------------------------------------------------------------------------------------------
+From | dir=left flip=off
+   T1  = (-25, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+From | dir=left flip=on
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+30(hit 1/1)
+------------------------------------------------------------------------------------------
+From | dir=right flip=off
+   T1  = (+9, +0)   x:med(2forced) y:high(69pins) adj=121
+------------------------------------------------------------------------------------------
+From | dir=right flip=on
+   T1  = (-10, +0)   x:med(8forced) y:med(9forced) adj=17
+------------------------------------------------------------------------------------------
+From | dir=up flip=off
+   T1  = (+0, ?)   x:med(2forced) y:unk adj=2  ybound=-10(hit 2/2)
+------------------------------------------------------------------------------------------
+FsmBlock [Frame=[-35,-15;35,15]] | dir=up flip=off
+   T2  = (?, +5)   x:unk y:med(1pin) adj=2  UNEXPLAINED=1  xbound=+55(hit 1/1)
+        NOTE: y-pin conflict {5.0: 1, 0.0: 1}
+   T3  = (?, -5)   x:unk y:med(1pin) adj=1  xbound=-75(hit 1/1)
+   T4  = (?, +5)   x:unk y:med(1pin) adj=1  xbound=-75(hit 1/1)
+------------------------------------------------------------------------------------------
+FsmBlock [Frame=[-60,-30;60,30]] | dir=up flip=off
+   T2  = (?, -20)   x:unk y:low(1forced) adj=1
+   T3  = (?, -10)   x:unk y:med(1pin) adj=1
+   T4  = (?, +0)   x:unk y:med(1pin) adj=1
+   T5  = (?, +10)   x:unk y:med(1pin) adj=1
+   T6  = (?, +20)   x:unk y:med(1pin) adj=1
+------------------------------------------------------------------------------------------
+FsmBlock [Frame=[-65,-35;65,35]] | dir=up flip=off
+   T1  = (?, -25)   x:unk y:med(1pin) adj=1  xbound=+80(hit 1/1)
+   T2  = (?, -15)   x:unk y:med(1pin) adj=1
+   T3  = (?, -5)   x:unk y:med(1pin) adj=1
+   T4  = (?, +5)   x:unk y:med(1pin) adj=1
+   T5  = (?, +15)   x:unk y:med(1pin) adj=1
+   T6  = (?, +25)   x:unk y:med(1pin) adj=1  xbound=+80(hit 1/1)
+------------------------------------------------------------------------------------------
+Function [Frame=[-20,-10;20,10]] | dir=left flip=off
+   T1  = (?, +0)   x:unk y:med(5forced) adj=5  xbound=+80(hit 1/1)
+   T2  = (?, +0)   x:unk y:high(5pins) adj=5  xbound=-40(hit 1/1)
+------------------------------------------------------------------------------------------
+Function [Frame=[-20,-10;20,10]] | dir=left flip=on
+   T1  = (?, +0)   x:unk y:high(3pins) adj=5  xbound=-40(hit 1/5)
+   T2  = (?, +0)   x:unk y:high(5pins) adj=5  xbound=+30(hit 1/5)
+------------------------------------------------------------------------------------------
+Function [Frame=[-20,-10;20,10]] | dir=right flip=off
+   T1  = (-35, +0)   x:med(1pin) y:high(58pins) adj=131
+   T2  = (?, +0)   x:unk y:high(52pins) adj=72  xbound=+30(hit 26/67)
+------------------------------------------------------------------------------------------
+Function [Frame=[-25,-10;25,10]] | dir=right flip=off
+   T2  = (?, +0)   x:unk y:low(1forced) adj=1
+------------------------------------------------------------------------------------------
+Function [Frame=[-30,-10;30,10]] | dir=right flip=on
+   T1  = (+55, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+Function [Frame=[-35,-10;35,10]] | dir=right flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-55(hit 1/1)
+   T2  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+50(hit 1/1)
+------------------------------------------------------------------------------------------
+Function [Frame=[-40,-10;40,10]] | dir=right flip=off
+   T2  = (?, +0)   x:unk y:high(3pins) adj=3  xbound=+70(hit 1/1)
+------------------------------------------------------------------------------------------
+Function [Frame=[-70,-10;70,10]] | dir=right flip=off
+   T2  = (?, +0)   x:unk y:med(1pin) adj=1
+------------------------------------------------------------------------------------------
+Gain | dir=down flip=off
+   T1  = (+0, ?)   x:med(5forced) y:unk adj=5  ybound=-35(hit 1/5)
+   T2  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=+30(hit 1/1)
+------------------------------------------------------------------------------------------
+Gain | dir=down flip=on
+   T1  = (+0, ?)   x:med(5forced) y:unk adj=5  ybound=+50(hit 1/2)
+   T2  = (+0, ?)   x:med(4forced) y:unk adj=4  ybound=-50(hit 1/4)
+------------------------------------------------------------------------------------------
+Gain | dir=left flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=4  xbound=+40(hit 1/1)
+   T2  = (?, +0)   x:unk y:high(2pins) adj=6  xbound=-30(hit 1/2)
+------------------------------------------------------------------------------------------
+Gain | dir=left flip=on
+   T1  = (?, +0)   x:unk y:high(25pins) adj=28  xbound=-35(hit 2/21)
+   T2  = (+20, +0)   x:low(1forced) y:high(4pins) adj=20
+------------------------------------------------------------------------------------------
+Gain | dir=right flip=off
+   T1  = (-30, +0)   x:med(8forced) y:high(104pins) adj=154
+   T2  = (?, +0)   x:unk y:high(42pins) adj=147  xbound=+25(hit 10/107)
+------------------------------------------------------------------------------------------
+Gain | dir=right flip=on
+   T1  = (+30, +0)   x:med(2forced) y:high(14pins) adj=19
+   T2  = (?, +0)   x:unk y:high(7pins) adj=21  xbound=-25(hit 1/17)
+------------------------------------------------------------------------------------------
+Gain | dir=up flip=off
+   T1  = (+0, ?)   x:high(3pins) y:unk adj=26  ybound=+35(hit 1/20)
+   T2  = (+0, ?)   x:med(1pin) y:unk adj=15  ybound=-40(hit 1/14)
+------------------------------------------------------------------------------------------
+Gain | dir=up flip=on
+   T1  = (+0, ?)   x:med(2forced) y:unk adj=2  ybound=-40(hit 2/2)
+   T2  = (+0, ?)   x:med(3forced) y:unk adj=3  ybound=+25(hit 1/3)
+------------------------------------------------------------------------------------------
+Gear | dir=down flip=off
+   T2  = (-45, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+Gear | dir=down flip=on
+   T1  = (?, +0)   x:unk y:low(1forced) adj=1
+------------------------------------------------------------------------------------------
+Gear | dir=up flip=off
+   T1  = (-40, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T2  = (+35, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+Gear | dir=up flip=on
+   T1  = (-40, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T2  = (+40, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+Goto | dir=down flip=off
+   T1  = (+0, ?)   x:med(5forced) y:unk adj=5  ybound=-20(hit 2/5)
+------------------------------------------------------------------------------------------
+Goto | dir=down flip=on
+   T1  = (+0, ?)   x:med(5forced) y:unk adj=5  ybound=+20(hit 3/5)
+------------------------------------------------------------------------------------------
+Goto | dir=left flip=off
+   T1  = (?, +0)   x:unk y:high(2pins) adj=10  xbound=+25(hit 5/10)
+------------------------------------------------------------------------------------------
+Goto | dir=left flip=on
+   T1  = (-20, +0)   x:med(4forced) y:med(1pin) adj=8
+------------------------------------------------------------------------------------------
+Goto | dir=right flip=off
+   T1  = (-20, +0)   x:med(1pin) y:high(55pins) adj=142
+------------------------------------------------------------------------------------------
+Goto | dir=right flip=on
+   T1  = (?, +0)   x:unk y:high(2pins) adj=2  xbound=+25(hit 2/2)
+------------------------------------------------------------------------------------------
+Goto | dir=up flip=off
+   T1  = (+0, ?)   x:med(5forced) y:unk adj=5  ybound=+25(hit 4/5)
+------------------------------------------------------------------------------------------
+Ground | dir=down flip=on
+   T1  = (+0, ?)   x:med(2forced) y:unk adj=2  ybound=-30(hit 2/2)
+------------------------------------------------------------------------------------------
+Ground | dir=left flip=off
+   T1  = (-15, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+Ground | dir=right flip=on
+   T1  = (-15, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+Ground | dir=up flip=off
+   T1  = (+0, ?)   x:med(17forced) y:unk adj=17  ybound=-15(hit 7/17)
+------------------------------------------------------------------------------------------
+HeatSink [Frame=[-102,-97;102,97]] | dir=left flip=on
+   T1  = (?, ?)   x:unk y:unk adj=1  UNEXPLAINED=1
+------------------------------------------------------------------------------------------
+HeatSink [Frame=[-107,-107;107,107]] | dir=left flip=on
+   T1  = (?, ?)   x:unk y:unk adj=1  UNEXPLAINED=1
+------------------------------------------------------------------------------------------
+HeatSink [Frame=[-12,-22;12,22]] | dir=right flip=on
+   T1  = (-40, ?)   x:low(1forced) y:unk adj=1  ybound=+10(hit 1/1)
+------------------------------------------------------------------------------------------
+HeatSink [Frame=[-22,-22;22,22]] | dir=left flip=on
+   T1  = (+35, ?)   x:low(1forced) y:unk adj=1  ybound=+10(hit 1/1)
+------------------------------------------------------------------------------------------
+HeatSink [Frame=[-22,-22;22,22]] | dir=right flip=off
+   T1  = (-35, +10)   x:med(2forced) y:high(2pins) adj=5
+        NOTE: y-pin conflict {10.0: 2, -10.0: 2}
+------------------------------------------------------------------------------------------
+HeatSink [Frame=[-37,-32;37,32]] | dir=right flip=off
+   T1  = (+60, ?)   x:med(24forced) y:unk adj=24  ybound=+0(hit 24/24)
+------------------------------------------------------------------------------------------
+HeatSink [Frame=[-37,-37;37,37]] | dir=right flip=off
+   T1  = (+15, ?)   x:low(1forced) y:unk adj=1  ybound=+65(hit 1/1)
+------------------------------------------------------------------------------------------
+HeatSink [Frame=[-37,-52;37,52]] | dir=left flip=on
+   T1  = (+30, ?)   x:low(1forced) y:unk adj=1
+------------------------------------------------------------------------------------------
+HeatSink [Frame=[-37,-52;37,52]] | dir=right flip=on
+   T1  = (+15, ?)   x:low(1forced) y:unk adj=1
+------------------------------------------------------------------------------------------
+HeatSink [Frame=[-82,-87;82,87]] | dir=left flip=on
+   T1  = (+40, ?)   x:low(1forced) y:unk adj=1
+------------------------------------------------------------------------------------------
+HeatSink [Frame=[-92,-102;92,102]] | dir=left flip=on
+   T1  = (+60, ?)   x:med(1pin) y:unk adj=1
+------------------------------------------------------------------------------------------
+HitCrossing | dir=right flip=off
+   T2  = (?, +0)   x:unk y:high(4pins) adj=4  xbound=+25(hit 4/4)
+------------------------------------------------------------------------------------------
+Igbt | dir=down flip=on
+   T1  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=-20(hit 1/1)
+   T2  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=+20(hit 1/1)
+------------------------------------------------------------------------------------------
+Igbt | dir=left flip=on
+   T1  = (?, +0)   x:unk y:low(1forced) adj=1
+   T2  = (?, +0)   x:unk y:low(1forced) adj=1  xbound=-80(hit 1/1)
+   T3  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=+40(hit 1/1)
+------------------------------------------------------------------------------------------
+Igbt | dir=right flip=off
+   T1  = (+20, ?)   x:med(3forced) y:unk adj=3  ybound=+0(hit 3/3)
+   T2  = (-20, ?)   x:med(3forced) y:unk adj=3  ybound=+0(hit 3/3)
+   T3  = (+0, ?)   x:high(3pins) y:unk adj=3  ybound=-40(hit 3/3)
+------------------------------------------------------------------------------------------
+Igbt | dir=right flip=on
+   T1  = (-20, +0)   x:med(3forced) y:med(3forced) adj=6
+   T2  = (+20, +0)   x:med(3forced) y:med(4forced) adj=7
+   T3  = (+0, ?)   x:med(6forced) y:unk adj=6  ybound=-40(hit 4/6)
+------------------------------------------------------------------------------------------
+Igbt | dir=up flip=off
+   T1  = (+0, -20)   x:med(41forced) y:med(4forced) adj=45
+   T2  = (+0, +20)   x:med(39forced) y:med(4forced) adj=43
+   T3  = (-35, +0)   x:med(1pin) y:high(11pins) adj=17
+------------------------------------------------------------------------------------------
+IgbtWithDiode | dir=up flip=off
+   T1  = (+0, -20)   x:high(11pins) y:med(4forced) adj=75
+   T2  = (+0, +20)   x:high(12pins) y:med(4forced) adj=75
+   T3  = (-35, +0)   x:high(6pins) y:high(14pins) adj=25
+------------------------------------------------------------------------------------------
+Inductor | dir=down flip=off
+   T1  = (+0, ?)   x:med(7forced) y:unk adj=7  ybound=+25(hit 3/7)
+   T2  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=-30(hit 1/1)
+------------------------------------------------------------------------------------------
+Inductor | dir=down flip=on
+   T1  = (+0, ?)   x:med(6forced) y:unk adj=6  ybound=-30(hit 1/6)
+   T2  = (+0, ?)   x:med(1pin) y:unk adj=7  ybound=+30(hit 1/7)
+------------------------------------------------------------------------------------------
+Inductor | dir=left flip=off
+   T1  = (?, +0)   x:unk y:high(15pins) adj=75  xbound=-25(hit 6/62)
+   T2  = (?, +0)   x:unk y:high(7pins) adj=71  xbound=+25(hit 2/53)
+------------------------------------------------------------------------------------------
+Inductor | dir=left flip=on
+   T1  = (?, +0)   x:unk y:high(2pins) adj=6  xbound=+35(hit 3/6)
+   T2  = (?, +0)   x:unk y:high(6pins) adj=8  xbound=-25(hit 2/7)
+------------------------------------------------------------------------------------------
+Inductor | dir=right flip=off
+   T1  = (+35, +0)   x:low(1forced) y:med(3forced) adj=4
+   T2  = (?, +0)   x:unk y:med(1pin) adj=3  xbound=-35(hit 1/2)
+------------------------------------------------------------------------------------------
+Inductor | dir=right flip=on
+   T1  = (?, +0)   x:unk y:med(7forced) adj=7  xbound=-20(hit 3/7)
+        NOTE: x ambiguous [-20.0, -55.0] (cov 3)
+   T2  = (?, +0)   x:unk y:med(1pin) adj=9  xbound=+20(hit 3/7)
+------------------------------------------------------------------------------------------
+Inductor | dir=up flip=off
+   T1  = (+0, ?)   x:med(2forced) y:unk adj=2  ybound=-25(hit 1/2)
+   T2  = (+0, ?)   x:med(3forced) y:unk adj=3  ybound=+25(hit 2/3)
+------------------------------------------------------------------------------------------
+Inductor | dir=up flip=on
+   T1  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=+40(hit 1/1)
+------------------------------------------------------------------------------------------
+Inertia | dir=down flip=on
+   T2  = (?, +0)   x:unk y:med(4forced) adj=4  xbound=-65(hit 4/4)
+------------------------------------------------------------------------------------------
+Inertia | dir=up flip=off
+   T1  = (?, +0)   x:unk y:med(4forced) adj=4  xbound=-30(hit 1/3)
+        NOTE: x ambiguous [-30.0, -35.0, -50.0] (cov 1)
+------------------------------------------------------------------------------------------
+Inertia | dir=up flip=on
+   T1  = (-45, +0)   x:med(3forced) y:med(8forced) adj=11
+   T2  = (+50, +0)   x:med(6forced) y:med(3forced) adj=9
+------------------------------------------------------------------------------------------
+Input | dir=left flip=off
+   T1  = (?, +0)   x:unk y:med(2forced) adj=2  xbound=-25(hit 1/2)
+        NOTE: x ambiguous [-25.0, -30.0] (cov 1)
+------------------------------------------------------------------------------------------
+Input | dir=left flip=on
+   T1  = (?, +0)   x:unk y:high(10pins) adj=33  xbound=+25(hit 5/20)
+------------------------------------------------------------------------------------------
+Input | dir=right flip=off
+   T1  = (+20, +0)   x:low(1forced) y:high(164pins) adj=376
+------------------------------------------------------------------------------------------
+Input | dir=right flip=on
+   T1  = (?, +0)   x:unk y:high(3pins) adj=7  xbound=-25(hit 2/5)
+------------------------------------------------------------------------------------------
+Input | dir=up flip=off
+   T1  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=-35(hit 1/1)
+------------------------------------------------------------------------------------------
+Integrator | dir=left flip=on
+   T2  = (+40, +0)   x:med(16forced) y:med(2forced) adj=18
+------------------------------------------------------------------------------------------
+Integrator | dir=right flip=off
+   T1  = (-40, +0)   x:low(1forced) y:high(5pins) adj=6
+        NOTE: y-pin conflict {-5.0: 1, 0.0: 5}
+   T2  = (+20, +0)   x:low(1forced) y:high(6pins) adj=19
+   T3  = (?, +5)   x:unk y:high(3pins) adj=3  xbound=-40(hit 1/3)
+   T4  = (+0, ?)   x:med(1pin) y:unk adj=2  ybound=-30(hit 2/2)
+------------------------------------------------------------------------------------------
+Label | dir=up flip=off
+   T1  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=+20(hit 1/1)
+------------------------------------------------------------------------------------------
+LogicalOperator [Operator=1,Inputs=2] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:high(6pins) adj=11  xbound=+35(hit 5/11)
+   T2  = (?, -5)   x:unk y:high(5pins) adj=12  xbound=-35(hit 7/12)
+   T3  = (?, +5)   x:unk y:high(10pins) adj=17  xbound=-35(hit 9/17)
+------------------------------------------------------------------------------------------
+LogicalOperator [Operator=1,Inputs=3] | dir=up flip=off
+   T2  = (?, -10)   x:unk y:med(1pin) adj=1  xbound=-55(hit 1/1)
+   T4  = (?, +10)   x:unk y:med(1pin) adj=1  xbound=-40(hit 1/1)
+------------------------------------------------------------------------------------------
+LogicalOperator [Operator=2,Inputs=1] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:high(4pins) adj=4  xbound=+35(hit 4/4)
+------------------------------------------------------------------------------------------
+LogicalOperator [Operator=2,Inputs=2] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+35(hit 1/1)
+   T2  = (?, -5)   x:unk y:high(2pins) adj=2  xbound=-45(hit 2/2)
+   T3  = (?, +5)   x:unk y:high(3pins) adj=3  xbound=-40(hit 1/3)
+------------------------------------------------------------------------------------------
+LogicalOperator [Operator=2,Inputs=3] | dir=up flip=off
+   T2  = (?, -10)   x:unk y:med(1pin) adj=1  xbound=-50(hit 1/1)
+   T4  = (?, +10)   x:unk y:med(1pin) adj=1  xbound=-50(hit 1/1)
+------------------------------------------------------------------------------------------
+LogicalOperator [Operator=5,Inputs=2] | dir=up flip=off
+   T2  = (?, -5)   x:unk y:med(1pin) adj=1  xbound=-35(hit 1/1)
+   T3  = (?, +5)   x:unk y:med(1pin) adj=1  xbound=-35(hit 1/1)
+------------------------------------------------------------------------------------------
+LogicalOperator [Operator=6,Inputs=1] | dir=down flip=on
+   T1  = (?, +0)   x:unk y:high(7pins) adj=8  xbound=-35(hit 7/8)
+   T2  = (?, +0)   x:unk y:high(6pins) adj=6  xbound=+35(hit 6/6)
+------------------------------------------------------------------------------------------
+LogicalOperator [Operator=6,Inputs=1] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:high(5pins) adj=8  xbound=+25(hit 2/8)
+   T2  = (?, +0)   x:unk y:high(10pins) adj=11  xbound=-35(hit 9/11)
+------------------------------------------------------------------------------------------
+LogicalOperator [Operator=6,Inputs=1] | dir=up flip=on
+   T2  = (?, +0)   x:unk y:high(2pins) adj=2  xbound=-35(hit 2/2)
+------------------------------------------------------------------------------------------
+LogicalOperator [Operator=6,Inputs=2] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:high(3pins) adj=7  xbound=+25(hit 5/7)
+   T2  = (-30, +0)   x:med(3forced) y:high(10pins) adj=16
+------------------------------------------------------------------------------------------
+LogicalOperator [Operator=6,Inputs=2] | dir=up flip=on
+   T2  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-35(hit 1/1)
+------------------------------------------------------------------------------------------
+Lookup1D | dir=down flip=on
+   T1  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=+40(hit 1/1)
+------------------------------------------------------------------------------------------
+Lookup1D | dir=right flip=off
+   T1  = (?, +0)   x:unk y:high(4pins) adj=4  xbound=-40(hit 2/4)
+   T2  = (+40, ?)   x:med(2forced) y:unk adj=2  ybound=+0(hit 2/2)
+------------------------------------------------------------------------------------------
+Lookup1D | dir=right flip=on
+   T2  = (-35, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+Lookup2D | dir=left flip=off
+   T2  = (?, -5)   x:unk y:high(2pins) adj=2  xbound=+45(hit 2/2)
+------------------------------------------------------------------------------------------
+Lookup2D | dir=right flip=off
+   T1  = (?, -5)   x:unk y:high(4pins) adj=4  xbound=-40(hit 4/4)
+------------------------------------------------------------------------------------------
+Lookup3D | dir=right flip=off
+   T1  = (?, -10)   x:unk y:med(1pin) adj=1  xbound=-40(hit 1/1)
+   T3  = (?, +10)   x:unk y:med(1pin) adj=1  xbound=-40(hit 1/1)
+------------------------------------------------------------------------------------------
+MagneticInterface | dir=down flip=off
+   T1  = (+10, ?)   x:med(2forced) y:unk adj=2  ybound=+30(hit 2/2)
+   T2  = (+20, ?)   x:med(2forced) y:unk adj=2  ybound=-15(hit 2/2)
+   T3  = (+0, ?)   x:med(2forced) y:unk adj=2  ybound=+30(hit 2/2)
+   T4  = (+0, ?)   x:med(2forced) y:unk adj=2  ybound=-30(hit 2/2)
+------------------------------------------------------------------------------------------
+MagneticInterface | dir=down flip=on
+   T1  = (+10, -15)   x:med(2forced) y:high(4pins) adj=7
+   T2  = (?, +15)   x:unk y:high(5pins) adj=7  xbound=+20(hit 4/6)
+   T3  = (+0, ?)   x:med(1pin) y:unk adj=5  ybound=-30(hit 2/5)
+   T4  = (+0, ?)   x:high(3pins) y:unk adj=6  ybound=+30(hit 4/6)
+------------------------------------------------------------------------------------------
+MagneticInterface | dir=up flip=off
+   T1  = (-10, -15)   x:med(2forced) y:high(6pins) adj=12
+   T2  = (-10, +15)   x:high(2pins) y:high(7pins) adj=13
+   T3  = (+0, ?)   x:med(13forced) y:unk adj=13  ybound=-25(hit 9/13)
+   T4  = (+0, ?)   x:med(1pin) y:unk adj=13  ybound=+25(hit 9/13)
+------------------------------------------------------------------------------------------
+MagneticInterface | dir=up flip=on
+   T1  = (?, +15)   x:unk y:high(2pins) adj=2  xbound=-20(hit 2/2)
+   T3  = (+0, ?)   x:med(2forced) y:unk adj=2  ybound=+30(hit 2/2)
+   T4  = (+0, ?)   x:med(2forced) y:unk adj=2  ybound=-30(hit 2/2)
+------------------------------------------------------------------------------------------
+MagneticPermeance | dir=up flip=off
+   T1  = (+0, ?)   x:high(2pins) y:unk adj=3  ybound=-25(hit 3/3)
+------------------------------------------------------------------------------------------
+MagneticResistance | dir=up flip=off
+   T2  = (+0, ?)   x:med(3forced) y:unk adj=3  ybound=+80(hit 3/3)
+------------------------------------------------------------------------------------------
+ManualSignalSwitch | dir=down flip=off
+   T2  = (+5, ?)   x:low(1forced) y:unk adj=1  ybound=-35(hit 1/1)
+   T3  = (-5, ?)   x:low(1forced) y:unk adj=1  ybound=-35(hit 1/1)
+------------------------------------------------------------------------------------------
+ManualSignalSwitch | dir=right flip=on
+   T2  = (?, -5)   x:unk y:med(1pin) adj=1  xbound=+50(hit 1/1)
+   T3  = (?, +5)   x:unk y:med(1pin) adj=1  xbound=+50(hit 1/1)
+------------------------------------------------------------------------------------------
+ManualSwitch | dir=down flip=off
+   T2  = (+0, ?)   x:high(3pins) y:unk adj=4  ybound=-40(hit 1/2)
+------------------------------------------------------------------------------------------
+Mass | dir=right flip=off
+   T2  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=+35(hit 1/1)
+------------------------------------------------------------------------------------------
+Mass | dir=up flip=on
+   T1  = (-35, +0)   x:med(4forced) y:med(2forced) adj=6
+------------------------------------------------------------------------------------------
+Math | dir=up flip=off
+   T1  = (?, +0)   x:unk y:high(3pins) adj=10  xbound=+25(hit 2/10)
+   T2  = (?, +0)   x:unk y:med(1pin) adj=3  xbound=-45(hit 1/2)
+   T3  = (-30, +5)   x:low(1forced) y:med(1pin) adj=2
+------------------------------------------------------------------------------------------
+Memory | dir=right flip=on
+   T1  = (?, +0)   x:unk y:high(3pins) adj=3  xbound=+35(hit 1/3)
+   T2  = (?, +0)   x:unk y:high(2pins) adj=3  xbound=-65(hit 1/1)
+------------------------------------------------------------------------------------------
+MinMax | dir=up flip=off
+   T1  = (?, +0)   x:unk y:high(19pins) adj=22  xbound=+25(hit 4/22)
+   T2  = (-30, -5)   x:med(8forced) y:high(12pins) adj=23  UNEXPLAINED=2
+        NOTE: y-pin conflict {-5.0: 12, -10.0: 2}
+   T3  = (-30, +5)   x:med(8forced) y:high(14pins) adj=25  UNEXPLAINED=2
+        NOTE: y-pin conflict {5.0: 14, 0.0: 2}
+   T4  = (?, +10)   x:unk y:high(2pins) adj=2  xbound=-50(hit 2/2)
+------------------------------------------------------------------------------------------
+MinMax | dir=up flip=on
+   T2  = (?, +5)   x:unk y:high(4pins) adj=4  xbound=-60(hit 4/4)
+   T3  = (?, -5)   x:unk y:high(4pins) adj=4  xbound=-60(hit 4/4)
+------------------------------------------------------------------------------------------
+ModelReference [Frame=[-20,-30;20,30]] | dir=up flip=off
+   T5  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-45(hit 1/1)
+------------------------------------------------------------------------------------------
+ModelReference [Frame=[-25,-25;25,25]] | dir=up flip=off
+   T1  = (?, -15)   x:unk y:med(1pin) adj=1  xbound=+35(hit 1/1)
+   T2  = (?, +15)   x:unk y:med(1pin) adj=1  xbound=+35(hit 1/1)
+------------------------------------------------------------------------------------------
+Monoflop | dir=right flip=on
+   T1  = (+40, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+Mosfet | dir=right flip=on
+   T1  = (-45, +0)   x:med(2forced) y:med(3forced) adj=5
+   T2  = (?, +0)   x:unk y:med(4forced) adj=4  xbound=+25(hit 1/4)
+        NOTE: x ambiguous [50.0, 40.0, 30.0, 25.0] (cov 1)
+   T3  = (+0, ?)   x:high(2pins) y:unk adj=5  ybound=-40(hit 3/5)
+------------------------------------------------------------------------------------------
+Mosfet | dir=up flip=off
+   T1  = (+0, ?)   x:med(1pin) y:unk adj=38  ybound=-20(hit 25/37)
+   T2  = (+0, ?)   x:high(3pins) y:unk adj=38  ybound=+20(hit 25/37)
+   T3  = (-35, +0)   x:med(3forced) y:high(3pins) adj=6
+------------------------------------------------------------------------------------------
+MosfetWithDiode | dir=left flip=off
+   T1  = (?, +0)   x:unk y:low(1forced) adj=1
+   T2  = (?, +0)   x:unk y:low(1forced) adj=1
+------------------------------------------------------------------------------------------
+MosfetWithDiode | dir=right flip=off
+   T1  = (+60, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T2  = (?, +0)   x:unk y:low(1forced) adj=1  xbound=-70(hit 1/1)
+------------------------------------------------------------------------------------------
+MosfetWithDiode | dir=right flip=on
+   T1  = (-40, ?)   x:med(7forced) y:unk adj=7  ybound=+0(hit 7/7)
+   T2  = (+40, +0)   x:med(5forced) y:med(2forced) adj=7
+   T3  = (+0, ?)   x:med(6forced) y:unk adj=6  ybound=-40(hit 4/4)
+------------------------------------------------------------------------------------------
+MosfetWithDiode | dir=up flip=off
+   T1  = (+0, ?)   x:high(11pins) y:unk adj=52  ybound=-25(hit 1/40)
+   T2  = (+0, ?)   x:high(11pins) y:unk adj=49  ybound=+30(hit 4/39)
+   T3  = (-35, +0)   x:med(7forced) y:high(11pins) adj=18
+------------------------------------------------------------------------------------------
+MutInductor | dir=left flip=off
+   T1  = (-35, ?)   x:low(1forced) y:unk adj=1  ybound=-10(hit 1/1)
+   T2  = (+35, ?)   x:low(1forced) y:unk adj=1  ybound=-10(hit 1/1)
+   T3  = (-20, ?)   x:med(1pin) y:unk adj=1  ybound=+40(hit 1/1)
+   T4  = (+20, ?)   x:med(1pin) y:unk adj=1  ybound=+40(hit 1/1)
+------------------------------------------------------------------------------------------
+MutInductor | dir=left flip=on
+   T2  = (?, -10)   x:unk y:med(1pin) adj=1  xbound=-25(hit 1/1)
+   T4  = (?, +10)   x:unk y:med(1pin) adj=1  xbound=-25(hit 1/1)
+------------------------------------------------------------------------------------------
+Offset [Frame=[-20,-10;20,10]] | dir=right flip=off
+   T2  = (?, +0)   x:unk y:med(1pin) adj=2  xbound=+30(hit 2/2)
+------------------------------------------------------------------------------------------
+Output | dir=left flip=off
+   T1  = (?, +0)   x:unk y:high(2pins) adj=2  xbound=+35(hit 2/2)
+------------------------------------------------------------------------------------------
+Output | dir=left flip=on
+   T1  = (?, +0)   x:unk y:high(16pins) adj=19  xbound=-35(hit 5/17)
+------------------------------------------------------------------------------------------
+Output | dir=right flip=off
+   T1  = (-30, +0)   x:med(3forced) y:high(33pins) adj=111
+------------------------------------------------------------------------------------------
+Output | dir=right flip=on
+   T1  = (+35, +0)   x:med(2forced) y:med(2forced) adj=4
+------------------------------------------------------------------------------------------
+PeriodicAverage | dir=down flip=on
+   T1  = (?, +0)   x:unk y:med(1pin) adj=2  xbound=-25(hit 1/1)
+------------------------------------------------------------------------------------------
+PeriodicAverage | dir=up flip=off
+   T1  = (?, +0)   x:unk y:high(6pins) adj=11  xbound=+25(hit 1/11)
+   T2  = (?, +0)   x:unk y:high(2pins) adj=5  xbound=-35(hit 1/3)
+------------------------------------------------------------------------------------------
+PeriodicImpulseAverage | dir=up flip=off
+   T1  = (?, +0)   x:unk y:high(2pins) adj=2  xbound=+35(hit 2/2)
+   T2  = (?, +0)   x:unk y:high(2pins) adj=2  xbound=-35(hit 2/2)
+------------------------------------------------------------------------------------------
+PiSectionLine | dir=up flip=off
+   T1  = (-40, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T2  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=+60(hit 1/1)
+   T3  = (+40, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+PiSectionLine | dir=up flip=on
+   T1  = (-40, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T2  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=-60(hit 1/1)
+   T3  = (+40, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+PlecsProbe | dir=left flip=on
+   T1  = (?, +0)   x:unk y:high(4pins) adj=5  xbound=+30(hit 3/5)
+------------------------------------------------------------------------------------------
+PlecsProbe | dir=right flip=off
+   T1  = (?, +0)   x:unk y:high(44pins) adj=58  xbound=+30(hit 6/52)
+------------------------------------------------------------------------------------------
+PlecsProbe | dir=right flip=on
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-30(hit 1/1)
+------------------------------------------------------------------------------------------
+Port | dir=down flip=off
+   T1  = (+0, ?)   x:med(37forced) y:unk adj=37  ybound=+35(hit 24/37)
+------------------------------------------------------------------------------------------
+Port | dir=down flip=on
+   T1  = (+0, ?)   x:med(39forced) y:unk adj=39  ybound=-35(hit 14/39)
+------------------------------------------------------------------------------------------
+Port | dir=left flip=off
+   T1  = (-25, +0)   x:med(3forced) y:low(1forced) adj=4
+------------------------------------------------------------------------------------------
+Port | dir=left flip=on
+   T1  = (?, +0)   x:unk y:high(3pins) adj=7  xbound=+20(hit 1/5)
+------------------------------------------------------------------------------------------
+Port | dir=right flip=off
+   T1  = (?, +0)   x:unk y:high(3pins) adj=62  xbound=+25(hit 1/17)
+------------------------------------------------------------------------------------------
+Port | dir=right flip=on
+   T1  = (?, +0)   x:unk y:high(10pins) adj=49  xbound=-25(hit 1/44)
+------------------------------------------------------------------------------------------
+Port | dir=up flip=off
+   T1  = (+0, ?)   x:med(27forced) y:unk adj=27  ybound=-25(hit 3/22)
+------------------------------------------------------------------------------------------
+Port | dir=up flip=on
+   T1  = (+0, ?)   x:med(32forced) y:unk adj=32  ybound=+25(hit 3/22)
+------------------------------------------------------------------------------------------
+PositionSensor | dir=right flip=off
+   T1  = (+0, ?)   x:high(2pins) y:unk adj=2  ybound=-25(hit 1/2)
+------------------------------------------------------------------------------------------
+Product [IconShape=1,Inputs=*] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+30(hit 1/1)
+   T2  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-35(hit 1/1)
+------------------------------------------------------------------------------------------
+Product [IconShape=1,Inputs=**] | dir=down flip=off
+   T2  = (?, +5)   x:unk y:high(2pins) adj=2
+------------------------------------------------------------------------------------------
+Product [IconShape=1,Inputs=**] | dir=up flip=off
+   T1  = (+25, +0)   x:med(8forced) y:low(1forced) adj=9
+   T2  = (?, -5)   x:unk y:high(3pins) adj=11  xbound=-45(hit 2/10)
+   T3  = (-30, +5)   x:med(8forced) y:high(7pins) adj=16
+------------------------------------------------------------------------------------------
+Product [IconShape=1,Inputs=**/] | dir=up flip=off
+   T2  = (?, -10)   x:unk y:med(1pin) adj=1  xbound=-40(hit 1/1)
+   T4  = (?, +10)   x:unk y:med(1pin) adj=1  xbound=-40(hit 1/1)
+------------------------------------------------------------------------------------------
+Product [IconShape=1,Inputs=*/] | dir=down flip=off
+   T1  = (?, +0)   x:unk y:high(4pins) adj=4  xbound=-25(hit 4/4)
+   T3  = (?, -5)   x:unk y:high(5pins) adj=5  xbound=+40(hit 1/5)
+------------------------------------------------------------------------------------------
+Product [IconShape=1,Inputs=*/] | dir=down flip=on
+   T1  = (-25, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T2  = (?, -5)   x:unk y:med(1pin) adj=1  xbound=+35(hit 1/1)
+   T3  = (?, +5)   x:unk y:high(3pins) adj=3  xbound=+35(hit 3/3)
+------------------------------------------------------------------------------------------
+Product [IconShape=1,Inputs=*/] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:high(2pins) adj=8  xbound=+25(hit 1/5)
+   T2  = (?, -5)   x:unk y:high(4pins) adj=4  xbound=-35(hit 3/4)
+   T3  = (-30, +5)   x:low(1forced) y:high(17pins) adj=20
+------------------------------------------------------------------------------------------
+Product [IconShape=1,Inputs=*/] | dir=up flip=on
+   T3  = (-30, -5)   x:low(1forced) y:high(2pins) adj=4
+------------------------------------------------------------------------------------------
+Product [IconShape=1,Inputs=/*] | dir=up flip=off
+   T1  = (+40, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T2  = (?, -5)   x:unk y:high(4pins) adj=8  xbound=-40(hit 1/8)
+   T3  = (?, +5)   x:unk y:med(1pin) adj=1  xbound=-50(hit 1/1)
+------------------------------------------------------------------------------------------
+Product [IconShape=1,Inputs=2] | dir=down flip=on
+   T2  = (?, -5)   x:unk y:high(5pins) adj=5  xbound=+35(hit 5/5)
+   T3  = (?, +5)   x:unk y:med(1pin) adj=5  xbound=+70(hit 4/4)
+------------------------------------------------------------------------------------------
+Product [IconShape=1,Inputs=2] | dir=left flip=off
+   T1  = (+0, ?)   x:med(2forced) y:unk adj=2  ybound=-20(hit 1/2)
+   T2  = (-5, ?)   x:low(1forced) y:unk adj=1  ybound=+40(hit 1/1)
+   T3  = (+5, ?)   x:med(2forced) y:unk adj=2
+------------------------------------------------------------------------------------------
+Product [IconShape=1,Inputs=2] | dir=left flip=on
+   T2  = (+5, ?)   x:low(1forced) y:unk adj=1  ybound=+40(hit 1/1)
+   T3  = (-5, ?)   x:low(1forced) y:unk adj=1  ybound=+40(hit 1/1)
+------------------------------------------------------------------------------------------
+Product [IconShape=1,Inputs=2] | dir=right flip=off
+   T1  = (+0, ?)   x:med(9forced) y:unk adj=9  ybound=+25(hit 3/9)
+   T2  = (+5, ?)   x:high(6pins) y:unk adj=9  ybound=-35(hit 3/9)
+   T3  = (-5, ?)   x:high(6pins) y:unk adj=9  ybound=-45(hit 9/9)
+------------------------------------------------------------------------------------------
+Product [IconShape=1,Inputs=2] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:high(8pins) adj=19  xbound=+25(hit 7/19)
+   T2  = (-30, -5)   x:med(2forced) y:high(38pins) adj=52
+   T3  = (-30, +5)   x:med(2forced) y:high(43pins) adj=53
+------------------------------------------------------------------------------------------
+Product [IconShape=1,Inputs=2] | dir=up flip=on
+   T1  = (+25, +0)   x:low(1forced) y:low(1forced) adj=2
+   T2  = (-30, +5)   x:med(1pin) y:med(1pin) adj=4
+   T3  = (?, -5)   x:unk y:high(4pins) adj=4  xbound=-40(hit 1/4)
+------------------------------------------------------------------------------------------
+Product [IconShape=1,Inputs=3] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:med(3forced) adj=3  xbound=+65(hit 3/3)
+   T2  = (?, -10)   x:unk y:high(5pins) adj=5  xbound=-40(hit 5/5)
+   T3  = (?, +0)   x:unk y:low(1forced) adj=1
+   T4  = (?, +10)   x:unk y:high(5pins) adj=5  xbound=-35(hit 3/5)
+------------------------------------------------------------------------------------------
+Product [IconShape=2,Inputs=**|] | dir=up flip=off
+   T1  = (+45, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T2  = (+0, -25)   x:low(1forced) y:med(1pin) adj=2
+   T3  = (-30, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+Product [IconShape=2,Inputs=|**] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:med(3forced) adj=3  xbound=+20(hit 1/3)
+        NOTE: x ambiguous [45.0, 30.0, 20.0] (cov 1)
+   T2  = (?, +0)   x:unk y:med(2forced) adj=2  xbound=-25(hit 1/2)
+        NOTE: x ambiguous [-25.0, -30.0] (cov 1)
+   T3  = (+0, +25)   x:med(1pin) y:med(1pin) adj=5
+------------------------------------------------------------------------------------------
+Product [Inputs=**] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:low(1forced) adj=1
+   T2  = (?, -5)   x:unk y:med(1pin) adj=2  xbound=-50(hit 2/2)
+   T3  = (-30, +5)   x:med(1pin) y:high(2pins) adj=4
+------------------------------------------------------------------------------------------
+Product [Inputs=*/] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=3  xbound=+25(hit 1/3)
+   T2  = (?, -5)   x:unk y:high(3pins) adj=4  xbound=-35(hit 1/2)
+   T3  = (?, +5)   x:unk y:high(6pins) adj=7  xbound=-35(hit 1/4)
+------------------------------------------------------------------------------------------
+PulseGenerator | dir=right flip=off
+   T1  = (?, +0)   x:unk y:high(3pins) adj=12  xbound=+25(hit 2/10)
+------------------------------------------------------------------------------------------
+Reference [Frame=[-10,-10;10,10]] | dir=left flip=on
+   T1  = (+0, ?)   x:med(2forced) y:unk adj=2  ybound=-25(hit 1/2)
+------------------------------------------------------------------------------------------
+Reference [Frame=[-10,-10;10,10]] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:high(2pins) adj=2  xbound=+30(hit 1/1)
+   T2  = (?, +0)   x:unk y:med(1pin) adj=2  xbound=-20(hit 1/1)
+------------------------------------------------------------------------------------------
+Reference [Frame=[-10,-8;10,8]] | dir=left flip=off
+   T2  = (+35, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+Reference [Frame=[-100,-70;100,70]] | dir=up flip=off
+   T4  = (?, ?)   x:unk y:unk adj=1  UNEXPLAINED=1
+   T6  = (?, ?)   x:unk y:unk adj=1  UNEXPLAINED=1
+------------------------------------------------------------------------------------------
+Reference [Frame=[-15,-15;15,15]] | dir=down flip=off
+   T1  = (?, +5)   x:unk y:high(3pins) adj=3  xbound=+35(hit 3/3)
+   T3  = (+35, ?)   x:low(1forced) y:unk adj=1  ybound=-5(hit 1/1)
+------------------------------------------------------------------------------------------
+Reference [Frame=[-15,-15;15,15]] | dir=down flip=on
+   T1  = (+30, -5)   x:med(2forced) y:high(2pins) adj=7  UNEXPLAINED=2
+   T2  = (?, +0)   x:unk y:high(2pins) adj=6  xbound=-35(hit 1/3)
+   T3  = (+30, +5)   x:high(2pins) y:high(2pins) adj=5
+------------------------------------------------------------------------------------------
+Reference [Frame=[-15,-15;15,15]] | dir=right flip=on
+   T1  = (+0, ?)   x:med(2forced) y:unk adj=2  ybound=-65(hit 2/2)
+   T2  = (+0, ?)   x:med(2forced) y:unk adj=2  ybound=+80(hit 2/2)
+------------------------------------------------------------------------------------------
+Reference [Frame=[-15,-15;15,15]] | dir=up flip=off
+   T1  = (-55, +0)   x:med(10forced) y:high(16pins) adj=57  UNEXPLAINED=18
+        NOTE: y-pin conflict {0.0: 16, -5.0: 12}
+   T2  = (-35, +0)   x:med(2forced) y:high(2pins) adj=32
+   T3  = (?, +5)   x:unk y:high(48pins) adj=64  xbound=-35(hit 19/60)
+------------------------------------------------------------------------------------------
+Reference [Frame=[-15,-15;15,15]] | dir=up flip=on
+   T1  = (?, +0)   x:unk y:med(1pin) adj=3  UNEXPLAINED=1  xbound=+30(hit 1/2)
+        NOTE: y-pin conflict {0.0: 1, 5.0: 1}
+   T2  = (?, +0)   x:unk y:med(2forced) adj=2
+   T3  = (?, -5)   x:unk y:med(1pin) adj=2  xbound=-40(hit 1/1)
+------------------------------------------------------------------------------------------
+Reference [Frame=[-15,-17;15,0]] | dir=right flip=on
+   T2  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=-45(hit 1/1)
+   T3  = (+45, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+Reference [Frame=[-15,-8;15,8]] | dir=left flip=off
+   T1  = (-35, +0)   x:med(2forced) y:med(2forced) adj=4
+   T2  = (+35, +0)   x:med(2forced) y:low(1forced) adj=3
+------------------------------------------------------------------------------------------
+Reference [Frame=[-15,-8;15,8]] | dir=left flip=on
+   T1  = (+35, ?)   x:med(4forced) y:unk adj=4  ybound=+0(hit 4/4)
+   T2  = (-35, ?)   x:med(4forced) y:unk adj=4  ybound=+0(hit 4/4)
+------------------------------------------------------------------------------------------
+Reference [Frame=[-20,-20;20,20]] | dir=down flip=on
+   T1  = (?, -10)   x:unk y:med(1pin) adj=2  xbound=+40(hit 1/1)
+   T2  = (?, +10)   x:unk y:med(2forced) adj=2  xbound=+55(hit 1/2)
+        NOTE: x ambiguous [60.0, 55.0] (cov 1)
+   T3  = (?, +0)   x:unk y:med(1pin) adj=2  xbound=-65(hit 1/1)
+   T4  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=+65(hit 1/1)
+------------------------------------------------------------------------------------------
+Reference [Frame=[-20,-20;20,20]] | dir=up flip=off
+   T1  = (-40, +0)   x:med(7forced) y:high(7pins) adj=29  UNEXPLAINED=9
+        NOTE: y-pin conflict {-10.0: 4, 10.0: 4, 0.0: 7}
+   T2  = (-60, -10)   x:med(5forced) y:high(7pins) adj=27  UNEXPLAINED=15
+        NOTE: y-pin conflict {-10.0: 7, 10.0: 5, 0.0: 2}
+   T3  = (?, -10)   x:unk y:high(4pins) adj=20  UNEXPLAINED=13  xbound=+35(hit 1/5)
+        NOTE: x ambiguous [60.0, 50.0, 30.0] (cov 10)
+   T4  = (+0, ?)   x:med(3forced) y:unk adj=3  ybound=+60(hit 1/3)
+------------------------------------------------------------------------------------------
+Reference [Frame=[-20,-20;20,20]] | dir=up flip=on
+   T1  = (-60, +0)   x:low(1forced) y:high(2pins) adj=5
+        NOTE: y-pin conflict {10.0: 1, 0.0: 2}
+   T2  = (?, +10)   x:unk y:high(3pins) adj=7  UNEXPLAINED=4  xbound=-45(hit 2/3)
+        NOTE: y-pin conflict {10.0: 3, 0.0: 2}
+        NOTE: x ambiguous [-35.0, -40.0] (cov 5)
+   T3  = (?, -10)   x:unk y:med(1pin) adj=3  xbound=-40(hit 1/1)
+------------------------------------------------------------------------------------------
+Reference [Frame=[-20,-50;20,50]] | dir=up flip=off
+   T2  = (+0, ?)   x:med(1pin) y:unk adj=3  ybound=-60(hit 1/3)
+   T3  = (+0, ?)   x:med(1pin) y:unk adj=3  ybound=+60(hit 1/3)
+   T4  = (+25, +0)   x:low(1forced) y:low(1forced) adj=2
+   T5  = (?, +30)   x:unk y:high(3pins) adj=3  xbound=-40(hit 3/3)
+------------------------------------------------------------------------------------------
+Reference [Frame=[-20,-60;20,60]] | dir=up flip=off
+   T1  = (?, -20)   x:unk y:high(6pins) adj=6  xbound=-40(hit 6/6)
+   T4  = (+60, ?)   x:med(6forced) y:unk adj=6  ybound=-40(hit 6/6)
+   T5  = (?, +20)   x:unk y:high(6pins) adj=6  xbound=-40(hit 6/6)
+   T6  = (+60, ?)   x:med(6forced) y:unk adj=6  ybound=+40(hit 6/6)
+------------------------------------------------------------------------------------------
+Reference [Frame=[-20,-65;20,65]] | dir=up flip=off
+   T1  = (?, -30)   x:unk y:high(3pins) adj=3  xbound=-60(hit 1/1)
+   T2  = (?, +0)   x:unk y:med(1pin) adj=2  xbound=+60(hit 1/1)
+   T3  = (?, -50)   x:unk y:med(3forced) adj=3  xbound=-75(hit 2/2)
+   T4  = (?, +30)   x:unk y:high(3pins) adj=3  xbound=-50(hit 1/1)
+   T5  = (?, +50)   x:unk y:med(3forced) adj=3  xbound=-75(hit 2/2)
+   T6  = (+0, ?)   x:high(3pins) y:unk adj=3  ybound=-80(hit 3/3)
+   T7  = (+0, ?)   x:high(2pins) y:unk adj=3  ybound=+80(hit 1/1)
+------------------------------------------------------------------------------------------
+Reference [Frame=[-25,-15;25,15]] | dir=up flip=off
+   T1  = (-30, -10)   x:med(1pin) y:high(2pins) adj=3
+   T2  = (?, +0)   x:unk y:high(2pins) adj=3  xbound=-55(hit 3/3)
+   T3  = (-30, +10)   x:med(1pin) y:high(2pins) adj=3
+   T4  = (-15, ?)   x:low(1forced) y:unk adj=1  ybound=+45(hit 1/1)
+   T5  = (?, -10)   x:unk y:high(2pins) adj=2
+   T6  = (?, +0)   x:unk y:high(2pins) adj=2
+   T7  = (?, +10)   x:unk y:high(2pins) adj=2
+------------------------------------------------------------------------------------------
+Reference [Frame=[-25,-18;25,45]] | dir=up flip=off
+   T3  = (?, +30)   x:unk y:med(1pin) adj=1  xbound=-50(hit 1/1)
+   T4  = (?, +30)   x:unk y:med(1pin) adj=1  xbound=+50(hit 1/1)
+   T5  = (?, +40)   x:unk y:low(1forced) adj=1  xbound=+75(hit 1/1)
+------------------------------------------------------------------------------------------
+Reference [Frame=[-25,-25;25,25]] | dir=down flip=on
+   T1  = (?, -10)   x:unk y:med(1pin) adj=1  xbound=+40(hit 1/1)
+   T2  = (+60, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T3  = (?, +10)   x:unk y:med(1pin) adj=2  xbound=+40(hit 1/2)
+   T4  = (+15, ?)   x:high(3pins) y:unk adj=6  ybound=-70(hit 1/1)
+   T5  = (+0, ?)   x:high(7pins) y:unk adj=7  ybound=-40(hit 1/7)
+   T6  = (+0, ?)   x:high(4pins) y:unk adj=7  ybound=+40(hit 1/6)
+------------------------------------------------------------------------------------------
+Reference [Frame=[-25,-25;25,25]] | dir=left flip=off
+   T1  = (?, -10)   x:unk y:med(4forced) adj=4  xbound=-65(hit 1/4)
+   T2  = (-60, +0)   x:med(3forced) y:low(1forced) adj=4
+   T3  = (-50, ?)   x:med(3forced) y:unk adj=3  ybound=+10(hit 3/3)
+   T4  = (+0, -55)   x:med(1pin) y:med(3forced) adj=4
+   T5  = (+0, ?)   x:med(1pin) y:unk adj=4  ybound=-40(hit 3/4)
+   T6  = (+0, ?)   x:med(3forced) y:unk adj=3  ybound=+40(hit 3/3)
+------------------------------------------------------------------------------------------
+Reference [Frame=[-25,-25;25,25]] | dir=left flip=on
+   T1  = (+50, ?)   x:med(3forced) y:unk adj=3  ybound=-10(hit 3/3)
+   T2  = (+60, ?)   x:med(3forced) y:unk adj=3  ybound=+0(hit 3/3)
+   T3  = (?, +10)   x:unk y:med(3forced) adj=3  xbound=+70(hit 3/3)
+   T4  = (+15, ?)   x:med(3forced) y:unk adj=3  ybound=-55(hit 3/3)
+   T5  = (+0, ?)   x:high(3pins) y:unk adj=3  ybound=-40(hit 3/3)
+   T6  = (+0, ?)   x:high(3pins) y:unk adj=3  ybound=+40(hit 3/3)
+------------------------------------------------------------------------------------------
+Reference [Frame=[-25,-25;25,25]] | dir=up flip=off
+   T4  = (-15, ?)   x:med(2forced) y:unk adj=2  ybound=-70(hit 2/2)
+   T5  = (+0, ?)   x:med(2forced) y:unk adj=2  ybound=-55(hit 2/2)
+   T6  = (+0, ?)   x:high(2pins) y:unk adj=2  ybound=+50(hit 2/2)
+------------------------------------------------------------------------------------------
+Reference [Frame=[-25,-25;25,35]] | dir=down flip=on
+   T1  = (?, -10)   x:unk y:low(1forced) adj=1  xbound=+80(hit 1/1)
+   T2  = (?, +0)   x:unk y:low(1forced) adj=1
+   T4  = (?, -10)   x:unk y:med(1pin) adj=1  xbound=-65(hit 1/1)
+   T5  = (?, +10)   x:unk y:med(1pin) adj=1  xbound=-65(hit 1/1)
+   T6  = (?, +30)   x:unk y:low(1forced) adj=1  xbound=-65(hit 1/1)
+------------------------------------------------------------------------------------------
+Reference [Frame=[-25,-25;25,35]] | dir=up flip=off
+   T3  = (+55, ?)   x:med(3forced) y:unk adj=3  ybound=+30(hit 3/3)
+   T4  = (+60, +30)   x:med(5forced) y:med(8forced) adj=13
+------------------------------------------------------------------------------------------
+Reference [Frame=[-25,-45;25,45]] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+35(hit 1/1)
+   T2  = (?, -15)   x:unk y:low(1forced) adj=1  xbound=+65(hit 1/1)
+   T3  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-35(hit 1/1)
+------------------------------------------------------------------------------------------
+Reference [Frame=[-30,-30;30,30]] | dir=up flip=off
+   T1  = (?, -20)   x:unk y:high(7pins) adj=7  xbound=-50(hit 1/6)
+   T2  = (?, +20)   x:unk y:high(8pins) adj=8  xbound=-50(hit 1/3)
+   T3  = (-45, +0)   x:low(1forced) y:med(1pin) adj=7
+   T4  = (+50, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+Reference [Frame=[-40,-20;40,20]] | dir=down flip=on
+   T1  = (?, +0)   x:unk y:high(3pins) adj=3  xbound=+60(hit 1/2)
+   T2  = (-45, -10)   x:low(1forced) y:med(1pin) adj=4
+------------------------------------------------------------------------------------------
+Reference [Frame=[-40,-20;40,20]] | dir=up flip=off
+   T1  = (-55, +0)   x:med(1pin) y:high(7pins) adj=10
+   T2  = (+60, -10)   x:med(3forced) y:med(5forced) adj=8
+   T5  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=-55(hit 1/1)
+------------------------------------------------------------------------------------------
+Reference [Frame=[-40,-25;40,25]] | dir=down flip=on
+   T2  = (?, +0)   x:unk y:low(1forced) adj=1  xbound=-75(hit 1/1)
+   T6  = (?, -15)   x:unk y:med(1pin) adj=1  xbound=+70(hit 1/1)
+------------------------------------------------------------------------------------------
+Reference [Frame=[-40,-25;40,25]] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:high(2pins) adj=3  xbound=-65(hit 1/1)
+   T2  = (?, +0)   x:unk y:med(1pin) adj=5  xbound=+60(hit 1/3)
+   T6  = (-55, -15)   x:high(3pins) y:high(6pins) adj=10
+   T7  = (-55, +10)   x:med(3forced) y:high(2pins) adj=5
+------------------------------------------------------------------------------------------
+Reference [Frame=[-40,-25;40,25]] | dir=up flip=on
+   T2  = (?, +0)   x:unk y:med(2forced) adj=2  xbound=+75(hit 1/2)
+------------------------------------------------------------------------------------------
+Reference [Frame=[-60,-60;60,60]] | dir=up flip=off
+   T1  = (?, -30)   x:unk y:med(3forced) adj=3
+   T2  = (?, -5)   x:unk y:high(5pins) adj=5  xbound=+70(hit 1/3)
+   T3  = (?, +5)   x:unk y:high(4pins) adj=6  xbound=+70(hit 4/6)
+   T4  = (?, -55)   x:unk y:med(6forced) adj=6
+   T6  = (?, +55)   x:unk y:med(6forced) adj=6
+   T7  = (?, -30)   x:unk y:high(3pins) adj=3  xbound=-5(hit 2/3)
+   T8  = (+5, +30)   x:high(2pins) y:med(1pin) adj=3
+------------------------------------------------------------------------------------------
+Reference [Frame=[-8,-15;8,15]] | dir=up flip=off
+   T1  = (+0, ?)   x:high(14pins) y:unk adj=15  ybound=-25(hit 9/14)
+   T2  = (+0, ?)   x:high(12pins) y:unk adj=12  ybound=+25(hit 9/10)
+------------------------------------------------------------------------------------------
+RelationalOperator | dir=right flip=off
+   T1  = (-30, -5)   x:low(1forced) y:high(20pins) adj=45
+   T2  = (-30, +5)   x:med(3forced) y:high(45pins) adj=75
+   T3  = (+20, +0)   x:med(14forced) y:high(17pins) adj=47
+------------------------------------------------------------------------------------------
+RelationalOperator | dir=right flip=on
+   T1  = (?, -5)   x:unk y:med(1pin) adj=1  xbound=+35(hit 1/1)
+   T3  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-25(hit 1/1)
+------------------------------------------------------------------------------------------
+Relay | dir=right flip=off
+   T1  = (?, +0)   x:unk y:high(3pins) adj=4  xbound=-35(hit 1/2)
+   T2  = (?, +0)   x:unk y:high(8pins) adj=14  xbound=+25(hit 6/14)
+------------------------------------------------------------------------------------------
+Relay | dir=right flip=on
+   T1  = (+30, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T2  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-25(hit 1/1)
+------------------------------------------------------------------------------------------
+Resistor | dir=down flip=off
+   T1  = (+0, ?)   x:high(13pins) y:unk adj=40  ybound=+25(hit 5/40)
+   T2  = (+0, ?)   x:high(10pins) y:unk adj=43  ybound=-25(hit 10/41)
+------------------------------------------------------------------------------------------
+Resistor | dir=down flip=on
+   T1  = (+0, ?)   x:high(4pins) y:unk adj=25  ybound=-25(hit 3/25)
+   T2  = (+0, ?)   x:med(21forced) y:unk adj=21  ybound=+25(hit 2/19)
+------------------------------------------------------------------------------------------
+Resistor | dir=left flip=off
+   T1  = (?, +0)   x:unk y:high(6pins) adj=23  xbound=-25(hit 4/22)
+   T2  = (?, +0)   x:unk y:high(9pins) adj=24  xbound=+25(hit 6/21)
+------------------------------------------------------------------------------------------
+Resistor | dir=left flip=on
+   T1  = (+20, +0)   x:med(3forced) y:high(8pins) adj=21
+   T2  = (-20, +0)   x:med(3forced) y:high(7pins) adj=16
+------------------------------------------------------------------------------------------
+Resistor | dir=right flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=7  xbound=+30(hit 3/6)
+   T2  = (-35, +0)   x:med(6forced) y:med(14forced) adj=20
+------------------------------------------------------------------------------------------
+Resistor | dir=right flip=on
+   T2  = (?, +0)   x:unk y:med(1pin) adj=3  xbound=+30(hit 1/3)
+------------------------------------------------------------------------------------------
+Resistor | dir=up flip=off
+   T1  = (+0, -20)   x:high(2pins) y:low(1forced) adj=38
+   T2  = (+0, +20)   x:high(7pins) y:low(1forced) adj=36
+------------------------------------------------------------------------------------------
+Resistor | dir=up flip=on
+   T1  = (+0, ?)   x:med(1pin) y:unk adj=7  ybound=+40(hit 1/5)
+   T2  = (+0, ?)   x:med(1pin) y:unk adj=8  ybound=-25(hit 1/6)
+------------------------------------------------------------------------------------------
+RotationalBacklash | dir=up flip=off
+   T1  = (-50, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T2  = (+45, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+RotationalClutch | dir=right flip=off
+   T1  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=-75(hit 1/1)
+   T3  = (?, +0)   x:unk y:med(1pin) adj=2  xbound=+70(hit 1/1)
+------------------------------------------------------------------------------------------
+RotationalDamper | dir=down flip=on
+   T1  = (?, +0)   x:unk y:high(11pins) adj=11  xbound=+25(hit 2/11)
+   T2  = (?, +0)   x:unk y:high(11pins) adj=11  xbound=-25(hit 2/11)
+------------------------------------------------------------------------------------------
+RotationalDamper | dir=right flip=off
+   T1  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=-40(hit 1/1)
+------------------------------------------------------------------------------------------
+RotationalDamper | dir=right flip=on
+   T1  = (+0, ?)   x:med(10forced) y:unk adj=10  ybound=-30(hit 1/10)
+------------------------------------------------------------------------------------------
+RotationalDamper | dir=up flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-50(hit 1/1)
+   T2  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+50(hit 1/1)
+------------------------------------------------------------------------------------------
+RotationalDamper | dir=up flip=on
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-35(hit 1/1)
+   T2  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+35(hit 1/1)
+------------------------------------------------------------------------------------------
+RotationalFriction | dir=right flip=off
+   T1  = (+0, ?)   x:med(4forced) y:unk adj=4  ybound=-35(hit 4/4)
+------------------------------------------------------------------------------------------
+RotationalPort | dir=right flip=off
+   T1  = (+40, ?)   x:med(4forced) y:unk adj=4  ybound=+0(hit 4/4)
+------------------------------------------------------------------------------------------
+RotationalPort | dir=right flip=on
+   T1  = (?, +0)   x:unk y:med(3forced) adj=3  xbound=-45(hit 1/3)
+        NOTE: x ambiguous [-45.0, -50.0, -55.0] (cov 1)
+------------------------------------------------------------------------------------------
+RotationalSpeedSensor | dir=down flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=3  xbound=+55(hit 1/3)
+   T2  = (+0, ?)   x:med(1pin) y:unk adj=3  ybound=+25(hit 1/3)
+------------------------------------------------------------------------------------------
+RotationalSpeedSensor | dir=down flip=on
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+80(hit 1/1)
+   T2  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=-30(hit 1/1)
+------------------------------------------------------------------------------------------
+RotationalSpeedSensor | dir=right flip=off
+   T1  = (+0, -20)   x:high(2pins) y:low(1forced) adj=15
+   T2  = (?, +0)   x:unk y:high(3pins) adj=4  xbound=+25(hit 1/4)
+------------------------------------------------------------------------------------------
+RotationalSpeedSensor | dir=right flip=on
+   T1  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=-30(hit 1/1)
+   T2  = (-25, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+RotationalSpeedSensor | dir=up flip=on
+   T2  = (+0, ?)   x:med(1pin) y:unk adj=1
+------------------------------------------------------------------------------------------
+RotationalSpring | dir=down flip=on
+   T1  = (?, +0)   x:unk y:high(11pins) adj=11  xbound=+25(hit 2/11)
+   T2  = (?, +0)   x:unk y:high(11pins) adj=11  xbound=-25(hit 2/11)
+------------------------------------------------------------------------------------------
+RotationalSpring | dir=up flip=off
+   T1  = (?, +0)   x:unk y:high(2pins) adj=2  xbound=-35(hit 1/2)
+   T2  = (?, +0)   x:unk y:high(2pins) adj=2  xbound=+35(hit 1/2)
+------------------------------------------------------------------------------------------
+Saturation | dir=left flip=on
+   T2  = (+30, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+Saturation | dir=right flip=off
+   T1  = (?, +0)   x:unk y:high(9pins) adj=23  xbound=-30(hit 1/22)
+   T2  = (+20, +0)   x:med(1pin) y:high(11pins) adj=38
+------------------------------------------------------------------------------------------
+Saturation | dir=right flip=on
+   T1  = (+40, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T2  = (-35, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+Scope [Nin=1] | dir=down flip=on
+   T1  = (+40, +0)   x:med(2forced) y:low(1forced) adj=3
+------------------------------------------------------------------------------------------
+Scope [Nin=1] | dir=up flip=off
+   T1  = (-30, +0)   x:med(2forced) y:high(16pins) adj=30
+------------------------------------------------------------------------------------------
+Scope [Nin=2] | dir=up flip=off
+   T1  = (-30, -5)   x:med(2forced) y:high(23pins) adj=33
+   T2  = (-30, +5)   x:med(5forced) y:high(28pins) adj=39
+------------------------------------------------------------------------------------------
+Scope [Nin=3] | dir=up flip=off
+   T1  = (-30, -10)   x:med(1pin) y:high(13pins) adj=22
+   T2  = (?, +0)   x:unk y:high(5pins) adj=12  xbound=-45(hit 1/4)
+   T3  = (-30, +10)   x:med(1pin) y:high(21pins) adj=24
+------------------------------------------------------------------------------------------
+Scope [Nin=4] | dir=up flip=off
+   T1  = (-30, -15)   x:med(3forced) y:high(9pins) adj=19
+   T2  = (?, -5)   x:unk y:high(10pins) adj=11  xbound=-35(hit 3/8)
+   T3  = (?, +5)   x:unk y:high(12pins) adj=13  xbound=-35(hit 2/11)
+   T4  = (-30, +15)   x:med(1pin) y:high(12pins) adj=16
+------------------------------------------------------------------------------------------
+Scope [Nin=5] | dir=up flip=off
+   T1  = (?, -20)   x:unk y:high(3pins) adj=3  xbound=-35(hit 2/3)
+   T2  = (?, -10)   x:unk y:med(1pin) adj=3  xbound=-55(hit 2/3)
+   T3  = (-45, ?)   x:med(2forced) y:unk adj=2  ybound=+0(hit 2/2)
+   T4  = (?, +10)   x:unk y:high(4pins) adj=4  xbound=-45(hit 3/4)
+   T5  = (?, +20)   x:unk y:high(4pins) adj=4  xbound=-35(hit 3/4)
+------------------------------------------------------------------------------------------
+Scope [Nin=6] | dir=up flip=off
+   T1  = (?, -25)   x:unk y:med(1pin) adj=1  xbound=-45(hit 1/1)
+   T5  = (?, +15)   x:unk y:med(1pin) adj=1  xbound=-45(hit 1/1)
+   T6  = (?, +25)   x:unk y:med(1pin) adj=1  xbound=-45(hit 1/1)
+------------------------------------------------------------------------------------------
+SignalDemux [Width=2] | dir=down flip=off
+   T2  = (+5, ?)   x:med(1pin) y:unk adj=1  ybound=-15(hit 1/1)
+   T3  = (-5, ?)   x:med(1pin) y:unk adj=1  ybound=-15(hit 1/1)
+------------------------------------------------------------------------------------------
+SignalDemux [Width=2] | dir=left flip=off
+   T2  = (?, +5)   x:unk y:high(8pins) adj=13  xbound=+10(hit 2/13)
+   T3  = (+35, -5)   x:med(6forced) y:med(7forced) adj=13
+------------------------------------------------------------------------------------------
+SignalDemux [Width=2] | dir=left flip=on
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+25(hit 1/1)
+------------------------------------------------------------------------------------------
+SignalDemux [Width=2] | dir=right flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=3  xbound=+25(hit 2/3)
+   T2  = (?, -5)   x:unk y:high(3pins) adj=3  xbound=-25(hit 3/3)
+   T3  = (?, +5)   x:unk y:high(5pins) adj=5  xbound=-10(hit 1/4)
+------------------------------------------------------------------------------------------
+SignalDemux [Width=2] | dir=right flip=on
+   T1  = (-20, +0)   x:med(2forced) y:high(6pins) adj=12
+   T2  = (?, -5)   x:unk y:high(27pins) adj=63  xbound=+10(hit 17/56)
+   T3  = (+5, +5)   x:med(1pin) y:high(37pins) adj=57
+------------------------------------------------------------------------------------------
+SignalDemux [Width=2] | dir=up flip=off
+   T1  = (+0, ?)   x:low(1forced) y:unk adj=1
+------------------------------------------------------------------------------------------
+SignalDemux [Width=3] | dir=left flip=off
+   T2  = (?, +10)   x:unk y:med(1pin) adj=2  xbound=+10(hit 1/2)
+   T3  = (?, +0)   x:unk y:med(1pin) adj=2
+   T4  = (?, -10)   x:unk y:med(1pin) adj=2
+------------------------------------------------------------------------------------------
+SignalDemux [Width=3] | dir=left flip=on
+   T2  = (-20, ?)   x:low(1forced) y:unk adj=1  ybound=+10(hit 1/1)
+   T3  = (?, +0)   x:unk y:low(1forced) adj=1
+   T4  = (?, -10)   x:unk y:low(1forced) adj=1
+------------------------------------------------------------------------------------------
+SignalDemux [Width=3] | dir=right flip=off
+   T1  = (+50, +0)   x:med(3forced) y:med(2forced) adj=5
+   T2  = (-55, -10)   x:med(5forced) y:med(3forced) adj=8
+   T3  = (?, +0)   x:unk y:med(1pin) adj=8  xbound=-30(hit 7/8)
+   T4  = (?, +10)   x:unk y:med(1pin) adj=8  xbound=-10(hit 7/8)
+------------------------------------------------------------------------------------------
+SignalDemux [Width=3] | dir=right flip=on
+   T1  = (-55, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T2  = (+5, -10)   x:med(1pin) y:high(5pins) adj=9
+   T3  = (?, +0)   x:unk y:high(2pins) adj=7  xbound=+15(hit 1/6)
+   T4  = (+5, +10)   x:med(1pin) y:high(7pins) adj=11
+------------------------------------------------------------------------------------------
+SignalDemux [Width=3] | dir=up flip=off
+   T2  = (-10, ?)   x:med(4forced) y:unk adj=4  ybound=+55(hit 2/4)
+   T3  = (+0, ?)   x:high(4pins) y:unk adj=4  ybound=+15(hit 2/4)
+   T4  = (+10, +5)   x:high(2pins) y:high(2pins) adj=4
+------------------------------------------------------------------------------------------
+SignalDemux [Width=3] | dir=up flip=on
+   T1  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=+30(hit 1/1)
+   T2  = (-10, ?)   x:med(1pin) y:unk adj=1  ybound=-50(hit 1/1)
+   T4  = (+10, ?)   x:med(1pin) y:unk adj=1  ybound=-50(hit 1/1)
+------------------------------------------------------------------------------------------
+SignalDemux [Width=4] | dir=right flip=on
+   T1  = (?, +0)   x:unk y:high(2pins) adj=2  xbound=-25(hit 1/2)
+   T2  = (?, -15)   x:unk y:high(2pins) adj=2  xbound=+10(hit 1/2)
+   T3  = (?, -5)   x:unk y:med(1pin) adj=2  xbound=+15(hit 1/1)
+   T4  = (?, +5)   x:unk y:high(2pins) adj=2  xbound=+15(hit 1/1)
+   T5  = (?, +15)   x:unk y:high(2pins) adj=2  xbound=+10(hit 1/2)
+------------------------------------------------------------------------------------------
+SignalDemux [Width=4] | dir=up flip=on
+   T1  = (+0, ?)   x:med(2forced) y:unk adj=2  ybound=+30(hit 1/1)
+   T2  = (-15, ?)   x:med(2forced) y:unk adj=2
+   T3  = (-5, ?)   x:med(2forced) y:unk adj=2  ybound=-65(hit 1/1)
+   T4  = (+5, ?)   x:med(2forced) y:unk adj=2
+   T5  = (+15, ?)   x:med(2forced) y:unk adj=2  ybound=-65(hit 1/1)
+------------------------------------------------------------------------------------------
+SignalDemux [Width=6] | dir=right flip=on
+   T2  = (?, -25)   x:unk y:high(4pins) adj=7  xbound=+20(hit 1/6)
+   T3  = (?, -15)   x:unk y:high(5pins) adj=7  xbound=+25(hit 1/2)
+   T4  = (?, -5)   x:unk y:high(3pins) adj=6
+   T5  = (?, +5)   x:unk y:high(5pins) adj=7  xbound=+15(hit 1/5)
+   T6  = (?, +15)   x:unk y:high(5pins) adj=7  xbound=+25(hit 1/3)
+   T7  = (?, +25)   x:unk y:high(5pins) adj=7  xbound=+15(hit 1/2)
+------------------------------------------------------------------------------------------
+SignalDemux [Width=[1 1 2 1 2]] | dir=right flip=on
+   T2  = (?, -20)   x:unk y:high(2pins) adj=2  xbound=+30(hit 2/2)
+   T4  = (?, +0)   x:unk y:high(2pins) adj=2  xbound=+30(hit 2/2)
+   T5  = (?, +10)   x:unk y:high(2pins) adj=2  xbound=+20(hit 2/2)
+   T6  = (?, +20)   x:unk y:high(2pins) adj=2  xbound=+10(hit 2/2)
+------------------------------------------------------------------------------------------
+SignalDemux [Width=[1 1 2]] | dir=right flip=on
+   T4  = (?, +10)   x:unk y:med(1pin) adj=1  xbound=+15(hit 1/1)
+------------------------------------------------------------------------------------------
+SignalDemux [Width=[2 1 2 1]] | dir=right flip=on
+   T2  = (?, -15)   x:unk y:med(1pin) adj=1  xbound=+10(hit 1/1)
+   T3  = (?, -5)   x:unk y:med(1pin) adj=1  xbound=+15(hit 1/1)
+   T5  = (?, +15)   x:unk y:med(1pin) adj=1  xbound=+15(hit 1/1)
+------------------------------------------------------------------------------------------
+SignalDemux [Width=[2 1]] | dir=right flip=on
+   T1  = (-40, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T3  = (?, +5)   x:unk y:med(1pin) adj=1  xbound=+10(hit 1/1)
+------------------------------------------------------------------------------------------
+SignalDemux [Width=[2 2 2]] | dir=right flip=off
+   T2  = (?, -10)   x:unk y:med(1pin) adj=1  xbound=-15(hit 1/1)
+   T4  = (?, +10)   x:unk y:med(1pin) adj=1  xbound=-15(hit 1/1)
+------------------------------------------------------------------------------------------
+SignalDemux [Width=[2 2 2]] | dir=right flip=on
+   T2  = (?, -10)   x:unk y:med(1pin) adj=1  xbound=+15(hit 1/1)
+   T3  = (?, +0)   x:unk y:med(1pin) adj=1
+   T4  = (?, +10)   x:unk y:med(1pin) adj=1
+------------------------------------------------------------------------------------------
+SignalDemux [Width=[3 1 3 2]] | dir=right flip=on
+   T2  = (?, -15)   x:unk y:high(2pins) adj=2  xbound=+35(hit 2/2)
+   T5  = (+25, ?)   x:med(2forced) y:unk adj=2  ybound=+15(hit 2/2)
+------------------------------------------------------------------------------------------
+SignalDemux [Width=[3 2 3]] | dir=right flip=on
+   T2  = (+40, ?)   x:med(2forced) y:unk adj=2  ybound=-10(hit 2/2)
+   T3  = (+30, ?)   x:med(2forced) y:unk adj=2  ybound=+0(hit 2/2)
+   T4  = (?, +10)   x:unk y:high(2pins) adj=2  xbound=+20(hit 2/2)
+------------------------------------------------------------------------------------------
+SignalDemux [Width=[3 3]] | dir=down flip=on
+   T3  = (-5, ?)   x:med(1pin) y:unk adj=1
+------------------------------------------------------------------------------------------
+SignalDemux [Width=[3 3]] | dir=right flip=on
+   T2  = (+10, ?)   x:low(1forced) y:unk adj=1  ybound=-5(hit 1/1)
+------------------------------------------------------------------------------------------
+SignalDemux [Width=[4 4]] | dir=down flip=on
+   T3  = (-5, ?)   x:med(1pin) y:unk adj=1
+------------------------------------------------------------------------------------------
+SignalDemux [Width=[5 5]] | dir=down flip=on
+   T3  = (-5, ?)   x:med(1pin) y:unk adj=1
+------------------------------------------------------------------------------------------
+SignalDemux [Width=[6 2 2]] | dir=right flip=on
+   T2  = (?, -10)   x:unk y:high(2pins) adj=2  xbound=+45(hit 2/2)
+   T4  = (+15, ?)   x:med(2forced) y:unk adj=2  ybound=+10(hit 2/2)
+------------------------------------------------------------------------------------------
+SignalDemux [Width=[num_sm num_sm num_sm num_sm]] | dir=up flip=on
+   T1  = (+0, ?)   x:med(3forced) y:unk adj=3  ybound=+75(hit 3/3)
+   T2  = (-15, ?)   x:med(3forced) y:unk adj=3
+   T4  = (+5, ?)   x:high(3pins) y:unk adj=3  ybound=-40(hit 3/3)
+   T5  = (+15, ?)   x:high(3pins) y:unk adj=3  ybound=-30(hit 3/3)
+------------------------------------------------------------------------------------------
+SignalDemux [Width=[num_sm num_sm]] | dir=right flip=off
+   T2  = (?, -5)   x:unk y:high(3pins) adj=3  xbound=-15(hit 3/3)
+   T3  = (?, +5)   x:unk y:high(3pins) adj=3  xbound=-15(hit 3/3)
+------------------------------------------------------------------------------------------
+SignalDemux [Width=[num_sm num_sm]] | dir=right flip=on
+   T2  = (?, -5)   x:unk y:high(6pins) adj=6  xbound=+10(hit 6/6)
+   T3  = (?, +5)   x:unk y:high(6pins) adj=6  xbound=+10(hit 6/6)
+------------------------------------------------------------------------------------------
+SignalDemux [Width=[phase phase]] | dir=down flip=on
+   T3  = (-5, ?)   x:med(1pin) y:unk adj=1
+------------------------------------------------------------------------------------------
+SignalMux [Width=2] | dir=down flip=off
+   T1  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=+20(hit 1/1)
+   T2  = (+5, ?)   x:low(1forced) y:unk adj=1  ybound=-25(hit 1/1)
+   T3  = (-5, ?)   x:low(1forced) y:unk adj=1  ybound=-25(hit 1/1)
+------------------------------------------------------------------------------------------
+SignalMux [Width=2] | dir=left flip=off
+   T1  = (?, +0)   x:unk y:high(3pins) adj=4  xbound=-15(hit 3/4)
+   T2  = (?, +5)   x:unk y:high(3pins) adj=4  xbound=+20(hit 1/4)
+   T3  = (?, -5)   x:unk y:high(3pins) adj=4  xbound=+20(hit 1/4)
+------------------------------------------------------------------------------------------
+SignalMux [Width=2] | dir=left flip=on
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+20(hit 1/1)
+   T2  = (?, +5)   x:unk y:high(2pins) adj=2  xbound=-20(hit 2/2)
+   T3  = (?, -5)   x:unk y:high(3pins) adj=3  xbound=-20(hit 1/3)
+------------------------------------------------------------------------------------------
+SignalMux [Width=2] | dir=right flip=off
+   T1  = (?, +0)   x:unk y:high(21pins) adj=35  xbound=+10(hit 1/34)
+   T2  = (-15, -5)   x:med(1pin) y:high(94pins) adj=123
+   T3  = (-15, +5)   x:high(4pins) y:high(74pins) adj=109
+------------------------------------------------------------------------------------------
+SignalMux [Width=2] | dir=right flip=on
+   T1  = (?, +0)   x:unk y:med(1pin) adj=4  xbound=-15(hit 1/4)
+   T2  = (+15, -5)   x:low(1forced) y:med(1pin) adj=5
+   T3  = (?, +5)   x:unk y:high(2pins) adj=5  xbound=+20(hit 3/4)
+------------------------------------------------------------------------------------------
+SignalMux [Width=3] | dir=left flip=on
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+55(hit 1/1)
+   T2  = (-20, ?)   x:low(1forced) y:unk adj=1  ybound=+10(hit 1/1)
+   T3  = (-35, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T4  = (-50, ?)   x:low(1forced) y:unk adj=1  ybound=-10(hit 1/1)
+------------------------------------------------------------------------------------------
+SignalMux [Width=3] | dir=right flip=off
+   T1  = (+20, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T2  = (-15, -10)   x:low(1forced) y:high(10pins) adj=15
+   T3  = (?, +0)   x:unk y:high(5pins) adj=5  xbound=-25(hit 2/3)
+   T4  = (-15, +10)   x:low(1forced) y:high(14pins) adj=16
+------------------------------------------------------------------------------------------
+SignalMux [Width=3] | dir=right flip=on
+   T1  = (-10, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T2  = (?, -10)   x:unk y:med(1pin) adj=1  xbound=+20(hit 1/1)
+   T4  = (?, +10)   x:unk y:med(1pin) adj=1  xbound=+20(hit 1/1)
+------------------------------------------------------------------------------------------
+SignalMux [Width=4] | dir=right flip=off
+   T2  = (-15, -15)   x:high(3pins) y:med(1pin) adj=4
+   T3  = (?, -5)   x:unk y:high(4pins) adj=4  xbound=-25(hit 3/4)
+   T4  = (?, +5)   x:unk y:med(1pin) adj=1  xbound=-30(hit 1/1)
+   T5  = (?, +15)   x:unk y:high(4pins) adj=4  xbound=-20(hit 1/4)
+------------------------------------------------------------------------------------------
+SignalMux [Width=6] | dir=right flip=off
+   T2  = (-15, -25)   x:low(1forced) y:med(1pin) adj=2
+   T3  = (?, -15)   x:unk y:high(2pins) adj=2  xbound=-20(hit 1/2)
+   T4  = (?, -5)   x:unk y:med(1pin) adj=1  xbound=-25(hit 1/1)
+   T5  = (?, +5)   x:unk y:high(2pins) adj=2  xbound=-25(hit 1/2)
+   T6  = (?, +15)   x:unk y:high(2pins) adj=2  xbound=-20(hit 1/2)
+   T7  = (-15, +25)   x:low(1forced) y:med(1pin) adj=2
+------------------------------------------------------------------------------------------
+SignalMux [Width=[1 1 1 3]] | dir=left flip=on
+   T2  = (?, +15)   x:unk y:med(5forced) adj=5
+   T3  = (?, +5)   x:unk y:med(5forced) adj=5
+   T4  = (?, -5)   x:unk y:med(5forced) adj=5
+   T5  = (?, -15)   x:unk y:high(5pins) adj=5  xbound=-20(hit 3/5)
+------------------------------------------------------------------------------------------
+SignalMux [Width=[1 1 1 6]] | dir=left flip=on
+   T1  = (+60, ?)   x:med(2forced) y:unk adj=2  ybound=+0(hit 2/2)
+   T2  = (?, +15)   x:unk y:med(2forced) adj=2
+   T3  = (?, +5)   x:unk y:med(2forced) adj=2
+   T4  = (?, -5)   x:unk y:med(2forced) adj=2
+   T5  = (?, -15)   x:unk y:high(2pins) adj=2  xbound=-20(hit 2/2)
+------------------------------------------------------------------------------------------
+SignalMux [Width=[1 2]] | dir=left flip=on
+   T2  = (-15, +5)   x:high(2pins) y:med(2forced) adj=4
+------------------------------------------------------------------------------------------
+SignalMux [Width=[1 2]] | dir=right flip=off
+   T2  = (-15, ?)   x:med(2forced) y:unk adj=2  ybound=-25(hit 2/2)
+   T3  = (-15, ?)   x:med(2forced) y:unk adj=2  ybound=+25(hit 2/2)
+------------------------------------------------------------------------------------------
+SignalMux [Width=[2 1 1]] | dir=right flip=off
+   T3  = (?, +0)   x:unk y:high(2pins) adj=2  xbound=-35(hit 2/2)
+   T4  = (?, +10)   x:unk y:high(2pins) adj=2  xbound=-25(hit 2/2)
+------------------------------------------------------------------------------------------
+SignalMux [Width=[2 1]] | dir=right flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+25(hit 1/1)
+   T2  = (-15, -5)   x:low(1forced) y:med(1pin) adj=2
+   T3  = (-15, +5)   x:low(1forced) y:med(1pin) adj=2
+------------------------------------------------------------------------------------------
+SignalMux [Width=[2 2 2]] | dir=right flip=off
+   T2  = (?, -10)   x:unk y:med(1pin) adj=1  xbound=-35(hit 1/1)
+   T4  = (?, +10)   x:unk y:med(1pin) adj=1  xbound=-35(hit 1/1)
+------------------------------------------------------------------------------------------
+SignalMux [Width=[2 2]] | dir=right flip=off
+   T1  = (+15, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T2  = (-15, -5)   x:med(3forced) y:high(8pins) adj=12
+   T3  = (-15, +5)   x:med(3forced) y:high(6pins) adj=12
+------------------------------------------------------------------------------------------
+SignalMux [Width=[2,1,2,2]] | dir=right flip=off
+   T2  = (?, -15)   x:unk y:high(8pins) adj=8  xbound=-35(hit 8/8)
+   T3  = (?, -5)   x:unk y:high(8pins) adj=8  xbound=-45(hit 8/8)
+   T4  = (?, +5)   x:unk y:high(8pins) adj=8  xbound=-45(hit 8/8)
+   T5  = (?, +15)   x:unk y:high(8pins) adj=8  xbound=-35(hit 8/8)
+------------------------------------------------------------------------------------------
+SignalMux [Width=[3 1 1]] | dir=right flip=off
+   T1  = (+20, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T3  = (?, +0)   x:unk y:high(3pins) adj=3  xbound=-25(hit 1/3)
+   T4  = (-15, +10)   x:low(1forced) y:high(2pins) adj=3
+------------------------------------------------------------------------------------------
+SignalMux [Width=[3 1]] | dir=down flip=off
+   T1  = (+0, ?)   x:med(3forced) y:unk adj=3  ybound=+10(hit 1/3)
+   T2  = (+5, ?)   x:med(3forced) y:unk adj=3  ybound=-45(hit 1/3)
+   T3  = (-5, ?)   x:med(2forced) y:unk adj=2  ybound=-25(hit 2/2)
+------------------------------------------------------------------------------------------
+SignalMux [Width=[3 1]] | dir=right flip=off
+   T1  = (+30, ?)   x:med(2forced) y:unk adj=2  ybound=+0(hit 2/2)
+   T2  = (?, -5)   x:unk y:high(2pins) adj=2  xbound=-40(hit 2/2)
+   T3  = (?, +5)   x:unk y:high(3pins) adj=3  xbound=-20(hit 1/3)
+------------------------------------------------------------------------------------------
+SignalMux [Width=[3 3]] | dir=right flip=off
+   T1  = (+15, ?)   x:med(3forced) y:unk adj=3  ybound=+0(hit 3/3)
+   T2  = (?, -5)   x:unk y:high(4pins) adj=10  xbound=-20(hit 1/9)
+   T3  = (?, +5)   x:unk y:high(5pins) adj=9  xbound=-20(hit 4/8)
+------------------------------------------------------------------------------------------
+SignalMux [Width=[4 4]] | dir=right flip=off
+   T2  = (?, -5)   x:unk y:med(1pin) adj=1  xbound=-25(hit 1/1)
+   T3  = (?, +5)   x:unk y:med(1pin) adj=1  xbound=-25(hit 1/1)
+------------------------------------------------------------------------------------------
+SignalMux [Width=[5 5]] | dir=right flip=off
+   T2  = (?, -5)   x:unk y:med(1pin) adj=1  xbound=-25(hit 1/1)
+   T3  = (?, +5)   x:unk y:med(1pin) adj=1  xbound=-25(hit 1/1)
+------------------------------------------------------------------------------------------
+SignalMux [Width=[6 1]] | dir=right flip=off
+   T2  = (?, -5)   x:unk y:med(1pin) adj=1  xbound=-20(hit 1/1)
+   T3  = (?, +5)   x:unk y:med(1pin) adj=1  xbound=-20(hit 1/1)
+------------------------------------------------------------------------------------------
+SignalMux [Width=[num_module num_module 1]] | dir=right flip=off
+   T2  = (?, -10)   x:unk y:high(6pins) adj=6  xbound=-25(hit 6/6)
+   T4  = (?, +10)   x:unk y:high(6pins) adj=6  xbound=-25(hit 6/6)
+------------------------------------------------------------------------------------------
+SignalMux [Width=[num_sm num_sm num_sm num_sm num_sm num_sm]] | dir=right flip=off
+   T1  = (+20, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+SignalMux [Width=[num_sm num_sm num_sm num_sm]] | dir=right flip=off
+   T2  = (?, -15)   x:unk y:high(3pins) adj=3  xbound=-80(hit 3/3)
+   T3  = (?, -5)   x:unk y:high(3pins) adj=3  xbound=-20(hit 3/3)
+   T4  = (?, +5)   x:unk y:high(3pins) adj=3  xbound=-20(hit 3/3)
+   T5  = (?, +15)   x:unk y:high(3pins) adj=3  xbound=-80(hit 3/3)
+------------------------------------------------------------------------------------------
+SignalMux [Width=[num_sm num_sm]] | dir=right flip=on
+   T2  = (?, -5)   x:unk y:high(6pins) adj=6  xbound=+20(hit 6/6)
+   T3  = (?, +5)   x:unk y:high(6pins) adj=6  xbound=+20(hit 6/6)
+------------------------------------------------------------------------------------------
+SignalMux [Width=[phase phase]] | dir=right flip=off
+   T2  = (?, -5)   x:unk y:med(1pin) adj=1  xbound=-20(hit 1/1)
+------------------------------------------------------------------------------------------
+SignalSelector | dir=left flip=on
+   T1  = (-35, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+SignalSelector | dir=right flip=off
+   T1  = (?, +0)   x:unk y:high(4pins) adj=10  xbound=-35(hit 4/9)
+   T2  = (?, +0)   x:unk y:high(9pins) adj=11  xbound=+25(hit 2/5)
+------------------------------------------------------------------------------------------
+SignalSelector | dir=right flip=on
+   T1  = (+30, +0)   x:low(1forced) y:med(1pin) adj=3
+   T2  = (?, +0)   x:unk y:high(3pins) adj=3  xbound=-35(hit 1/3)
+------------------------------------------------------------------------------------------
+SignalSwitch | dir=left flip=on
+   T1  = (?, +0)   x:unk y:high(5pins) adj=5  xbound=+35(hit 4/5)
+   T2  = (-30, +5)   x:med(1pin) y:high(4pins) adj=8
+   T3  = (-30, -5)   x:med(4forced) y:high(4pins) adj=8
+   T4  = (+0, ?)   x:high(2pins) y:unk adj=6  ybound=+35(hit 1/6)
+------------------------------------------------------------------------------------------
+SignalSwitch | dir=right flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=4  xbound=+25(hit 2/4)
+   T2  = (-30, -5)   x:med(1pin) y:high(16pins) adj=18
+   T3  = (-30, +5)   x:low(1forced) y:high(24pins) adj=25
+   T4  = (+0, -30)   x:high(3pins) y:med(1pin) adj=34
+------------------------------------------------------------------------------------------
+Signum | dir=right flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-35(hit 1/1)
+   T2  = (?, +0)   x:unk y:med(1pin) adj=1
+------------------------------------------------------------------------------------------
+Signum | dir=right flip=on
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+35(hit 1/1)
+------------------------------------------------------------------------------------------
+SineGenerator | dir=right flip=off
+   T1  = (?, +0)   x:unk y:high(5pins) adj=7  xbound=+40(hit 4/7)
+------------------------------------------------------------------------------------------
+SmallSignalPerturbation | dir=left flip=on
+   T1  = (+35, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+SmallSignalPerturbation | dir=right flip=on
+   T2  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+35(hit 1/1)
+------------------------------------------------------------------------------------------
+SmallSignalResponse | dir=right flip=off
+   T1  = (?, +0)   x:unk y:med(4forced) adj=5  UNEXPLAINED=1  xbound=-30(hit 1/2)
+        NOTE: x ambiguous [-30.0, -35.0] (cov 1)
+   T2  = (?, -5)   x:unk y:low(1forced) adj=1
+------------------------------------------------------------------------------------------
+Step | dir=left flip=on
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+40(hit 1/1)
+------------------------------------------------------------------------------------------
+Step | dir=right flip=off
+   T1  = (?, +0)   x:unk y:high(10pins) adj=26  xbound=+25(hit 6/26)
+------------------------------------------------------------------------------------------
+Step | dir=right flip=on
+   T1  = (?, +0)   x:unk y:med(5forced) adj=5  xbound=-30(hit 1/5)
+        NOTE: x ambiguous [-30.0, -35.0, -40.0, -45.0] (cov 1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-10,-10;10,10]] | dir=left flip=on
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+45(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-10,-10;10,10]] | dir=right flip=off
+   T1  = (+45, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-10,-20;10,20]] | dir=down flip=on
+   T1  = (+0, ?)   x:med(1pin) y:unk adj=1  ybound=-60(hit 1/1)
+   T2  = (+0, ?)   x:med(1pin) y:unk adj=1  ybound=+60(hit 1/1)
+   T3  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-25(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-10,-20;10,20]] | dir=up flip=off
+   T1  = (+0, ?)   x:med(1pin) y:unk adj=4  ybound=-30(hit 4/4)
+   T2  = (+0, ?)   x:high(2pins) y:unk adj=4  ybound=+30(hit 4/4)
+   T3  = (-25, +10)   x:low(1forced) y:med(1pin) adj=4
+   T4  = (-25, +0)   x:low(1forced) y:high(2pins) adj=3
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-120,-75;120,75]] | dir=up flip=off
+   T1  = (?, -60)   x:unk y:low(1forced) adj=1
+   T2  = (?, +60)   x:unk y:low(1forced) adj=1
+   T3  = (?, -60)   x:unk y:low(1forced) adj=1
+   T4  = (?, +60)   x:unk y:low(1forced) adj=1
+   T5  = (-5, ?)   x:low(1forced) y:unk adj=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-140,-60;140,60]] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:med(2forced) adj=2
+   T2  = (+70, ?)   x:med(1pin) y:unk adj=2
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-15,-10;15,10]] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=2  xbound=+30(hit 1/2)
+   T2  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-35(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-15,-15;15,15]] | dir=down flip=off
+   T1  = (+0, ?)   x:med(2forced) y:unk adj=2  ybound=+40(hit 2/2)
+   T2  = (?, +0)   x:unk y:high(3pins) adj=3  xbound=+35(hit 3/3)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-15,-15;15,15]] | dir=down flip=on
+   T1  = (+0, +0)   x:med(2forced) y:high(3pins) adj=5
+   T2  = (?, +0)   x:unk y:high(7pins) adj=8  xbound=+35(hit 3/5)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-15,-15;15,15]] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=4  UNEXPLAINED=2  xbound=-35(hit 1/1)
+        NOTE: y-pin conflict {0.0: 1, -5.0: 1}
+        NOTE: x ambiguous [-35.0, -45.0] (cov 3)
+   T2  = (-45, +0)   x:low(1forced) y:high(3pins) adj=5
+   T3  = (+25, +5)   x:low(1forced) y:high(2pins) adj=4  UNEXPLAINED=1
+        NOTE: y-pin conflict {5.0: 2, 0.0: 1}
+   T4  = (?, -5)   x:unk y:med(1pin) adj=1  xbound=-40(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-20,-10;20,10]] | dir=down flip=off
+   T2  = (?, +0)   x:unk y:med(1pin) adj=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-20,-10;20,10]] | dir=down flip=on
+   T1  = (-35, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-20,-10;20,10]] | dir=left flip=off
+   T1  = (-35, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T2  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+35(hit 1/1)
+   T3  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=+30(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-20,-10;20,10]] | dir=left flip=on
+   T1  = (+35, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T2  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-35(hit 1/1)
+   T3  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=+30(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-20,-10;20,10]] | dir=right flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+35(hit 1/1)
+   T2  = (-35, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T3  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=-30(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-20,-10;20,10]] | dir=right flip=on
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-35(hit 1/1)
+   T2  = (+35, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T3  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=-30(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-20,-10;20,10]] | dir=up flip=off
+   T1  = (+40, +0)   x:med(2forced) y:med(7forced) adj=9
+   T2  = (?, +0)   x:unk y:high(7pins) adj=8  xbound=-40(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-20,-15;20,15]] | dir=up flip=off
+   T1  = (+0, +10)   x:low(1forced) y:high(2pins) adj=3
+   T2  = (?, +0)   x:unk y:high(2pins) adj=2  xbound=-55(hit 2/2)
+   T3  = (+0, -10)   x:low(1forced) y:high(2pins) adj=3
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-20,-20;20,20]] | dir=down flip=on
+   T1  = (+0, +0)   x:med(4forced) y:med(1pin) adj=7
+   T2  = (+0, +10)   x:high(2pins) y:med(1pin) adj=16  UNEXPLAINED=4
+   T3  = (+0, -10)   x:high(2pins) y:low(1forced) adj=15
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-20,-20;20,20]] | dir=right flip=off
+   T2  = (+30, ?)   x:med(3forced) y:unk adj=3  ybound=+0(hit 3/3)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-20,-20;20,20]] | dir=right flip=on
+   T2  = (?, +0)   x:unk y:high(2pins) adj=3  xbound=-30(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-20,-20;20,20]] | dir=up flip=off
+   T1  = (+0, +0)   x:high(5pins) y:high(5pins) adj=40  UNEXPLAINED=3
+        NOTE: y-pin conflict {-10.0: 2, 0.0: 5}
+   T2  = (+0, +10)   x:high(2pins) y:high(2pins) adj=21  UNEXPLAINED=9
+        NOTE: y-pin conflict {10.0: 2, -10.0: 1, 0.0: 1}
+   T3  = (+0, -10)   x:high(8pins) y:high(3pins) adj=43  UNEXPLAINED=2
+        NOTE: y-pin conflict {-10.0: 3, 10.0: 1}
+   T4  = (+0, ?)   x:med(1pin) y:unk adj=1  ybound=+75(hit 1/1)
+   T5  = (-35, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-20,-20;20,20]] | dir=up flip=on
+   T2  = (?, -5)   x:unk y:low(1forced) adj=1
+   T3  = (+0, ?)   x:med(1pin) y:unk adj=1  ybound=+60(hit 1/1)
+   T4  = (?, +5)   x:unk y:low(1forced) adj=1
+   T5  = (-35, ?)   x:med(1pin) y:unk adj=1  ybound=+75(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-20,-30;20,30]] | dir=up flip=off
+   T5  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-45(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-25,-10;25,10]] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+35(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-25,-15;25,15]] | dir=left flip=on
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-55(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-25,-15;25,15]] | dir=right flip=off
+   T3  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-55(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-25,-15;25,15]] | dir=up flip=off
+   T3  = (+0, ?)   x:med(4forced) y:unk adj=4  ybound=-40(hit 4/4)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-25,-20;25,20]] | dir=down flip=off
+   T1  = (-40, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-25,-20;25,20]] | dir=down flip=on
+   T1  = (?, -10)   x:unk y:med(1pin) adj=2  UNEXPLAINED=1  xbound=+55(hit 1/1)
+        NOTE: y-pin conflict {-10.0: 1, 0.0: 1}
+   T2  = (?, +10)   x:unk y:med(1pin) adj=2  UNEXPLAINED=1  xbound=+50(hit 1/1)
+        NOTE: y-pin conflict {10.0: 1, -10.0: 1}
+   T3  = (-60, +10)   x:low(1forced) y:med(1pin) adj=2
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-25,-20;25,20]] | dir=up flip=off
+   T1  = (+35, +10)   x:med(2forced) y:high(3pins) adj=12  UNEXPLAINED=7
+        NOTE: y-pin conflict {10.0: 3, 5.0: 1, -10.0: 2}
+   T2  = (+40, +10)   x:med(8forced) y:high(5pins) adj=20  UNEXPLAINED=6
+        NOTE: y-pin conflict {5.0: 1, 0.0: 1, 10.0: 5}
+   T3  = (-40, -10)   x:med(8forced) y:high(2pins) adj=19  UNEXPLAINED=8
+        NOTE: y-pin conflict {-5.0: 1, -10.0: 2, 10.0: 1, 0.0: 2}
+   T4  = (+45, -5)   x:med(3forced) y:high(2pins) adj=10  UNEXPLAINED=3
+        NOTE: y-pin conflict {-5.0: 2, 10.0: 1, -10.0: 1}
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-25,-25;25,25]] | dir=down flip=on
+   T1  = (?, -10)   x:unk y:high(2pins) adj=2  xbound=+50(hit 1/2)
+   T2  = (?, +15)   x:unk y:med(1pin) adj=1  xbound=+55(hit 1/1)
+   T3  = (+15, +10)   x:med(4forced) y:med(1pin) adj=5
+   T4  = (+0, ?)   x:high(4pins) y:unk adj=7  UNEXPLAINED=3  ybound=-35(hit 1/4)
+   T5  = (+0, ?)   x:high(8pins) y:unk adj=8  ybound=+40(hit 1/8)
+   T6  = (+0, ?)   x:high(2pins) y:unk adj=4  ybound=+50(hit 1/4)
+   T7  = (-60, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-25,-25;25,25]] | dir=right flip=off
+   T3  = (-40, +10)   x:low(1forced) y:med(1pin) adj=2
+   T4  = (-40, -10)   x:low(1forced) y:med(1pin) adj=2
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-25,-25;25,25]] | dir=up flip=off
+   T1  = (?, -15)   x:unk y:high(2pins) adj=2  xbound=+35(hit 1/2)
+   T2  = (?, +15)   x:unk y:high(2pins) adj=2  xbound=+35(hit 1/2)
+   T4  = (+0, ?)   x:med(1pin) y:unk adj=1  ybound=-55(hit 1/1)
+   T5  = (+0, ?)   x:med(1pin) y:unk adj=1  ybound=+50(hit 1/1)
+   T6  = (-15, ?)   x:low(1forced) y:unk adj=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-25,-30;25,30]] | dir=up flip=off
+   T4  = (-15, ?)   x:low(1forced) y:unk adj=1  ybound=+45(hit 1/1)
+   T8  = (?, +5)   x:unk y:low(1forced) adj=1  xbound=+65(hit 1/1)
+   T9  = (?, +15)   x:unk y:low(1forced) adj=1  xbound=+75(hit 1/1)
+   T10 = (?, +25)   x:unk y:low(1forced) adj=1
+   T11 = (+15, ?)   x:low(1forced) y:unk adj=1  ybound=+45(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-25,-35;25,35]] | dir=up flip=on
+   T1  = (+40, ?)   x:med(2forced) y:unk adj=2  ybound=+0(hit 2/2)
+   T2  = (?, +15)   x:unk y:high(2pins) adj=2  xbound=-45(hit 2/2)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-30,-15;30,15]] | dir=left flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1
+   T2  = (?, +0)   x:unk y:low(1forced) adj=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-30,-15;30,15]] | dir=up flip=off
+   T1  = (+10, ?)   x:med(1pin) y:unk adj=1  ybound=-40(hit 1/1)
+   T3  = (+40, ?)   x:low(1forced) y:unk adj=1  ybound=+5(hit 1/1)
+   T4  = (-10, ?)   x:med(1pin) y:unk adj=1  ybound=-30(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-30,-15;30,15]] | dir=up flip=on
+   T2  = (-45, ?)   x:med(6forced) y:unk adj=6  ybound=+0(hit 6/6)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-30,-20;30,20]] | dir=down flip=off
+   T1  = (-40, ?)   x:med(6forced) y:unk adj=6  ybound=+0(hit 6/6)
+   T2  = (?, +10)   x:unk y:high(6pins) adj=6  xbound=+70(hit 6/6)
+   T3  = (?, +0)   x:unk y:high(6pins) adj=6  xbound=+60(hit 6/6)
+   T4  = (?, -10)   x:unk y:high(3pins) adj=3
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-30,-20;30,20]] | dir=left flip=off
+   T2  = (?, +10)   x:unk y:med(1pin) adj=1
+   T3  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-75(hit 1/1)
+   T4  = (?, -10)   x:unk y:med(1pin) adj=1  xbound=-60(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-30,-20;30,20]] | dir=up flip=off
+   T1  = (+0, -10)   x:high(2pins) y:med(1pin) adj=3
+   T2  = (-45, +10)   x:high(2pins) y:med(1pin) adj=5
+   T3  = (+0, +10)   x:med(3forced) y:med(1pin) adj=6  UNEXPLAINED=2
+   T4  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=-75(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-30,-20;30,20]] | dir=up flip=on
+   T1  = (+40, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T2  = (?, -10)   x:unk y:med(1pin) adj=1  xbound=-50(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-30,-30;30,30]] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:high(3pins) adj=14  UNEXPLAINED=8  xbound=+60(hit 6/6)
+        NOTE: y-pin conflict {-20.0: 2, 0.0: 3, 15.0: 1}
+        NOTE: x ambiguous [45.0, -10.0] (cov 9)
+   T2  = (+10, -20)   x:med(3forced) y:high(3pins) adj=14  UNEXPLAINED=5
+        NOTE: y-pin conflict {20.0: 2, -20.0: 3, -15.0: 1, -25.0: 1}
+   T3  = (-45, +20)   x:med(2forced) y:high(3pins) adj=12  UNEXPLAINED=4
+        NOTE: y-pin conflict {-20.0: 2, 20.0: 3, -10.0: 1, 10.0: 1}
+   T4  = (-50, +20)   x:med(6forced) y:high(2pins) adj=10  UNEXPLAINED=2
+        NOTE: y-pin conflict {20.0: 2, 5.0: 1, 0.0: 1}
+   T5  = (?, +20)   x:unk y:high(2pins) adj=10  UNEXPLAINED=2  xbound=+40(hit 1/8)
+        NOTE: x ambiguous [0.0, -5.0] (cov 9)
+   T6  = (?, -20)   x:unk y:high(4pins) adj=4  xbound=-45(hit 1/3)
+   T7  = (?, +20)   x:unk y:high(3pins) adj=5  UNEXPLAINED=2  xbound=-45(hit 1/2)
+        NOTE: x ambiguous [20.0, 0.0] (cov 4)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-30,-30;30,30]] | dir=up flip=on
+   T1  = (-45, ?)   x:med(1pin) y:unk adj=2  ybound=-20(hit 1/2)
+   T4  = (?, +0)   x:unk y:high(2pins) adj=2  xbound=-55(hit 2/2)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-30,-35;30,35]] | dir=up flip=off
+   T4  = (?, +25)   x:unk y:high(3pins) adj=3
+   T5  = (?, -25)   x:unk y:high(3pins) adj=3
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-30,-40;30,40]] | dir=up flip=off
+   T1  = (?, -30)   x:unk y:high(2pins) adj=4  UNEXPLAINED=2  xbound=-50(hit 1/2)
+        NOTE: y-pin conflict {-30.0: 2, -25.0: 1}
+   T2  = (-45, +30)   x:med(2forced) y:med(1pin) adj=4  UNEXPLAINED=1
+   T3  = (-45, +30)   x:low(1forced) y:high(2pins) adj=5  UNEXPLAINED=1
+   T4  = (+0, +15)   x:low(1forced) y:med(1pin) adj=3  UNEXPLAINED=1
+   T5  = (?, +0)   x:unk y:med(1pin) adj=4  UNEXPLAINED=3  xbound=-65(hit 1/1)
+        NOTE: y-pin conflict {0.0: 1, -30.0: 1, 5.0: 1}
+        NOTE: x ambiguous [55.0, 15.0, -50.0] (cov 2)
+   T6  = (?, -15)   x:unk y:high(2pins) adj=2  xbound=-60(hit 1/2)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-30,-60;30,60]] | dir=up flip=off
+   T6  = (+40, ?)   x:low(1forced) y:unk adj=1  ybound=+10(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-35,-10;35,10]] | dir=down flip=on
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-55(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-35,-10;35,10]] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:high(3pins) adj=3  xbound=+60(hit 1/1)
+   T2  = (-55, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-35,-15;35,15]] | dir=down flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+50(hit 1/1)
+   T2  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-50(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-35,-15;35,15]] | dir=up flip=off
+   T1  = (+40, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-35,-20;35,20]] | dir=down flip=off
+   T2  = (?, -10)   x:unk y:low(1forced) adj=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-35,-20;35,20]] | dir=down flip=on
+   T2  = (?, +10)   x:unk y:med(1pin) adj=1  xbound=+55(hit 1/1)
+   T3  = (+55, ?)   x:low(1forced) y:unk adj=1  ybound=-10(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-35,-20;35,20]] | dir=up flip=off
+   T1  = (+45, -10)   x:low(1forced) y:med(1pin) adj=2
+   T2  = (?, +10)   x:unk y:high(2pins) adj=6  UNEXPLAINED=2  xbound=-60(hit 4/4)
+        NOTE: y-pin conflict {10.0: 2, -10.0: 1}
+        NOTE: x ambiguous [55.0, -55.0] (cov 5)
+   T3  = (+55, +10)   x:med(4forced) y:high(2pins) adj=6
+        NOTE: y-pin conflict {10.0: 2, 0.0: 2}
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-35,-20;35,20]] | dir=up flip=on
+   T2  = (-55, ?)   x:low(1forced) y:unk adj=1  ybound=-10(hit 1/1)
+   T3  = (?, +10)   x:unk y:med(1pin) adj=1  xbound=-55(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-35,-25;35,25]] | dir=up flip=off
+   T1  = (?, -15)   x:unk y:high(8pins) adj=8  xbound=-60(hit 8/8)
+   T2  = (?, -5)   x:unk y:high(8pins) adj=8
+   T3  = (?, +5)   x:unk y:high(8pins) adj=10  UNEXPLAINED=2  xbound=-60(hit 7/8)
+   T4  = (-50, ?)   x:med(1pin) y:unk adj=1  ybound=+50(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-35,-30;35,30]] | dir=up flip=off
+   T1  = (+55, -20)   x:low(1forced) y:med(1pin) adj=7  UNEXPLAINED=5
+   T2  = (-55, -20)   x:low(1forced) y:high(4pins) adj=9  UNEXPLAINED=2
+        NOTE: y-pin conflict {20.0: 2, -20.0: 4}
+   T3  = (+60, +20)   x:low(1forced) y:high(2pins) adj=4  UNEXPLAINED=1
+        NOTE: y-pin conflict {20.0: 2, 0.0: 1}
+   T4  = (?, +20)   x:unk y:high(4pins) adj=7  UNEXPLAINED=3  xbound=-60(hit 4/4)
+        NOTE: y-pin conflict {0.0: 1, 20.0: 4}
+   T5  = (?, +0)   x:unk y:med(1pin) adj=1
+   T6  = (?, -20)   x:unk y:med(1pin) adj=1  xbound=-55(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-35,-40;35,40]] | dir=down flip=off
+   T1  = (?, +0)   x:unk y:high(4pins) adj=9  UNEXPLAINED=5  xbound=-50(hit 4/4)
+        NOTE: y-pin conflict {0.0: 4, -10.0: 2}
+        NOTE: x ambiguous [-50.0, -55.0] (cov 6)
+   T2  = (+55, -30)   x:med(2forced) y:high(3pins) adj=9  UNEXPLAINED=4
+   T3  = (?, +10)   x:unk y:high(3pins) adj=7  UNEXPLAINED=4  xbound=+75(hit 2/2)
+   T4  = (+55, ?)   x:low(1forced) y:unk adj=1  ybound=-30(hit 1/1)
+   T5  = (?, -10)   x:unk y:high(3pins) adj=6  UNEXPLAINED=3  xbound=+65(hit 2/2)
+   T6  = (?, -30)   x:unk y:med(3forced) adj=3  xbound=-75(hit 2/2)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-35,-40;35,40]] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1
+   T3  = (?, -20)   x:unk y:med(1pin) adj=2  UNEXPLAINED=1  xbound=-70(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-35,-40;35,40]] | dir=up flip=on
+   T1  = (+55, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T2  = (?, -10)   x:unk y:low(1forced) adj=1
+   T3  = (?, -30)   x:unk y:med(1pin) adj=1  xbound=-75(hit 1/1)
+   T5  = (-50, ?)   x:med(1pin) y:unk adj=1  ybound=-50(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-35,-45;35,45]] | dir=up flip=off
+   T2  = (?, -15)   x:unk y:med(1pin) adj=1  xbound=-55(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-35,-50;35,50]] | dir=up flip=off
+   T1  = (+45, +0)   x:low(1forced) y:high(6pins) adj=8
+   T2  = (-55, +40)   x:low(1forced) y:high(3pins) adj=8  UNEXPLAINED=4
+        NOTE: y-pin conflict {20.0: 1, 40.0: 3}
+   T3  = (?, -20)   x:unk y:high(4pins) adj=7  UNEXPLAINED=3
+   T5  = (?, +20)   x:unk y:high(3pins) adj=7  UNEXPLAINED=4  xbound=-65(hit 1/1)
+        NOTE: y-pin conflict {0.0: 1, 20.0: 3}
+   T6  = (?, +0)   x:unk y:high(3pins) adj=8  UNEXPLAINED=5  xbound=-75(hit 1/1)
+        NOTE: y-pin conflict {40.0: 1, 0.0: 3}
+   T8  = (+55, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-35,-55;35,55]] | dir=up flip=off
+   T2  = (?, +10)   x:unk y:med(1pin) adj=1
+   T5  = (?, +10)   x:unk y:med(1pin) adj=1
+   T6  = (?, -35)   x:unk y:med(1pin) adj=1
+   T7  = (?, +35)   x:unk y:med(1pin) adj=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-35,-60;35,60]] | dir=up flip=on
+   T1  = (+55, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T2  = (?, -10)   x:unk y:med(1pin) adj=1
+   T3  = (?, -50)   x:unk y:med(1pin) adj=1
+   T5  = (?, -30)   x:unk y:med(1pin) adj=1
+   T6  = (?, +30)   x:unk y:med(1pin) adj=1  xbound=-65(hit 1/1)
+   T7  = (?, +10)   x:unk y:low(1forced) adj=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-40,-10;40,10]] | dir=up flip=off
+   T2  = (?, +0)   x:unk y:med(1pin) adj=2  xbound=-70(hit 2/2)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-40,-10;40,10]] | dir=up flip=on
+   T2  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-70(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-40,-15;40,15]] | dir=down flip=on
+   T1  = (+55, ?)   x:med(4forced) y:unk adj=4  ybound=-10(hit 4/4)
+   T2  = (+55, ?)   x:med(4forced) y:unk adj=4  ybound=+10(hit 4/4)
+   T3  = (?, +5)   x:unk y:high(4pins) adj=4  xbound=-50(hit 4/4)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-40,-15;40,15]] | dir=up flip=off
+   T1  = (?, -5)   x:unk y:high(2pins) adj=3  UNEXPLAINED=1
+        NOTE: y-pin conflict {0.0: 1, -5.0: 2}
+   T2  = (?, -5)   x:unk y:low(1forced) adj=1
+   T3  = (?, +5)   x:unk y:med(1pin) adj=1  xbound=-75(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-40,-20;40,20]] | dir=down flip=on
+   T2  = (?, +10)   x:unk y:med(1pin) adj=1
+   T3  = (?, -10)   x:unk y:med(1pin) adj=1  xbound=-65(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-40,-20;40,20]] | dir=left flip=off
+   T3  = (?, +0)   x:unk y:med(4forced) adj=4
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-40,-20;40,20]] | dir=up flip=off
+   T1  = (?, -10)   x:unk y:high(3pins) adj=7  UNEXPLAINED=3  xbound=-65(hit 1/3)
+   T2  = (-55, +10)   x:high(2pins) y:high(8pins) adj=15  UNEXPLAINED=5
+        NOTE: y-pin conflict {0.0: 1, 10.0: 8, -10.0: 1}
+   T3  = (+50, -10)   x:med(2forced) y:med(1pin) adj=3
+        NOTE: y-pin conflict {-10.0: 1, 0.0: 1}
+   T4  = (?, +10)   x:unk y:med(1pin) adj=1  xbound=-65(hit 1/1)
+   T5  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=-40(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-40,-20;40,20]] | dir=up flip=on
+   T1  = (?, +10)   x:unk y:med(1pin) adj=1
+   T2  = (?, -10)   x:unk y:low(1forced) adj=1  xbound=+70(hit 1/1)
+   T3  = (?, -10)   x:unk y:med(1pin) adj=1
+   T4  = (?, +10)   x:unk y:med(1pin) adj=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-40,-25;40,25]] | dir=up flip=off
+   T1  = (+50, -5)   x:low(1forced) y:med(1pin) adj=2
+   T2  = (?, +0)   x:unk y:low(1forced) adj=1
+   T3  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=+50(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-40,-30;40,30]] | dir=down flip=on
+   T1  = (?, +10)   x:unk y:med(1pin) adj=1  xbound=-60(hit 1/1)
+   T2  = (?, -15)   x:unk y:med(1pin) adj=2  UNEXPLAINED=1  xbound=-70(hit 1/1)
+        NOTE: y-pin conflict {-15.0: 1, 10.0: 1}
+   T3  = (?, -10)   x:unk y:med(1pin) adj=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-40,-30;40,30]] | dir=up flip=off
+   T1  = (+50, -20)   x:med(3forced) y:high(4pins) adj=8  UNEXPLAINED=1
+        NOTE: y-pin conflict {-20.0: 4, -10.0: 1}
+   T2  = (?, -20)   x:unk y:high(3pins) adj=3  xbound=-60(hit 3/3)
+   T3  = (+60, +20)   x:low(1forced) y:high(4pins) adj=9
+        NOTE: y-pin conflict {20.0: 4, 10.0: 1}
+   T4  = (-55, +20)   x:high(2pins) y:med(1pin) adj=11  UNEXPLAINED=8
+   T5  = (?, +20)   x:unk y:high(4pins) adj=7  UNEXPLAINED=3  xbound=+50(hit 4/4)
+        NOTE: y-pin conflict {20.0: 4, -10.0: 3}
+   T6  = (+50, +10)   x:low(1forced) y:high(3pins) adj=4
+        NOTE: y-pin conflict {-20.0: 1, 10.0: 3}
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-40,-40;40,40]] | dir=up flip=off
+   T1  = (-60, -20)   x:low(1forced) y:med(1pin) adj=12  UNEXPLAINED=8
+        NOTE: y-pin conflict {-20.0: 1, 20.0: 1, -30.0: 1, 30.0: 1}
+   T2  = (-60, -20)   x:low(1forced) y:high(6pins) adj=11  UNEXPLAINED=4
+        NOTE: y-pin conflict {-20.0: 6, -30.0: 3}
+   T3  = (+55, +20)   x:low(1forced) y:high(4pins) adj=6  UNEXPLAINED=1
+        NOTE: y-pin conflict {20.0: 4, -5.0: 1}
+   T4  = (?, -10)   x:unk y:high(3pins) adj=8  UNEXPLAINED=3
+        NOTE: y-pin conflict {-10.0: 3, 20.0: 1, -15.0: 1}
+        NOTE: x ambiguous [55.0, -60.0] (cov 6)
+   T5  = (?, +30)   x:unk y:high(7pins) adj=10  UNEXPLAINED=3  xbound=+50(hit 1/4)
+        NOTE: y-pin conflict {30.0: 7, 20.0: 1, 10.0: 1}
+        NOTE: x ambiguous [-55.0, -60.0] (cov 8)
+   T6  = (?, +10)   x:unk y:med(1pin) adj=4  UNEXPLAINED=3  xbound=+60(hit 1/1)
+        NOTE: y-pin conflict {10.0: 1, -20.0: 1}
+   T7  = (?, +0)   x:unk y:high(3pins) adj=6  UNEXPLAINED=1
+        NOTE: y-pin conflict {0.0: 3, 5.0: 1}
+   T8  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=-60(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-40,-50;40,50]] | dir=down flip=on
+   T7  = (?, -35)   x:unk y:med(1pin) adj=1  xbound=-60(hit 1/1)
+   T8  = (?, +35)   x:unk y:med(1pin) adj=1  xbound=-60(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-40,-50;40,50]] | dir=up flip=off
+   T1  = (+60, +0)   x:low(1forced) y:low(1forced) adj=2
+   T2  = (?, +15)   x:unk y:med(1pin) adj=2  UNEXPLAINED=1
+   T4  = (?, -35)   x:unk y:low(1forced) adj=1
+   T5  = (?, +35)   x:unk y:med(1pin) adj=1  xbound=+75(hit 1/1)
+   T7  = (?, -30)   x:unk y:low(1forced) adj=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-40,-60;40,60]] | dir=up flip=off
+   T1  = (-55, -20)   x:med(1pin) y:med(2forced) adj=3
+   T2  = (?, +20)   x:unk y:med(2forced) adj=3  UNEXPLAINED=1
+   T6  = (?, +40)   x:unk y:med(2forced) adj=2
+   T8  = (?, +0)   x:unk y:med(2forced) adj=2  xbound=+70(hit 2/2)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-40,-80;40,80]] | dir=up flip=off
+   T1  = (?, -40)   x:unk y:low(1forced) adj=1
+   T2  = (?, -20)   x:unk y:low(1forced) adj=1
+   T3  = (+60, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T4  = (?, +60)   x:unk y:med(1pin) adj=1
+   T5  = (?, +40)   x:unk y:low(1forced) adj=1
+   T12 = (?, -60)   x:unk y:med(1pin) adj=1  xbound=+60(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-45,-20;45,20]] | dir=up flip=off
+   T1  = (?, -10)   x:unk y:low(1forced) adj=1  xbound=-75(hit 1/1)
+   T2  = (?, -10)   x:unk y:low(1forced) adj=1
+   T3  = (-60, +10)   x:med(2forced) y:high(3pins) adj=7  UNEXPLAINED=2
+        NOTE: y-pin conflict {0.0: 2, 10.0: 3}
+   T4  = (+55, +10)   x:low(1forced) y:high(5pins) adj=6
+        NOTE: y-pin conflict {10.0: 5, -10.0: 1}
+   T5  = (?, +10)   x:unk y:high(2pins) adj=2  xbound=-70(hit 2/2)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-45,-25;45,25]] | dir=up flip=off
+   T3  = (?, -5)   x:unk y:low(1forced) adj=1
+   T5  = (?, -15)   x:unk y:med(1pin) adj=1  xbound=+65(hit 1/1)
+   T6  = (?, +5)   x:unk y:med(1pin) adj=1  xbound=-75(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-45,-30;45,30]] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=4  UNEXPLAINED=3  xbound=-65(hit 1/1)
+        NOTE: y-pin conflict {0.0: 1, -15.0: 1, -20.0: 1}
+   T2  = (+60, +0)   x:low(1forced) y:med(1pin) adj=3  UNEXPLAINED=1
+   T3  = (?, +0)   x:unk y:med(1pin) adj=6  UNEXPLAINED=1  xbound=+70(hit 1/5)
+        NOTE: y-pin conflict {0.0: 1, 15.0: 1}
+   T4  = (?, +20)   x:unk y:high(6pins) adj=7  UNEXPLAINED=1  xbound=-65(hit 1/2)
+        NOTE: y-pin conflict {20.0: 6, 0.0: 1}
+   T5  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=+60(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-45,-35;45,35]] | dir=up flip=off
+   T1  = (?, +5)   x:unk y:med(1pin) adj=2  UNEXPLAINED=1  xbound=+55(hit 1/1)
+        NOTE: y-pin conflict {5.0: 1, 0.0: 1}
+   T2  = (+55, +20)   x:low(1forced) y:med(1pin) adj=2
+        NOTE: y-pin conflict {20.0: 1, 15.0: 1}
+   T3  = (+55, +5)   x:low(1forced) y:med(1pin) adj=2
+        NOTE: y-pin conflict {5.0: 1, -15.0: 1}
+   T4  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=-55(hit 1/1)
+   T5  = (?, -25)   x:unk y:med(1pin) adj=1  xbound=-65(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-45,-35;45,35]] | dir=up flip=on
+   T1  = (?, +20)   x:unk y:low(1forced) adj=1
+   T3  = (?, +10)   x:unk y:low(1forced) adj=1
+   T4  = (?, +5)   x:unk y:low(1forced) adj=1  xbound=+65(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-45,-65;45,65]] | dir=up flip=off
+   T1  = (?, -40)   x:unk y:med(1pin) adj=1
+   T2  = (?, -55)   x:unk y:med(1pin) adj=1
+   T3  = (?, -25)   x:unk y:med(1pin) adj=1
+   T4  = (?, -20)   x:unk y:med(1pin) adj=1
+   T5  = (?, -10)   x:unk y:med(1pin) adj=1
+   T6  = (?, +20)   x:unk y:med(1pin) adj=1  xbound=-65(hit 1/1)
+   T7  = (?, +40)   x:unk y:med(1pin) adj=1  xbound=+70(hit 1/1)
+   T8  = (+60, ?)   x:low(1forced) y:unk adj=1  ybound=+55(hit 1/1)
+   T9  = (?, +25)   x:unk y:med(1pin) adj=1  xbound=+80(hit 1/1)
+   T10 = (?, +5)   x:unk y:med(1pin) adj=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-5,-10;5,10]] | dir=right flip=off
+   T1  = (+0, ?)   x:low(1forced) y:unk adj=1
+   T2  = (+0, ?)   x:low(1forced) y:unk adj=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-50,-10;50,10]] | dir=up flip=on
+   T2  = (?, +0)   x:unk y:high(4pins) adj=4
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-50,-15;50,15]] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1
+   T2  = (?, -5)   x:unk y:med(1pin) adj=1  xbound=-70(hit 1/1)
+   T4  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=-35(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-50,-20;50,20]] | dir=down flip=off
+   T2  = (?, -5)   x:unk y:med(1pin) adj=1  xbound=-80(hit 1/1)
+   T3  = (?, +10)   x:unk y:med(1pin) adj=1  xbound=-70(hit 1/1)
+   T4  = (?, +10)   x:unk y:med(1pin) adj=1  xbound=+70(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-50,-20;50,20]] | dir=up flip=off
+   T1  = (?, -10)   x:unk y:high(2pins) adj=4  UNEXPLAINED=2
+        NOTE: y-pin conflict {-10.0: 2, 10.0: 2}
+   T2  = (?, -10)   x:unk y:med(3forced) adj=3
+   T3  = (?, +10)   x:unk y:high(3pins) adj=6  UNEXPLAINED=3  xbound=-70(hit 1/1)
+        NOTE: y-pin conflict {0.0: 1, 10.0: 3, -10.0: 1}
+   T4  = (?, +10)   x:unk y:med(1pin) adj=4  UNEXPLAINED=2  xbound=+65(hit 1/2)
+   T5  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=-55(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-50,-30;50,30]] | dir=up flip=on
+   T3  = (?, -15)   x:unk y:low(1forced) adj=1
+   T4  = (?, +15)   x:unk y:med(1pin) adj=1  xbound=-80(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-50,-35;50,35]] | dir=up flip=off
+   T1  = (+60, +20)   x:low(1forced) y:med(1pin) adj=3  UNEXPLAINED=1
+        NOTE: y-pin conflict {20.0: 1, -15.0: 1}
+   T2  = (?, +0)   x:unk y:high(2pins) adj=3  UNEXPLAINED=1  xbound=+70(hit 1/1)
+        NOTE: y-pin conflict {0.0: 2, 10.0: 1}
+   T3  = (?, -10)   x:unk y:med(1pin) adj=2  UNEXPLAINED=1
+   T4  = (?, -10)   x:unk y:med(1pin) adj=1  xbound=-80(hit 1/1)
+   T5  = (?, -20)   x:unk y:med(1pin) adj=2  UNEXPLAINED=1  xbound=-75(hit 1/1)
+   T6  = (?, -25)   x:unk y:high(2pins) adj=2  xbound=+70(hit 1/1)
+   T7  = (?, -25)   x:unk y:med(1pin) adj=2  UNEXPLAINED=1  xbound=-70(hit 1/1)
+        NOTE: y-pin conflict {-25.0: 1, -15.0: 1}
+   T9  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=-60(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-50,-45;50,45]] | dir=down flip=on
+   T3  = (+40, ?)   x:low(1forced) y:unk adj=1  ybound=-75(hit 1/1)
+   T4  = (+0, ?)   x:med(1pin) y:unk adj=1  ybound=-60(hit 1/1)
+   T5  = (+0, ?)   x:med(1pin) y:unk adj=1  ybound=+60(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-50,-45;50,45]] | dir=right flip=off
+   T1  = (?, +30)   x:unk y:med(1pin) adj=1  xbound=-70(hit 1/1)
+   T2  = (+55, ?)   x:low(1forced) y:unk adj=1  ybound=-40(hit 1/1)
+   T4  = (+55, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T5  = (?, -35)   x:unk y:med(1pin) adj=1  xbound=-70(hit 1/1)
+   T6  = (+60, ?)   x:low(1forced) y:unk adj=1  ybound=+25(hit 1/1)
+   T7  = (+60, ?)   x:low(1forced) y:unk adj=1  ybound=+35(hit 1/1)
+   T8  = (?, -10)   x:unk y:med(1pin) adj=1  xbound=-75(hit 1/1)
+   T9  = (?, +5)   x:unk y:med(1pin) adj=1  xbound=-75(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-50,-45;50,45]] | dir=up flip=off
+   T2  = (+30, ?)   x:low(1forced) y:unk adj=1  ybound=+60(hit 1/1)
+   T4  = (?, +20)   x:unk y:low(1forced) adj=1  xbound=-70(hit 1/1)
+   T5  = (?, -25)   x:unk y:low(1forced) adj=1
+   T6  = (-30, ?)   x:low(1forced) y:unk adj=1  ybound=+60(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-50,-60;50,60]] | dir=up flip=off
+   T6  = (?, +30)   x:unk y:med(1pin) adj=1
+   T7  = (?, +45)   x:unk y:med(1pin) adj=1
+   T8  = (?, -45)   x:unk y:med(1pin) adj=1  xbound=-70(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-55,-20;55,20]] | dir=left flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1
+   T2  = (?, +5)   x:unk y:med(1pin) adj=1
+   T3  = (?, -10)   x:unk y:med(1pin) adj=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-55,-20;55,20]] | dir=up flip=off
+   T3  = (?, +10)   x:unk y:med(1pin) adj=1  xbound=-75(hit 1/1)
+   T4  = (?, -5)   x:unk y:med(1pin) adj=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-55,-30;55,30]] | dir=down flip=on
+   T1  = (?, +10)   x:unk y:med(1pin) adj=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-60,-25;60,25]] | dir=up flip=off
+   T1  = (?, -10)   x:unk y:med(1pin) adj=1
+   T2  = (?, +10)   x:unk y:low(1forced) adj=1
+   T3  = (?, -10)   x:unk y:med(1pin) adj=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-60,-30;60,30]] | dir=up flip=off
+   T1  = (?, +20)   x:unk y:med(1pin) adj=2
+   T2  = (?, -20)   x:unk y:low(1forced) adj=1
+   T3  = (?, +20)   x:unk y:med(1pin) adj=2
+   T5  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=+55(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-60,-45;60,45]] | dir=up flip=off
+   T8  = (-20, ?)   x:low(1forced) y:unk adj=1  ybound=-65(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-60,-60;60,60]] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:low(1forced) adj=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-65,-25;65,25]] | dir=left flip=off
+   T2  = (?, +15)   x:unk y:med(1pin) adj=1
+   T4  = (?, -15)   x:unk y:med(1pin) adj=1
+   T5  = (+10, ?)   x:low(1forced) y:unk adj=1  ybound=-55(hit 1/1)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-70,-45;70,45]] | dir=up flip=off
+   T1  = (?, ?)   x:unk y:unk adj=1  UNEXPLAINED=1
+   T2  = (?, -20)   x:unk y:med(1pin) adj=1
+   T5  = (?, +30)   x:unk y:low(1forced) adj=1
+   T6  = (?, -30)   x:unk y:low(1forced) adj=1  xbound=+80(hit 1/1)
+   T8  = (?, +60)   x:unk y:low(1forced) adj=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-80,-35;80,35]] | dir=up flip=off
+   T1  = (?, -10)   x:unk y:med(1pin) adj=1
+   T2  = (?, -10)   x:unk y:med(1pin) adj=1
+   T3  = (?, +10)   x:unk y:low(1forced) adj=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-85,-50;85,50]] | dir=up flip=off
+   T3  = (?, -30)   x:unk y:med(2forced) adj=2
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-85,-50;85,50]] | dir=up flip=on
+   T3  = (?, +30)   x:unk y:med(2forced) adj=2
+------------------------------------------------------------------------------------------
+Sum [IconShape=1,Inputs=++] | dir=right flip=off
+   T1  = (+25, ?)   x:low(1forced) y:unk adj=1  ybound=+20(hit 1/1)
+   T2  = (+5, ?)   x:low(1forced) y:unk adj=1  ybound=-55(hit 1/1)
+   T3  = (-5, ?)   x:low(1forced) y:unk adj=1  ybound=-70(hit 1/1)
+------------------------------------------------------------------------------------------
+Sum [IconShape=1,Inputs=++] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:high(2pins) adj=4  xbound=+25(hit 3/4)
+   T2  = (-30, -5)   x:med(7forced) y:high(5pins) adj=12
+   T3  = (-30, +5)   x:med(1pin) y:high(3pins) adj=11
+------------------------------------------------------------------------------------------
+Sum [IconShape=1,Inputs=+++] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+25(hit 1/1)
+   T2  = (?, -10)   x:unk y:high(2pins) adj=2  xbound=-35(hit 1/2)
+   T4  = (?, +10)   x:unk y:high(2pins) adj=2  xbound=-35(hit 1/2)
+------------------------------------------------------------------------------------------
+Sum [IconShape=1,Inputs=++-] | dir=up flip=off
+   T2  = (-30, ?)   x:med(2forced) y:unk adj=2  ybound=-70(hit 2/2)
+   T4  = (-30, ?)   x:med(2forced) y:unk adj=2
+------------------------------------------------------------------------------------------
+Sum [IconShape=1,Inputs=+-] | dir=down flip=on
+   T1  = (?, +0)   x:unk y:high(4pins) adj=4  xbound=-25(hit 4/4)
+   T2  = (+30, -5)   x:med(2forced) y:high(2pins) adj=4
+------------------------------------------------------------------------------------------
+Sum [IconShape=1,Inputs=+-] | dir=left flip=off
+   T1  = (+25, ?)   x:low(1forced) y:unk adj=1  ybound=-20(hit 1/1)
+   T2  = (-5, ?)   x:low(1forced) y:unk adj=1  ybound=+30(hit 1/1)
+   T3  = (+5, ?)   x:low(1forced) y:unk adj=1  ybound=+45(hit 1/1)
+------------------------------------------------------------------------------------------
+Sum [IconShape=1,Inputs=+-] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:high(3pins) adj=4  xbound=+25(hit 1/3)
+   T2  = (-30, -5)   x:low(1forced) y:high(17pins) adj=22
+   T3  = (-30, +5)   x:low(1forced) y:high(21pins) adj=25
+------------------------------------------------------------------------------------------
+Sum [IconShape=1,Inputs=+-] | dir=up flip=on
+   T1  = (?, +0)   x:unk y:med(1pin) adj=5  xbound=+30(hit 4/5)
+   T2  = (-30, +5)   x:med(1pin) y:high(5pins) adj=6
+   T3  = (?, -5)   x:unk y:high(5pins) adj=6  xbound=-35(hit 1/6)
+------------------------------------------------------------------------------------------
+Sum [IconShape=1,Inputs=+--+] | dir=up flip=off
+   T2  = (?, -15)   x:unk y:med(1pin) adj=1  xbound=-45(hit 1/1)
+   T4  = (?, +5)   x:unk y:med(1pin) adj=1  xbound=-45(hit 1/1)
+   T5  = (?, +15)   x:unk y:med(1pin) adj=1  xbound=-35(hit 1/1)
+------------------------------------------------------------------------------------------
+Sum [IconShape=1,Inputs=-+] | dir=down flip=on
+   T2  = (?, -5)   x:unk y:med(1pin) adj=1  xbound=+40(hit 1/1)
+   T3  = (?, +5)   x:unk y:med(1pin) adj=1  xbound=+40(hit 1/1)
+------------------------------------------------------------------------------------------
+Sum [IconShape=1,Inputs=-+] | dir=up flip=off
+   T2  = (-30, -5)   x:low(1forced) y:high(9pins) adj=10
+   T3  = (-30, +5)   x:med(2forced) y:high(7pins) adj=11
+------------------------------------------------------------------------------------------
+Sum [IconShape=1,Inputs=|++] | dir=down flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-45(hit 1/1)
+   T2  = (?, +5)   x:unk y:med(1pin) adj=1
+   T3  = (?, -5)   x:unk y:med(1pin) adj=1  xbound=+45(hit 1/1)
+------------------------------------------------------------------------------------------
+Sum [IconShape=1,Inputs=|++] | dir=up flip=off
+   T2  = (?, -5)   x:unk y:high(5pins) adj=5  xbound=-35(hit 1/5)
+   T3  = (?, +5)   x:unk y:high(6pins) adj=6  xbound=-35(hit 2/6)
+------------------------------------------------------------------------------------------
+Sum [IconShape=1,Inputs=|+-] | dir=up flip=off
+   T1  = (+30, ?)   x:med(2forced) y:unk adj=2  ybound=+0(hit 2/2)
+   T2  = (-30, ?)   x:low(1forced) y:unk adj=1  ybound=-55(hit 1/1)
+   T3  = (?, +5)   x:unk y:high(7pins) adj=7  xbound=-35(hit 6/7)
+------------------------------------------------------------------------------------------
+Sum [IconShape=1,Inputs=|-+] | dir=up flip=off
+   T2  = (?, -5)   x:unk y:med(1pin) adj=1  xbound=-40(hit 1/1)
+   T3  = (?, +5)   x:unk y:med(1pin) adj=1  xbound=-40(hit 1/1)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=+] | dir=down flip=on
+   T1  = (?, +0)   x:unk y:high(2pins) adj=2  xbound=-20(hit 2/2)
+   T2  = (+35, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=+] | dir=up flip=off
+   T2  = (?, +0)   x:unk y:med(1pin) adj=4  xbound=-25(hit 3/4)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=++] | dir=up flip=on
+   T1  = (?, +0)   x:unk y:med(6forced) adj=6
+   T2  = (+0, ?)   x:med(6forced) y:unk adj=6  ybound=+40(hit 6/6)
+   T3  = (+0, ?)   x:med(6forced) y:unk adj=6  ybound=-40(hit 6/6)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=+++] | dir=up flip=off
+   T2  = (+0, ?)   x:med(16forced) y:unk adj=16  ybound=-65(hit 6/13)
+   T4  = (+0, ?)   x:med(15forced) y:unk adj=15
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=+++] | dir=up flip=on
+   T1  = (?, +0)   x:unk y:med(4forced) adj=4  xbound=+70(hit 2/2)
+   T2  = (+0, ?)   x:med(4forced) y:unk adj=4  ybound=+40(hit 4/4)
+   T4  = (+0, ?)   x:med(4forced) y:unk adj=4  ybound=-40(hit 4/4)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=++|] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=9  xbound=+20(hit 1/9)
+   T2  = (+0, ?)   x:med(1pin) y:unk adj=12  ybound=-30(hit 2/5)
+   T3  = (-40, +0)   x:med(6forced) y:med(5forced) adj=11
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=++|] | dir=up flip=on
+   T2  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=+65(hit 1/1)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=+-+] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:med(2forced) adj=2  xbound=+45(hit 1/2)
+        NOTE: x ambiguous [55.0, 45.0] (cov 1)
+   T2  = (+0, ?)   x:med(8forced) y:unk adj=8  ybound=-35(hit 2/8)
+   T3  = (-60, ?)   x:med(2forced) y:unk adj=2  ybound=+0(hit 2/2)
+   T4  = (+0, ?)   x:high(6pins) y:unk adj=8  ybound=+45(hit 6/6)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=+-|] | dir=down flip=on
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1
+   T2  = (+0, ?)   x:low(1forced) y:unk adj=1
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=+-|] | dir=up flip=off
+   T1  = (+40, +0)   x:med(8forced) y:med(7forced) adj=15
+   T2  = (+0, ?)   x:med(1pin) y:unk adj=24  ybound=-30(hit 1/24)
+   T3  = (-35, +0)   x:med(14forced) y:med(5forced) adj=19
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=+|+] | dir=left flip=off
+   T2  = (-45, ?)   x:med(2forced) y:unk adj=2  ybound=+0(hit 2/2)
+   T3  = (?, +0)   x:unk y:med(2forced) adj=2  xbound=+50(hit 1/2)
+        NOTE: x ambiguous [55.0, 50.0] (cov 1)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=+|+] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+30(hit 1/1)
+   T2  = (+0, -25)   x:high(5pins) y:med(1pin) adj=11
+   T3  = (+0, ?)   x:med(11forced) y:unk adj=11  ybound=+30(hit 5/11)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=+|+] | dir=up flip=on
+   T1  = (?, +0)   x:unk y:med(6forced) adj=6
+   T2  = (+0, ?)   x:med(24forced) y:unk adj=24  ybound=+30(hit 20/24)
+   T3  = (+0, ?)   x:med(24forced) y:unk adj=24  ybound=-30(hit 20/24)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=+|-] | dir=down flip=on
+   T2  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=-40(hit 1/1)
+   T3  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=+65(hit 1/1)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=+|-] | dir=right flip=on
+   T1  = (+0, ?)   x:low(1forced) y:unk adj=1
+   T2  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-45(hit 1/1)
+   T3  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+35(hit 1/1)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=+|-] | dir=up flip=on
+   T1  = (+55, +0)   x:low(1forced) y:low(1forced) adj=2
+   T2  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=+30(hit 1/1)
+   T3  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=-30(hit 1/1)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=-++] | dir=up flip=off
+   T3  = (?, +0)   x:unk y:med(1pin) adj=1
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=-+-] | dir=up flip=off
+   T2  = (+0, ?)   x:med(3forced) y:unk adj=3  ybound=-30(hit 3/3)
+   T4  = (+0, ?)   x:med(3forced) y:unk adj=3  ybound=+55(hit 2/3)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=-+|] | dir=down flip=off
+   T2  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=+70(hit 1/1)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=-+|] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+25(hit 1/1)
+   T2  = (+0, ?)   x:high(3pins) y:unk adj=7  ybound=-30(hit 1/7)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=-+|] | dir=up flip=on
+   T1  = (?, +0)   x:unk y:low(1forced) adj=1
+   T2  = (+0, ?)   x:med(2forced) y:unk adj=2  ybound=+40(hit 1/2)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=-|+] | dir=left flip=off
+   T1  = (+0, ?)   x:med(1pin) y:unk adj=1  ybound=-25(hit 1/1)
+   T2  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-35(hit 1/1)
+   T3  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+40(hit 1/1)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=-|+] | dir=right flip=off
+   T1  = (+0, ?)   x:med(1pin) y:unk adj=4  ybound=+20(hit 2/4)
+   T2  = (?, +0)   x:unk y:high(4pins) adj=4  xbound=+30(hit 1/4)
+   T3  = (?, +0)   x:unk y:high(4pins) adj=4  xbound=-35(hit 1/4)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=|+] | dir=up flip=off
+   T1  = (+20, ?)   x:med(3forced) y:unk adj=3  ybound=+0(hit 3/3)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=|++] | dir=down flip=off
+   T3  = (+0, ?)   x:med(4forced) y:unk adj=4  ybound=-30(hit 4/4)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=|++] | dir=down flip=on
+   T3  = (+0, ?)   x:med(1pin) y:unk adj=1  ybound=+35(hit 1/1)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=|++] | dir=left flip=off
+   T1  = (+0, ?)   x:med(2forced) y:unk adj=2  ybound=-20(hit 2/2)
+   T3  = (+30, ?)   x:med(2forced) y:unk adj=2  ybound=+0(hit 2/2)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=|++] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:high(16pins) adj=21  xbound=+20(hit 6/13)
+   T2  = (-30, +0)   x:low(1forced) y:med(8forced) adj=9
+   T3  = (+0, ?)   x:high(10pins) y:unk adj=45  ybound=+30(hit 1/35)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=|++] | dir=up flip=on
+   T1  = (?, +0)   x:unk y:high(4pins) adj=7  xbound=+20(hit 3/7)
+   T2  = (?, +0)   x:unk y:high(2pins) adj=4  xbound=-30(hit 2/4)
+   T3  = (+0, ?)   x:med(1pin) y:unk adj=21  ybound=-30(hit 6/21)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=|+-] | dir=down flip=off
+   T2  = (?, +0)   x:unk y:high(5pins) adj=6  xbound=+35(hit 1/6)
+   T3  = (+0, ?)   x:med(5forced) y:unk adj=5  ybound=-45(hit 1/2)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=|+-] | dir=down flip=on
+   T1  = (?, +0)   x:unk y:high(2pins) adj=3
+   T2  = (?, +0)   x:unk y:high(3pins) adj=4  xbound=+35(hit 1/1)
+   T3  = (+0, ?)   x:med(1pin) y:unk adj=5  ybound=+35(hit 1/2)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=|+-] | dir=left flip=off
+   T1  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=-30(hit 1/1)
+   T2  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=+50(hit 1/1)
+   T3  = (?, +0)   x:unk y:med(1pin) adj=1
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=|+-] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:high(11pins) adj=22  xbound=+20(hit 2/20)
+   T2  = (-25, +0)   x:low(1forced) y:high(2pins) adj=18
+   T3  = (+0, ?)   x:high(17pins) y:unk adj=72  ybound=+30(hit 6/53)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=|+-] | dir=up flip=on
+   T1  = (+45, +0)   x:med(2forced) y:med(2forced) adj=4
+   T2  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-30(hit 1/1)
+   T3  = (+0, ?)   x:high(3pins) y:unk adj=13  ybound=-40(hit 2/10)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=|-+] | dir=down flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-30(hit 1/1)
+   T3  = (+0, ?)   x:med(2forced) y:unk adj=2  ybound=-30(hit 1/1)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=|-+] | dir=down flip=on
+   T2  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=+45(hit 1/1)
+   T3  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=+30(hit 1/1)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=|-+] | dir=up flip=off
+   T1  = (?, +0)   x:unk y:med(2forced) adj=2  xbound=+20(hit 1/2)
+        NOTE: x ambiguous [55.0, 20.0] (cov 1)
+   T3  = (+0, ?)   x:high(6pins) y:unk adj=8  ybound=+35(hit 2/8)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=|-+] | dir=up flip=on
+   T1  = (?, +0)   x:unk y:high(2pins) adj=2  xbound=+20(hit 1/2)
+   T3  = (+0, ?)   x:med(4forced) y:unk adj=4  ybound=-30(hit 1/4)
+------------------------------------------------------------------------------------------
+Switch | dir=down flip=off
+   T1  = (+0, ?)   x:med(1pin) y:unk adj=7  ybound=+20(hit 1/7)
+   T2  = (+0, ?)   x:med(1pin) y:unk adj=5  ybound=-50(hit 1/3)
+   T3  = (-20, +0)   x:low(1forced) y:med(1pin) adj=2
+------------------------------------------------------------------------------------------
+Switch | dir=down flip=on
+   T1  = (+0, ?)   x:med(3forced) y:unk adj=3  ybound=-25(hit 2/3)
+   T2  = (?, ?)   x:unk y:unk adj=2  UNEXPLAINED=2
+        NOTE: x ambiguous [25.0, 0.0] (cov 1)
+        NOTE: y ambiguous [30.0, 20.0] (cov 1)
+   T3  = (-20, +0)   x:low(1forced) y:med(1pin) adj=2
+------------------------------------------------------------------------------------------
+Switch | dir=left flip=off
+   T1  = (?, +0)   x:unk y:high(3pins) adj=6  xbound=-30(hit 3/6)
+   T2  = (?, +0)   x:unk y:high(3pins) adj=5  xbound=+25(hit 1/5)
+   T3  = (+0, -20)   x:med(3forced) y:med(1pin) adj=6
+------------------------------------------------------------------------------------------
+Switch | dir=left flip=on
+   T1  = (?, +0)   x:unk y:med(2forced) adj=2  xbound=+30(hit 1/2)
+        NOTE: x ambiguous [45.0, 30.0] (cov 1)
+   T2  = (?, +0)   x:unk y:med(2forced) adj=2  xbound=-25(hit 1/2)
+        NOTE: x ambiguous [-25.0, -30.0] (cov 1)
+   T3  = (+0, ?)   x:med(2forced) y:unk adj=2  ybound=-35(hit 1/2)
+------------------------------------------------------------------------------------------
+Switch | dir=right flip=off
+   T1  = (+25, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T3  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=+65(hit 1/1)
+------------------------------------------------------------------------------------------
+Switch | dir=right flip=on
+   T1  = (?, +0)   x:unk y:med(2forced) adj=2  xbound=-20(hit 1/2)
+        NOTE: x ambiguous [-20.0, -30.0] (cov 1)
+   T3  = (+0, ?)   x:med(2forced) y:unk adj=2  ybound=+30(hit 2/2)
+------------------------------------------------------------------------------------------
+Switch | dir=up flip=on
+   T1  = (+0, ?)   x:med(1pin) y:unk adj=5  ybound=+25(hit 3/5)
+   T2  = (+0, ?)   x:med(1pin) y:unk adj=6  ybound=-25(hit 3/5)
+   T3  = (+20, +0)   x:low(1forced) y:high(3pins) adj=4
+------------------------------------------------------------------------------------------
+SwitchLossCalculator | dir=right flip=off
+   T1  = (+50, +0)   x:med(3forced) y:med(6forced) adj=9
+------------------------------------------------------------------------------------------
+ThermalChain | dir=up flip=off
+   T1  = (-60, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+   T2  = (?, +0)   x:unk y:low(1forced) adj=1  xbound=+65(hit 1/1)
+------------------------------------------------------------------------------------------
+ThermalResistor | dir=down flip=on
+   T1  = (+0, ?)   x:med(4forced) y:unk adj=4  ybound=-20(hit 1/4)
+   T2  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=+25(hit 1/1)
+------------------------------------------------------------------------------------------
+ThermalResistor | dir=left flip=off
+   T1  = (?, +0)   x:unk y:med(2forced) adj=2  xbound=-30(hit 1/2)
+        NOTE: x ambiguous [-30.0, -35.0] (cov 1)
+------------------------------------------------------------------------------------------
+ThermalResistor | dir=right flip=off
+   T1  = (?, +0)   x:unk y:med(1pin) adj=2  xbound=+30(hit 2/2)
+   T2  = (-40, ?)   x:low(1forced) y:unk adj=1  ybound=+0(hit 1/1)
+------------------------------------------------------------------------------------------
+ThermalResistor | dir=up flip=off
+   T2  = (+0, ?)   x:high(4pins) y:unk adj=4  ybound=+25(hit 2/4)
+------------------------------------------------------------------------------------------
+ThreePhaseMeter | dir=down flip=on
+   T1  = (?, -10)   x:unk y:high(2pins) adj=3  xbound=+20(hit 2/3)
+   T2  = (?, +0)   x:unk y:med(1pin) adj=2  xbound=+45(hit 1/1)
+   T3  = (?, +10)   x:unk y:high(2pins) adj=3  xbound=+20(hit 1/2)
+   T4  = (?, -10)   x:unk y:high(3pins) adj=4  xbound=-25(hit 2/4)
+   T5  = (?, +0)   x:unk y:med(2forced) adj=2  xbound=-35(hit 1/2)
+        NOTE: x ambiguous [-35.0, -45.0] (cov 1)
+   T6  = (?, +10)   x:unk y:high(3pins) adj=4  xbound=-25(hit 3/4)
+   T7  = (+5, ?)   x:med(5forced) y:unk adj=5  ybound=-50(hit 2/5)
+   T8  = (-5, ?)   x:med(5forced) y:unk adj=5  ybound=-30(hit 1/5)
+   T9  = (+0, ?)   x:high(3pins) y:unk adj=5  ybound=+25(hit 2/5)
+------------------------------------------------------------------------------------------
+ThreePhaseMeter | dir=left flip=off
+   T1  = (-10, ?)   x:low(1forced) y:unk adj=1
+   T2  = (+0, ?)   x:low(1forced) y:unk adj=1
+   T3  = (+10, ?)   x:low(1forced) y:unk adj=1
+   T4  = (-10, ?)   x:low(1forced) y:unk adj=1
+   T5  = (+0, ?)   x:low(1forced) y:unk adj=1
+   T6  = (+10, ?)   x:low(1forced) y:unk adj=1
+   T7  = (?, +5)   x:unk y:med(1pin) adj=1  xbound=-35(hit 1/1)
+   T8  = (?, -5)   x:unk y:med(1pin) adj=1  xbound=-35(hit 1/1)
+   T9  = (+20, ?)   x:med(1pin) y:unk adj=1
+------------------------------------------------------------------------------------------
+ThreePhaseMeter | dir=right flip=off
+   T1  = (+10, -15)   x:low(1forced) y:high(2pins) adj=3
+   T2  = (+0, ?)   x:med(3forced) y:unk adj=3  ybound=-55(hit 2/3)
+   T3  = (-10, -15)   x:low(1forced) y:high(2pins) adj=3
+   T4  = (+10, ?)   x:high(3pins) y:unk adj=3  ybound=+20(hit 3/3)
+   T6  = (-10, ?)   x:high(3pins) y:unk adj=3  ybound=+20(hit 3/3)
+   T9  = (?, +0)   x:unk y:med(1pin) adj=1
+------------------------------------------------------------------------------------------
+ThreePhaseMeter | dir=up flip=off
+   T1  = (?, -10)   x:unk y:high(6pins) adj=8  xbound=-20(hit 3/6)
+   T2  = (-15, +0)   x:low(1forced) y:med(1pin) adj=6
+   T3  = (?, +10)   x:unk y:high(6pins) adj=10  xbound=-20(hit 4/8)
+   T4  = (?, -10)   x:unk y:high(11pins) adj=12  xbound=+25(hit 3/12)
+   T5  = (?, +0)   x:unk y:med(1pin) adj=3  xbound=+70(hit 1/3)
+   T6  = (?, +10)   x:unk y:high(11pins) adj=12  xbound=+25(hit 3/10)
+   T7  = (-5, ?)   x:high(2pins) y:unk adj=20  ybound=-30(hit 3/16)
+   T8  = (+5, ?)   x:high(2pins) y:unk adj=28  ybound=-25(hit 1/24)
+   T9  = (+0, ?)   x:high(15pins) y:unk adj=18  ybound=+35(hit 1/17)
+------------------------------------------------------------------------------------------
+ThreePhaseVoltageSource | dir=down flip=on
+   T4  = (?, +0)   x:unk y:high(4pins) adj=4  xbound=+25(hit 2/4)
+------------------------------------------------------------------------------------------
+ThreePhaseVoltageSource | dir=up flip=off
+   T1  = (?, -10)   x:unk y:high(2pins) adj=2  xbound=+25(hit 2/2)
+   T3  = (?, +10)   x:unk y:high(2pins) adj=2  xbound=+25(hit 2/2)
+   T4  = (?, +0)   x:unk y:high(4pins) adj=5  xbound=-25(hit 2/5)
+------------------------------------------------------------------------------------------
+Thyristor | dir=down flip=off
+   T1  = (+0, ?)   x:high(3pins) y:unk adj=16  ybound=+20(hit 3/14)
+   T2  = (+0, ?)   x:high(3pins) y:unk adj=16  ybound=-25(hit 3/12)
+   T3  = (-30, -10)   x:med(1pin) y:high(9pins) adj=16
+------------------------------------------------------------------------------------------
+Thyristor | dir=left flip=off
+   T1  = (?, +0)   x:unk y:low(1forced) adj=1  xbound=-75(hit 1/1)
+   T2  = (?, +0)   x:unk y:low(1forced) adj=1  xbound=+65(hit 1/1)
+   T3  = (+10, ?)   x:low(1forced) y:unk adj=1  ybound=-55(hit 1/1)
+------------------------------------------------------------------------------------------
+TransferFunction [Frame=[-30,-15;30,15]] | dir=left flip=off
+   T1  = (?, +0)   x:unk y:low(1forced) adj=1
+   T2  = (?, +0)   x:unk y:med(1pin) adj=1
+------------------------------------------------------------------------------------------
+TransferFunction [Frame=[-30,-15;30,15]] | dir=left flip=on
+   T1  = (?, +0)   x:unk y:high(2pins) adj=2  xbound=-55(hit 2/2)
+------------------------------------------------------------------------------------------
+TransferFunction [Frame=[-30,-15;30,15]] | dir=right flip=off
+   T2  = (?, +0)   x:unk y:high(3pins) adj=7  xbound=+40(hit 1/7)
+------------------------------------------------------------------------------------------
+TransferFunction [Frame=[-30,-15;30,15]] | dir=right flip=on
+   T1  = (?, +0)   x:unk y:med(1pin) adj=2  xbound=+55(hit 1/1)
+   T2  = (?, +0)   x:unk y:high(2pins) adj=2  xbound=-50(hit 1/1)
+------------------------------------------------------------------------------------------
+TransferFunction [Frame=[-35,-15;35,15]] | dir=right flip=off
+   T2  = (?, +0)   x:unk y:low(1forced) adj=1  xbound=+65(hit 1/1)
+------------------------------------------------------------------------------------------
+Transformer | dir=right flip=on
+   T1  = (-10, -20)   x:high(2pins) y:high(2pins) adj=5  UNEXPLAINED=1
+   T2  = (-10, +10)   x:high(2pins) y:high(2pins) adj=5  UNEXPLAINED=1
+   T3  = (+10, -20)   x:med(2forced) y:high(2pins) adj=5  UNEXPLAINED=1
+        NOTE: y-pin conflict {-20.0: 2, 0.0: 1}
+   T4  = (+10, +10)   x:med(2forced) y:high(2pins) adj=5  UNEXPLAINED=1
+   T5  = (+10, -20)   x:med(2forced) y:med(1pin) adj=3
+   T6  = (+10, +10)   x:low(1forced) y:med(1pin) adj=2
+   T7  = (?, +20)   x:unk y:med(1pin) adj=1  xbound=+25(hit 1/1)
+   T8  = (+10, ?)   x:med(1pin) y:unk adj=1  ybound=+80(hit 1/1)
+------------------------------------------------------------------------------------------
+Transformer | dir=up flip=off
+   T1  = (?, -10)   x:unk y:med(1pin) adj=1  xbound=-30(hit 1/1)
+   T2  = (?, -10)   x:unk y:med(1pin) adj=1  xbound=+20(hit 1/1)
+   T3  = (-55, ?)   x:low(1forced) y:unk adj=1  ybound=+10(hit 1/1)
+   T4  = (+40, ?)   x:low(1forced) y:unk adj=1  ybound=+10(hit 1/1)
+------------------------------------------------------------------------------------------
+TranslationalFriction | dir=left flip=on
+   T2  = (+0, ?)   x:med(2forced) y:unk adj=2  ybound=-25(hit 1/1)
+------------------------------------------------------------------------------------------
+TranslationalHardStop | dir=right flip=off
+   T1  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=-30(hit 1/1)
+------------------------------------------------------------------------------------------
+TranslationalSpeedSensor | dir=right flip=off
+   T1  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=-25(hit 1/1)
+------------------------------------------------------------------------------------------
+TranslationalSpeedSensor | dir=right flip=on
+   T1  = (+0, ?)   x:med(4forced) y:unk adj=4  ybound=-80(hit 4/4)
+   T2  = (?, +0)   x:unk y:med(4forced) adj=4
+------------------------------------------------------------------------------------------
+TriangleGenerator | dir=left flip=on
+   T1  = (?, +0)   x:unk y:high(10pins) adj=10  xbound=+25(hit 9/10)
+------------------------------------------------------------------------------------------
+TriangleGenerator | dir=right flip=off
+   T1  = (?, +0)   x:unk y:high(19pins) adj=26  xbound=+25(hit 6/25)
+------------------------------------------------------------------------------------------
+TriangleGenerator | dir=right flip=on
+   T1  = (?, +0)   x:unk y:med(1pin) adj=1  xbound=-30(hit 1/1)
+------------------------------------------------------------------------------------------
+Trigonometry | dir=right flip=off
+   T1  = (?, +0)   x:unk y:high(2pins) adj=2  xbound=-40(hit 2/2)
+   T2  = (?, +0)   x:unk y:med(1pin) adj=2  xbound=+30(hit 1/2)
+------------------------------------------------------------------------------------------
+VoltageSource | dir=down flip=on
+   T1  = (+0, ?)   x:high(8pins) y:unk adj=16  ybound=-35(hit 2/14)
+   T2  = (+0, ?)   x:high(14pins) y:unk adj=14  ybound=+40(hit 1/12)
+   T3  = (?, +0)   x:unk y:med(1pin) adj=6  xbound=-30(hit 2/4)
+------------------------------------------------------------------------------------------
+VoltageSource | dir=left flip=off
+   T2  = (?, +0)   x:unk y:high(20pins) adj=27  xbound=+30(hit 6/23)
+   T3  = (+0, ?)   x:high(6pins) y:unk adj=27  ybound=-30(hit 6/20)
+------------------------------------------------------------------------------------------
+VoltageSource | dir=right flip=on
+   T2  = (?, +0)   x:unk y:high(4pins) adj=6  xbound=+40(hit 2/6)
+   T3  = (+0, ?)   x:med(6forced) y:unk adj=6
+------------------------------------------------------------------------------------------
+Voltmeter | dir=down flip=on
+   T1  = (+0, -20)   x:high(24pins) y:med(12forced) adj=60
+   T2  = (+0, ?)   x:high(31pins) y:unk adj=60  ybound=+25(hit 3/49)
+   T3  = (-15, +0)   x:med(2forced) y:high(32pins) adj=42
+------------------------------------------------------------------------------------------
+Voltmeter | dir=right flip=on
+   T1  = (?, +0)   x:unk y:high(3pins) adj=3  xbound=-25(hit 1/3)
+   T2  = (?, +0)   x:unk y:high(3pins) adj=3  xbound=+25(hit 1/3)
+   T3  = (+0, ?)   x:med(1pin) y:unk adj=1  ybound=+40(hit 1/1)
+------------------------------------------------------------------------------------------
+Voltmeter | dir=up flip=off
+   T1  = (+0, -20)   x:high(55pins) y:med(1pin) adj=125
+   T2  = (+0, +20)   x:high(54pins) y:med(1pin) adj=120
+   T3  = (+15, +0)   x:med(1pin) y:high(27pins) adj=70
+------------------------------------------------------------------------------------------
+Voltmeter | dir=up flip=on
+   T1  = (+0, ?)   x:med(1pin) y:unk adj=1  ybound=+25(hit 1/1)
+   T2  = (+0, ?)   x:low(1forced) y:unk adj=1  ybound=-25(hit 1/1)
+------------------------------------------------------------------------------------------
+WireMux | dir=right flip=on
+   T2  = (?, -10)   x:unk y:high(2pins) adj=2  xbound=+10(hit 2/2)
+   T3  = (+10, ?)   x:med(2forced) y:unk adj=2  ybound=+0(hit 2/2)
+   T4  = (?, +10)   x:unk y:high(2pins) adj=2  xbound=+10(hit 2/2)
+------------------------------------------------------------------------------------------
+WireMux | dir=up flip=off
+   T1  = (+0, ?)   x:med(3forced) y:unk adj=3  ybound=-20(hit 3/3)
+   T2  = (?, +5)   x:unk y:med(6forced) adj=6  xbound=+0(hit 2/6)
+        NOTE: x ambiguous [0.0, -5.0, -10.0] (cov 2)
+   T3  = (?, +5)   x:unk y:med(6forced) adj=6  xbound=+0(hit 2/6)
+        NOTE: x ambiguous [0.0, -5.0, -10.0] (cov 2)
+   T4  = (+0, +5)   x:med(4forced) y:med(2forced) adj=6
+   T5  = (?, +5)   x:unk y:med(4forced) adj=4  xbound=+5(hit 2/4)
+        NOTE: x ambiguous [10.0, 5.0] (cov 2)
+   T6  = (+10, ?)   x:med(2forced) y:unk adj=2  ybound=+5(hit 2/2)
+------------------------------------------------------------------------------------------
+WireMux | dir=up flip=on
+   T1  = (+0, ?)   x:med(3forced) y:unk adj=3  ybound=+15(hit 3/3)
+   T2  = (?, -5)   x:unk y:med(6forced) adj=6  xbound=+0(hit 2/6)
+        NOTE: x ambiguous [0.0, -5.0, -10.0] (cov 2)
+   T3  = (?, -5)   x:unk y:med(6forced) adj=6  xbound=+0(hit 2/6)
+        NOTE: x ambiguous [0.0, -5.0, -10.0] (cov 2)
+   T4  = (+0, -5)   x:med(4forced) y:med(2forced) adj=6
+   T5  = (?, -5)   x:unk y:med(4forced) adj=4  xbound=+5(hit 2/4)
+        NOTE: x ambiguous [10.0, 5.0] (cov 2)
+   T6  = (+10, ?)   x:med(2forced) y:unk adj=2  ybound=-5(hit 2/2)
+------------------------------------------------------------------------------------------
+WireSelector | dir=right flip=off
+   T2  = (?, +0)   x:unk y:med(2forced) adj=2
+------------------------------------------------------------------------------------------
+WireSelector | dir=right flip=on
+   T2  = (?, +0)   x:unk y:low(1forced) adj=1
+------------------------------------------------------------------------------------------
+XYPlot [Nin=2] | dir=up flip=off
+   T1  = (?, +5)   x:unk y:high(3pins) adj=3  xbound=-35(hit 2/3)
+   T2  = (?, -5)   x:unk y:high(3pins) adj=3  xbound=-35(hit 2/3)
+------------------------------------------------------------------------------------------
+ZeroOrderHold | dir=right flip=off
+   T1  = (-60, +0)   x:med(2forced) y:low(1forced) adj=3
+   T2  = (?, +0)   x:unk y:high(8pins) adj=37  xbound=+25(hit 7/24)
+------------------------------------------------------------------------------------------
+ZeroOrderHold | dir=right flip=on
+   T1  = (?, +0)   x:unk y:high(7pins) adj=10  xbound=+35(hit 1/4)
+   T2  = (?, +0)   x:unk y:high(3pins) adj=10  xbound=-60(hit 2/4)
+------------------------------------------------------------------------------------------
+ZeroOrderHold | dir=up flip=off
+   T1  = (+0, ?)   x:med(3forced) y:unk adj=3  ybound=+40(hit 2/3)
+------------------------------------------------------------------------------------------

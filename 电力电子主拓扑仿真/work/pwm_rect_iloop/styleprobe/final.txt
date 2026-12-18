@@ -1,0 +1,1642 @@
+ACVoltageSource   orientations seen: [('down', 'on'), ('right', 'off'), ('up', 'off')]
+   T1  canon=(-0[HIGH(3p)], -20[low(1f)]) n=15
+   T2  canon=(-0[HIGH(11p)], ?<=+25(hit6/18)) n=18
+------------------------------------------------------------------------------------------
+Abs   orientations seen: [('down', 'off'), ('right', 'off'), ('right', 'on')]
+   T1  canon=(+0[HIGH(15p)], ?<=+35(hit9/24)) n=29
+   T2  canon=(+0[HIGH(8p)], ?<=-25(hit5/22)) n=22
+------------------------------------------------------------------------------------------
+AmbientTemperature   orientations seen: [('up', 'off'), ('up', 'on')]
+   T1  canon=(+0[med(25f)], ?<=-20(hit1/25)) n=25
+------------------------------------------------------------------------------------------
+Ammeter   orientations seen: [('down', 'off'), ('down', 'on'), ('left', 'off'), ('left', 'on'), ('right', 'off'), ('right', 'on'), ('up', 'off')]
+   T1  canon=(+0[HIGH(3p)], ?<=-20(hit4/64)) n=72
+   T2  canon=(-0[HIGH(6p)], +20[low(1f)]) n=90
+   T3  canon=(+15[high(2p)], +0[HIGH(21p)]) n=109
+------------------------------------------------------------------------------------------
+AngleSensor   orientations seen: [('down', 'off'), ('down', 'on'), ('right', 'off'), ('right', 'on')]
+   T1  canon=(?<=-30(hit5/17), +0[HIGH(9p)]) n=17
+   T2  canon=(+0[HIGH(6p)], ?<=-25(hit10/12)) n=12
+------------------------------------------------------------------------------------------
+Breaker   orientations seen: [('left', 'off'), ('right', 'on')]
+   T1  canon=(-0[med(2f)], ?<=-20(hit1/2)) n=2
+   T3  canon=(?<=+25(hit1/2), +0[med(2f)]) n=2
+        NOTE: u ambiguous [25.0, 35.0]
+------------------------------------------------------------------------------------------
+CScript   orientations seen: [('up', 'off')]
+   T1  canon=(-50[low(1f)], -5[med(1p)]) n=3 unexpl=1
+   T2  canon=(+55[med(2f)], +5[med(1p)]) n=7 unexpl=4
+------------------------------------------------------------------------------------------
+Capacitor   orientations seen: [('down', 'off'), ('down', 'on'), ('left', 'off'), ('left', 'on'), ('right', 'on'), ('up', 'off')]
+   T1  canon=(-0[HIGH(22p)], ?<=-10(hit1/129)) n=149
+   T2  canon=(-0[HIGH(21p)], ?<=+10(hit1/135)) n=154
+------------------------------------------------------------------------------------------
+Clock   orientations seen: [('right', 'off')]
+   T1  canon=(+0[low(1f)], ?<=-35(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+CombinatorialLogic   orientations seen: [('right', 'off')]
+   T2  canon=(+0[med(2f)], ?<=-25(hit2/2)) n=2
+------------------------------------------------------------------------------------------
+Comparator   orientations seen: [('left', 'on'), ('right', 'off')]
+   T1  canon=(-5[HIGH(9p)], ?<=+35(hit6/11)) n=12
+   T2  canon=(+5[HIGH(17p)], ?<=+35(hit6/17)) n=17
+   T3  canon=(+0[med(14f)], ?<=-30(hit7/14)) n=14
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-10,-20;10,20]]   orientations seen: [('left', 'off')]
+   T1  canon=(?, +0[low(1f)]) n=1
+   T2  canon=(?<=-75(hit1/1), +0[low(1f)]) n=1
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-15,-15;15,15]]   orientations seen: [('up', 'off')]
+   T1  canon=(-10[med(1p)], ?<=-25(hit1/1)) n=1
+   T2  canon=(-10[med(1p)], ?<=+25(hit1/1)) n=1
+   T3  canon=(+10[med(1p)], ?<=-25(hit1/1)) n=1
+   T4  canon=(+10[med(1p)], ?<=+25(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-20,-10;20,10]]   orientations seen: [('down', 'on'), ('up', 'off'), ('up', 'on')]
+   T1  canon=(+0[med(2f)], +0[HIGH(3p)]) n=7
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-20,-15;20,15]]   orientations seen: [('up', 'off')]
+   T1  canon=(?<=+50(hit1/1), +0[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-20,-20;20,20]]   orientations seen: [('up', 'off')]
+   T2  canon=(+40[low(1f)], ?<=+0(hit1/1)) n=1
+   T3  canon=(?<=-50(hit5/6), +0[HIGH(6p)]) n=6
+   T4  canon=(?<=-40(hit5/6), +10[HIGH(6p)]) n=6
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-25,-10;25,10]]   orientations seen: [('down', 'on')]
+   T1  canon=(?<=+65(hit1/1), +0[low(1f)]) n=1
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-25,-20;25,20]]   orientations seen: [('up', 'off')]
+   T1  canon=(-40[low(1f)], ?<=-15(hit1/1)) n=1
+   T2  canon=(-40[low(1f)], ?<=+15(hit1/1)) n=1
+   T3  canon=(?<=+70(hit1/1), +0[low(1f)]) n=1
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-25,-25;25,25]]   orientations seen: [('up', 'off')]
+   T3  canon=(?<=-65(hit1/1), +15[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-25,-35;25,35]]   orientations seen: [('up', 'off')]
+   T3  canon=(+55[low(1f)], ?<=+30(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-25,-95;25,95]]   orientations seen: [('up', 'off')]
+   T1  canon=(-55[low(1f)], ?<=-80(hit1/1)) n=1
+   T2  canon=(-55[low(1f)], ?<=+80(hit1/1)) n=1
+   T3  canon=(+55[low(1f)], ?<=-80(hit1/1)) n=1
+   T4  canon=(+55[low(1f)], ?<=+80(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-30,-15;30,15]]   orientations seen: [('up', 'off')]
+   T2  canon=(?, +0[low(1f)]) n=1
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-30,-20;30,20]]   orientations seen: [('up', 'off'), ('up', 'on')]
+   T2  canon=(?<=-50(hit1/1), +10[med(1p)]) n=1
+   T3  canon=(-50[low(1f)], +0[med(1p)]) n=2
+        NOTE: v votes {0.0: 1, 10.0: 1}
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-30,-30;30,30]]   orientations seen: [('down', 'on'), ('up', 'off')]
+   T1  canon=(-20[med(4f)], ?) n=4
+   T2  canon=(?<=-65(hit1/1), -10[med(1p)]) n=1
+   T3  canon=(?<=-55(hit1/1), +0[med(1p)]) n=1
+   T4  canon=(?<=-45(hit1/1), +10[med(1p)]) n=1
+   T5  canon=(-0[HIGH(4p)], ?<=-55(hit2/4)) n=4
+   T6  canon=(+0[HIGH(4p)], ?<=+55(hit2/4)) n=4
+   T7  canon=(?<=+70(hit1/1), +0[med(2f)]) n=2
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-30,-60;30,60]]   orientations seen: [('down', 'on')]
+   T1  canon=(-0[med(3f)], ?) n=3
+   T5  canon=(?<=+80(hit2/2), -50[med(2f)]) n=2
+   T6  canon=(?<=+80(hit3/3), +50[med(3f)]) n=3
+   T7  canon=(+55[med(3f)], ?<=+0(hit3/3)) n=3
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-35,-35;35,35]]   orientations seen: [('up', 'off')]
+   T1  canon=(-50[med(4f)], ?<=+45(hit4/4)) n=4
+   T4  canon=(+50[med(4f)], ?<=-25(hit4/4)) n=4
+   T5  canon=(+40[med(4f)], ?<=+10(hit4/4)) n=4
+   T7  canon=(+40[med(4f)], ?<=+30(hit4/4)) n=4
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-35,-55;35,55]]   orientations seen: [('up', 'on')]
+   T3  canon=(?, -15[low(1f)]) n=1
+   T5  canon=(?<=-55(hit1/1), +25[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-40,-25;40,25]]   orientations seen: [('up', 'off')]
+   T2  canon=(?, +15[low(1f)]) n=1
+   T3  canon=(-60[low(1f)], ?<=+0(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-40,-35;40,35]]   orientations seen: [('down', 'off')]
+   T2  canon=(?<=+55(hit1/1), -25[med(1p)]) n=1
+   T4  canon=(?<=+55(hit1/1), +25[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-50,-35;50,35]]   orientations seen: [('up', 'off')]
+   T3  canon=(?, +0[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+Constant [Frame=[-10,-10;10,10]]   orientations seen: [('left', 'on'), ('right', 'off'), ('right', 'on')]
+   T1  canon=(+0[HIGH(65p)], -15[med(14f)]) n=108
+------------------------------------------------------------------------------------------
+Constant [Frame=[-15,-10;15,10]]   orientations seen: [('left', 'on'), ('right', 'off')]
+   T1  canon=(+0[HIGH(10p)], ?<=-25(hit8/15)) n=16
+------------------------------------------------------------------------------------------
+Constant [Frame=[-20,-10;20,10]]   orientations seen: [('left', 'on'), ('right', 'off'), ('right', 'on')]
+   T1  canon=(+0[HIGH(8p)], ?<=-30(hit6/14)) n=14
+------------------------------------------------------------------------------------------
+Constant [Frame=[-25,-10;25,10]]   orientations seen: [('left', 'on'), ('right', 'off')]
+   T1  canon=(+0[HIGH(3p)], ?<=-35(hit1/5)) n=5
+------------------------------------------------------------------------------------------
+Constant [Frame=[-30,-10;30,10]]   orientations seen: [('right', 'off')]
+   T1  canon=(+0[HIGH(3p)], ?<=-40(hit3/9)) n=9
+------------------------------------------------------------------------------------------
+Constant [Frame=[-35,-10;35,10]]   orientations seen: [('right', 'off')]
+   T1  canon=(+0[med(1p)], ?<=-45(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+Constant [Frame=[-40,-10;40,10]]   orientations seen: [('right', 'off')]
+   T1  canon=(+0[HIGH(5p)], -45[med(3f)]) n=8
+------------------------------------------------------------------------------------------
+Constant [Frame=[-55,-10;55,10]]   orientations seen: [('right', 'off')]
+   T1  canon=(+0[low(1f)], ?) n=1
+------------------------------------------------------------------------------------------
+Constant [Frame=[-60,-10;60,10]]   orientations seen: [('right', 'off')]
+   T1  canon=(+0[med(1p)], ?<=-70(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+ConstantRelationalOperator [Frame=[-20,-10;20,10]]   orientations seen: [('left', 'on'), ('right', 'off'), ('right', 'on')]
+   T1  canon=(+0[HIGH(29p)], +35[low(1f)]) n=32
+   T2  canon=(-0[HIGH(12p)], ?<=-30(hit4/14)) n=14
+------------------------------------------------------------------------------------------
+ConstantRelationalOperator [Frame=[-25,-10;25,10]]   orientations seen: [('right', 'off')]
+   T1  canon=(+0[med(1p)], ?<=+45(hit1/2)) n=2
+   T2  canon=(+0[med(2f)], ?<=-40(hit1/2)) n=2
+------------------------------------------------------------------------------------------
+ConstantRelationalOperator [Frame=[-30,-10;30,10]]   orientations seen: [('right', 'off')]
+   T1  canon=(+0[med(1p)], ?) n=1
+   T2  canon=(+0[med(1p)], ?<=-60(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+ConstantRelationalOperator [Frame=[-55,-10;55,10]]   orientations seen: [('right', 'off')]
+   T2  canon=(+0[med(1p)], ?<=-70(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+ConstantTemperatureGnd   orientations seen: [('down', 'on')]
+   T1  canon=(-0[med(2f)], -20[low(1f)]) n=3
+------------------------------------------------------------------------------------------
+ControlledForce   orientations seen: [('right', 'on')]
+   T1  canon=(?<=-30(hit4/4), +0[HIGH(4p)]) n=4
+------------------------------------------------------------------------------------------
+ControlledRotationalSpeed   orientations seen: [('up', 'off'), ('up', 'on')]
+   T1  canon=(?<=-55(hit1/2), +0[med(2f)]) n=2
+        NOTE: u ambiguous [-60.0, -55.0]
+   T2  canon=(+0[med(2f)], ?<=-55(hit1/1)) n=2
+------------------------------------------------------------------------------------------
+ControlledTorque   orientations seen: [('left', 'off'), ('left', 'on'), ('right', 'on'), ('up', 'on')]
+   T1  canon=(-40[med(6f)], ?<=+0(hit6/6)) n=6
+   T2  canon=(+0[high(2p)], ?<=-45(hit7/7)) n=11
+   T3  canon=(+25[med(6f)], +0[med(4f)]) n=10
+------------------------------------------------------------------------------------------
+CurrentSource   orientations seen: [('down', 'off'), ('down', 'on'), ('left', 'on'), ('up', 'off'), ('up', 'on')]
+   T1  canon=(+0[HIGH(16p)], ?<=+40(hit10/26)) n=28
+   T2  canon=(+0[HIGH(12p)], ?<=-40(hit6/26)) n=28
+   T3  canon=(+25[low(1f)], -0[HIGH(4p)]) n=11
+------------------------------------------------------------------------------------------
+DCVoltageSource   orientations seen: [('down', 'on'), ('left', 'off'), ('right', 'on'), ('up', 'off')]
+   T1  canon=(-0[HIGH(21p)], -20[med(1p)]) n=62
+   T2  canon=(-0[HIGH(42p)], +20[med(1p)]) n=66
+------------------------------------------------------------------------------------------
+Delay   orientations seen: [('left', 'off'), ('right', 'off'), ('right', 'on')]
+   T1  canon=(-0[HIGH(3p)], +30[med(1p)]) n=19
+   T2  canon=(+0[HIGH(3p)], ?<=-25(hit4/32)) n=32
+------------------------------------------------------------------------------------------
+Diode   orientations seen: [('down', 'off'), ('down', 'on'), ('left', 'off'), ('left', 'on'), ('right', 'off'), ('right', 'on'), ('up', 'on')]
+   T1  canon=(-0[HIGH(105p)], -15[med(6f)]) n=241
+   T2  canon=(-0[HIGH(102p)], +15[med(6f)]) n=239
+------------------------------------------------------------------------------------------
+DiscreteTransferFunction [Frame=[-30,-15;30,15]]   orientations seen: [('left', 'on'), ('right', 'off')]
+   T2  canon=(+0[med(7f)], ?<=-45(hit1/7)) n=7
+------------------------------------------------------------------------------------------
+Display [Frame=[-11,-11;11,11]]   orientations seen: [('up', 'off')]
+   T1  canon=(?<=-30(hit2/2), +0[high(2p)]) n=2
+------------------------------------------------------------------------------------------
+Display [Frame=[-21,-11;21,11]]   orientations seen: [('up', 'off')]
+   T1  canon=(?<=-60(hit4/5), +0[HIGH(5p)]) n=5
+------------------------------------------------------------------------------------------
+Display [Frame=[-26,-11;26,11]]   orientations seen: [('up', 'off')]
+   T1  canon=(?<=-60(hit2/2), +0[high(2p)]) n=2
+------------------------------------------------------------------------------------------
+Display [Frame=[-31,-11;31,11]]   orientations seen: [('up', 'off'), ('up', 'on')]
+   T1  canon=(?<=-50(hit5/12), +0[HIGH(3p)]) n=14
+------------------------------------------------------------------------------------------
+Display [Frame=[-31,-31;31,31]]   orientations seen: [('up', 'off')]
+   T1  canon=(-55[low(1f)], ?<=+0(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+Display [Frame=[-36,-11;36,11]]   orientations seen: [('up', 'off')]
+   T1  canon=(?<=-55(hit1/1), +0[med(1p)]) n=2
+------------------------------------------------------------------------------------------
+EdgeDetection   orientations seen: [('down', 'on'), ('right', 'off'), ('right', 'on')]
+   T1  canon=(+0[med(1p)], ?<=+35(hit3/4)) n=4
+   T2  canon=(+0[HIGH(3p)], ?<=-30(hit1/4)) n=4
+------------------------------------------------------------------------------------------
+ForceSensor   orientations seen: [('down', 'on')]
+   T1  canon=(?<=-30(hit2/4), +0[HIGH(4p)]) n=4
+   T2  canon=(-0[med(2f)], ?<=-45(hit2/2)) n=2
+------------------------------------------------------------------------------------------
+From   orientations seen: [('down', 'off'), ('left', 'off'), ('left', 'on'), ('right', 'off'), ('right', 'on'), ('up', 'off')]
+   T1  canon=(+0[HIGH(70p)], -9[med(2f)]) n=144
+------------------------------------------------------------------------------------------
+FsmBlock [Frame=[-35,-15;35,15]]   orientations seen: [('up', 'off')]
+   T2  canon=(?<=+55(hit1/1), +5[med(1p)]) n=2 unexpl=1
+        NOTE: v votes {5.0: 1, 0.0: 1}
+   T3  canon=(?<=-75(hit1/1), -5[med(1p)]) n=1
+   T4  canon=(?<=-75(hit1/1), +5[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+FsmBlock [Frame=[-60,-30;60,30]]   orientations seen: [('up', 'off')]
+   T2  canon=(?, -20[low(1f)]) n=1
+   T3  canon=(?, -10[med(1p)]) n=1
+   T4  canon=(?, +0[med(1p)]) n=1
+   T5  canon=(?, +10[med(1p)]) n=1
+   T6  canon=(?, +20[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+FsmBlock [Frame=[-65,-35;65,35]]   orientations seen: [('up', 'off')]
+   T1  canon=(?<=+80(hit1/1), -25[med(1p)]) n=1
+   T2  canon=(?, -15[med(1p)]) n=1
+   T3  canon=(?, -5[med(1p)]) n=1
+   T4  canon=(?, +5[med(1p)]) n=1
+   T5  canon=(?, +15[med(1p)]) n=1
+   T6  canon=(?<=+80(hit1/1), +25[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+Function [Frame=[-20,-10;20,10]]   orientations seen: [('left', 'off'), ('left', 'on'), ('right', 'off')]
+   T1  canon=(+0[HIGH(61p)], +35[med(1p)]) n=141
+   T2  canon=(+0[HIGH(62p)], ?<=-30(hit27/73)) n=82
+------------------------------------------------------------------------------------------
+Function [Frame=[-25,-10;25,10]]   orientations seen: [('right', 'off')]
+   T2  canon=(+0[low(1f)], ?) n=1
+------------------------------------------------------------------------------------------
+Function [Frame=[-30,-10;30,10]]   orientations seen: [('right', 'on')]
+   T1  canon=(+0[low(1f)], ?<=+55(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+Function [Frame=[-35,-10;35,10]]   orientations seen: [('right', 'off')]
+   T1  canon=(+0[med(1p)], ?<=+55(hit1/1)) n=1
+   T2  canon=(+0[med(1p)], ?<=-50(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+Function [Frame=[-40,-10;40,10]]   orientations seen: [('right', 'off')]
+   T2  canon=(+0[HIGH(3p)], ?<=-70(hit1/1)) n=3
+------------------------------------------------------------------------------------------
+Function [Frame=[-70,-10;70,10]]   orientations seen: [('right', 'off')]
+   T2  canon=(+0[med(1p)], ?) n=1
+------------------------------------------------------------------------------------------
+Gain   orientations seen: [('down', 'off'), ('down', 'on'), ('left', 'off'), ('left', 'on'), ('right', 'off'), ('right', 'on'), ('up', 'off'), ('up', 'on')]
+   T1  canon=(+0[HIGH(147p)], +30[med(10f)]) n=243
+   T2  canon=(+0[HIGH(56p)], -20[low(1f)]) n=217
+------------------------------------------------------------------------------------------
+Gear   orientations seen: [('down', 'off'), ('down', 'on'), ('up', 'off'), ('up', 'on')]
+   T1  canon=(-40[med(2f)], +0[low(1f)]) n=3
+   T2  canon=(?<=+35(hit1/3), +0[med(3f)]) n=3
+        NOTE: u ambiguous [35.0, 40.0, 45.0]
+------------------------------------------------------------------------------------------
+Goto   orientations seen: [('down', 'off'), ('down', 'on'), ('left', 'off'), ('left', 'on'), ('right', 'off'), ('right', 'on'), ('up', 'off')]
+   T1  canon=(+0[HIGH(60p)], +20[med(1p)]) n=177
+------------------------------------------------------------------------------------------
+Ground   orientations seen: [('down', 'on'), ('left', 'off'), ('right', 'on'), ('up', 'off')]
+   T1  canon=(+0[med(21f)], ?<=-15(hit9/21)) n=21
+------------------------------------------------------------------------------------------
+HeatSink [Frame=[-102,-97;102,97]]   orientations seen: [('left', 'on')]
+   T1  canon=(?, ?) n=1 unexpl=1
+------------------------------------------------------------------------------------------
+HeatSink [Frame=[-107,-107;107,107]]   orientations seen: [('left', 'on')]
+   T1  canon=(?, ?) n=1 unexpl=1
+------------------------------------------------------------------------------------------
+HeatSink [Frame=[-12,-22;12,22]]   orientations seen: [('right', 'on')]
+   T1  canon=(+10[low(1f)], ?<=-40(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+HeatSink [Frame=[-22,-22;22,22]]   orientations seen: [('left', 'on'), ('right', 'off')]
+   T1  canon=(+10[high(2p)], +35[med(2f)]) n=6 unexpl=1
+        NOTE: u votes {10.0: 2, -10.0: 2}
+------------------------------------------------------------------------------------------
+HeatSink [Frame=[-37,-32;37,32]]   orientations seen: [('right', 'off')]
+   T1  canon=(+0[med(24f)], ?<=-60(hit24/24)) n=24
+------------------------------------------------------------------------------------------
+HeatSink [Frame=[-37,-37;37,37]]   orientations seen: [('right', 'off')]
+   T1  canon=(?<=+65(hit1/1), -15[low(1f)]) n=1
+------------------------------------------------------------------------------------------
+HeatSink [Frame=[-37,-52;37,52]]   orientations seen: [('left', 'on'), ('right', 'on')]
+   T1  canon=(?, ?) n=2 unexpl=2
+        NOTE: v ambiguous [-30.0, 15.0]
+------------------------------------------------------------------------------------------
+HeatSink [Frame=[-82,-87;82,87]]   orientations seen: [('left', 'on')]
+   T1  canon=(?, -40[low(1f)]) n=1
+------------------------------------------------------------------------------------------
+HeatSink [Frame=[-92,-102;92,102]]   orientations seen: [('left', 'on')]
+   T1  canon=(?, -60[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+HitCrossing   orientations seen: [('right', 'off')]
+   T2  canon=(+0[HIGH(4p)], ?<=-25(hit4/4)) n=4
+------------------------------------------------------------------------------------------
+Igbt   orientations seen: [('down', 'on'), ('left', 'on'), ('right', 'off'), ('right', 'on'), ('up', 'off')]
+   T1  canon=(+0[med(52f)], -20[med(4f)]) n=56
+   T2  canon=(+0[med(51f)], +20[med(4f)]) n=55
+   T3  canon=(-35[med(1p)], +0[HIGH(14p)]) n=27
+------------------------------------------------------------------------------------------
+IgbtWithDiode   orientations seen: [('up', 'off')]
+   T1  canon=(+0[HIGH(11p)], -20[med(4f)]) n=75
+   T2  canon=(+0[HIGH(12p)], +20[med(4f)]) n=75
+   T3  canon=(-35[HIGH(6p)], +0[HIGH(14p)]) n=25
+------------------------------------------------------------------------------------------
+Inductor   orientations seen: [('down', 'off'), ('down', 'on'), ('left', 'off'), ('left', 'on'), ('right', 'off'), ('right', 'on'), ('up', 'off'), ('up', 'on')]
+   T1  canon=(-0[HIGH(17p)], ?<=-20(hit3/94)) n=108
+   T2  canon=(-0[HIGH(16p)], ?<=+20(hit3/80)) n=102
+------------------------------------------------------------------------------------------
+Inertia   orientations seen: [('down', 'on'), ('up', 'off'), ('up', 'on')]
+   T1  canon=(-45[med(3f)], +0[med(12f)]) n=15
+   T2  canon=(+50[med(6f)], +0[med(7f)]) n=13
+------------------------------------------------------------------------------------------
+Input   orientations seen: [('left', 'off'), ('left', 'on'), ('right', 'off'), ('right', 'on'), ('up', 'off')]
+   T1  canon=(+0[HIGH(177p)], -20[low(1f)]) n=419
+------------------------------------------------------------------------------------------
+Integrator   orientations seen: [('left', 'on'), ('right', 'off')]
+   T1  canon=(+0[HIGH(5p)], +40[low(1f)]) n=6
+        NOTE: u votes {-5.0: 1, 0.0: 5}
+   T2  canon=(+0[HIGH(6p)], -20[low(1f)]) n=37
+   T3  canon=(+5[HIGH(3p)], ?<=+40(hit1/3)) n=3
+   T4  canon=(?<=-30(hit2/2), -0[med(1p)]) n=2
+------------------------------------------------------------------------------------------
+Label   orientations seen: [('up', 'off')]
+   T1  canon=(+0[low(1f)], ?<=+20(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+LogicalOperator [Operator=1,Inputs=2]   orientations seen: [('up', 'off')]
+   T1  canon=(?<=+35(hit5/11), +0[HIGH(6p)]) n=11
+   T2  canon=(?<=-35(hit7/12), -5[HIGH(5p)]) n=12
+   T3  canon=(?<=-35(hit9/17), +5[HIGH(10p)]) n=17
+------------------------------------------------------------------------------------------
+LogicalOperator [Operator=1,Inputs=3]   orientations seen: [('up', 'off')]
+   T2  canon=(?<=-55(hit1/1), -10[med(1p)]) n=1
+   T4  canon=(?<=-40(hit1/1), +10[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+LogicalOperator [Operator=2,Inputs=1]   orientations seen: [('up', 'off')]
+   T1  canon=(?<=+35(hit4/4), +0[HIGH(4p)]) n=4
+------------------------------------------------------------------------------------------
+LogicalOperator [Operator=2,Inputs=2]   orientations seen: [('up', 'off')]
+   T1  canon=(?<=+35(hit1/1), +0[med(1p)]) n=1
+   T2  canon=(?<=-45(hit2/2), -5[high(2p)]) n=2
+   T3  canon=(?<=-40(hit1/3), +5[HIGH(3p)]) n=3
+------------------------------------------------------------------------------------------
+LogicalOperator [Operator=2,Inputs=3]   orientations seen: [('up', 'off')]
+   T2  canon=(?<=-50(hit1/1), -10[med(1p)]) n=1
+   T4  canon=(?<=-50(hit1/1), +10[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+LogicalOperator [Operator=5,Inputs=2]   orientations seen: [('up', 'off')]
+   T2  canon=(?<=-35(hit1/1), -5[med(1p)]) n=1
+   T3  canon=(?<=-35(hit1/1), +5[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+LogicalOperator [Operator=6,Inputs=1]   orientations seen: [('down', 'on'), ('up', 'off'), ('up', 'on')]
+   T1  canon=(?<=+25(hit2/16), +0[HIGH(12p)]) n=16
+   T2  canon=(?<=-35(hit17/19), +0[HIGH(18p)]) n=19
+------------------------------------------------------------------------------------------
+LogicalOperator [Operator=6,Inputs=2]   orientations seen: [('up', 'off'), ('up', 'on')]
+   T1  canon=(?<=+25(hit5/7), +0[HIGH(3p)]) n=7
+   T2  canon=(-30[med(3f)], +0[HIGH(11p)]) n=17
+------------------------------------------------------------------------------------------
+Lookup1D   orientations seen: [('down', 'on'), ('right', 'off'), ('right', 'on')]
+   T1  canon=(+0[HIGH(4p)], ?<=+40(hit3/5)) n=5
+   T2  canon=(+0[med(3f)], ?<=-35(hit1/3)) n=3
+------------------------------------------------------------------------------------------
+Lookup2D   orientations seen: [('left', 'off'), ('right', 'off')]
+   T1  canon=(-5[HIGH(4p)], ?<=+40(hit4/4)) n=4
+   T2  canon=(+5[high(2p)], ?<=+45(hit2/2)) n=2
+------------------------------------------------------------------------------------------
+Lookup3D   orientations seen: [('right', 'off')]
+   T1  canon=(-10[med(1p)], ?<=+40(hit1/1)) n=1
+   T3  canon=(+10[med(1p)], ?<=+40(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+MagneticInterface   orientations seen: [('down', 'off'), ('down', 'on'), ('up', 'off'), ('up', 'on')]
+   T1  canon=(-10[med(6f)], -15[HIGH(12p)]) n=23
+   T2  canon=(-10[high(2p)], +15[HIGH(12p)]) n=22
+   T3  canon=(-0[med(1p)], ?<=-25(hit9/22)) n=22
+   T4  canon=(+0[HIGH(4p)], ?<=+25(hit9/23)) n=23
+------------------------------------------------------------------------------------------
+MagneticPermeance   orientations seen: [('up', 'off')]
+   T1  canon=(+0[high(2p)], ?<=-25(hit3/3)) n=3
+------------------------------------------------------------------------------------------
+MagneticResistance   orientations seen: [('up', 'off')]
+   T2  canon=(+0[med(3f)], ?<=+80(hit3/3)) n=3
+------------------------------------------------------------------------------------------
+ManualSignalSwitch   orientations seen: [('down', 'off'), ('right', 'on')]
+   T2  canon=(-5[med(1p)], ?<=+35(hit1/2)) n=2
+   T3  canon=(+5[med(1p)], ?<=+35(hit1/2)) n=2
+------------------------------------------------------------------------------------------
+ManualSwitch   orientations seen: [('down', 'off')]
+   T2  canon=(-0[HIGH(3p)], ?<=+40(hit1/2)) n=4
+------------------------------------------------------------------------------------------
+Mass   orientations seen: [('right', 'off'), ('up', 'on')]
+   T1  canon=(-35[med(4f)], -0[med(2f)]) n=6
+   T2  canon=(+35[low(1f)], ?<=+0(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+Math   orientations seen: [('up', 'off')]
+   T1  canon=(?<=+25(hit2/10), +0[HIGH(3p)]) n=10
+   T2  canon=(?<=-45(hit1/2), +0[med(1p)]) n=3
+   T3  canon=(-30[low(1f)], +5[med(1p)]) n=2
+------------------------------------------------------------------------------------------
+Memory   orientations seen: [('right', 'on')]
+   T1  canon=(+0[HIGH(3p)], ?<=+35(hit1/3)) n=3
+   T2  canon=(+0[high(2p)], ?<=-65(hit1/1)) n=3
+------------------------------------------------------------------------------------------
+MinMax   orientations seen: [('up', 'off'), ('up', 'on')]
+   T1  canon=(?<=+25(hit4/22), +0[HIGH(19p)]) n=22
+   T2  canon=(-30[med(8f)], -5[HIGH(16p)]) n=27 unexpl=2
+        NOTE: v votes {-5.0: 16, -10.0: 2}
+   T3  canon=(-30[med(8f)], +5[HIGH(18p)]) n=29 unexpl=2
+        NOTE: v votes {5.0: 18, 0.0: 2}
+   T4  canon=(?<=-50(hit2/2), +10[high(2p)]) n=2
+------------------------------------------------------------------------------------------
+ModelReference [Frame=[-20,-30;20,30]]   orientations seen: [('up', 'off')]
+   T5  canon=(?<=-45(hit1/1), +0[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+ModelReference [Frame=[-25,-25;25,25]]   orientations seen: [('up', 'off')]
+   T1  canon=(?<=+35(hit1/1), -15[med(1p)]) n=1
+   T2  canon=(?<=+35(hit1/1), +15[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+Monoflop   orientations seen: [('right', 'on')]
+   T1  canon=(+0[low(1f)], ?<=+40(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+Mosfet   orientations seen: [('right', 'on'), ('up', 'off')]
+   T1  canon=(+0[med(1p)], ?<=-20(hit25/42)) n=43
+   T2  canon=(+0[HIGH(3p)], ?<=+20(hit25/41)) n=42
+   T3  canon=(-35[med(3f)], +0[HIGH(5p)]) n=11
+------------------------------------------------------------------------------------------
+MosfetWithDiode   orientations seen: [('left', 'off'), ('right', 'off'), ('right', 'on'), ('up', 'off')]
+   T1  canon=(+0[HIGH(11p)], ?<=-25(hit1/48)) n=61
+   T2  canon=(+0[HIGH(11p)], ?<=+30(hit4/47)) n=58
+   T3  canon=(-35[med(7f)], +0[HIGH(11p)]) n=24
+------------------------------------------------------------------------------------------
+MutInductor   orientations seen: [('left', 'off'), ('left', 'on')]
+   T1  canon=(+10[low(1f)], ?<=-35(hit1/1)) n=1
+   T2  canon=(+10[med(1p)], ?<=+25(hit1/2)) n=2
+   T3  canon=(?<=-40(hit1/1), -20[med(1p)]) n=1
+   T4  canon=(-10[med(1p)], +20[med(1p)]) n=2
+------------------------------------------------------------------------------------------
+Offset [Frame=[-20,-10;20,10]]   orientations seen: [('right', 'off')]
+   T2  canon=(+0[med(1p)], ?<=-30(hit2/2)) n=2
+------------------------------------------------------------------------------------------
+Output   orientations seen: [('left', 'off'), ('left', 'on'), ('right', 'off'), ('right', 'on')]
+   T1  canon=(+0[HIGH(51p)], +30[med(3f)]) n=136
+------------------------------------------------------------------------------------------
+PeriodicAverage   orientations seen: [('down', 'on'), ('up', 'off')]
+   T1  canon=(?<=+25(hit2/12), +0[HIGH(7p)]) n=13
+   T2  canon=(?<=-35(hit1/3), +0[high(2p)]) n=5
+------------------------------------------------------------------------------------------
+PeriodicImpulseAverage   orientations seen: [('up', 'off')]
+   T1  canon=(?<=+35(hit2/2), +0[high(2p)]) n=2
+   T2  canon=(?<=-35(hit2/2), +0[high(2p)]) n=2
+------------------------------------------------------------------------------------------
+PiSectionLine   orientations seen: [('up', 'off'), ('up', 'on')]
+   T1  canon=(-40[med(2f)], ?<=+0(hit2/2)) n=2
+   T2  canon=(+0[med(2f)], ?<=+60(hit2/2)) n=2
+   T3  canon=(+40[med(2f)], ?<=+0(hit2/2)) n=2
+------------------------------------------------------------------------------------------
+PlecsProbe   orientations seen: [('left', 'on'), ('right', 'off'), ('right', 'on')]
+   T1  canon=(+0[HIGH(49p)], ?<=-30(hit10/58)) n=64
+------------------------------------------------------------------------------------------
+Port   orientations seen: [('down', 'off'), ('down', 'on'), ('left', 'off'), ('left', 'on'), ('right', 'off'), ('right', 'on'), ('up', 'off'), ('up', 'on')]
+   T1  canon=(+0[HIGH(16p)], ?<=-20(hit1/190)) n=257
+------------------------------------------------------------------------------------------
+PositionSensor   orientations seen: [('right', 'off')]
+   T1  canon=(?<=-25(hit1/2), -0[high(2p)]) n=2
+------------------------------------------------------------------------------------------
+Product [IconShape=1,Inputs=*]   orientations seen: [('up', 'off')]
+   T1  canon=(?<=+30(hit1/1), +0[med(1p)]) n=1
+   T2  canon=(?<=-35(hit1/1), +0[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+Product [IconShape=1,Inputs=**]   orientations seen: [('down', 'off'), ('up', 'off')]
+   T1  canon=(+25[med(8f)], +0[low(1f)]) n=9
+   T2  canon=(?<=-45(hit2/10), -5[HIGH(5p)]) n=13
+   T3  canon=(-30[med(8f)], +5[HIGH(7p)]) n=16
+------------------------------------------------------------------------------------------
+Product [IconShape=1,Inputs=**/]   orientations seen: [('up', 'off')]
+   T2  canon=(?<=-40(hit1/1), -10[med(1p)]) n=1
+   T4  canon=(?<=-40(hit1/1), +10[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+Product [IconShape=1,Inputs=*/]   orientations seen: [('down', 'off'), ('down', 'on'), ('up', 'off'), ('up', 'on')]
+   T1  canon=(?<=+25(hit6/10), +0[HIGH(6p)]) n=13
+   T2  canon=(?<=-35(hit4/5), -5[HIGH(5p)]) n=5
+   T3  canon=(-30[med(2f)], +5[HIGH(27p)]) n=32
+------------------------------------------------------------------------------------------
+Product [IconShape=1,Inputs=/*]   orientations seen: [('up', 'off')]
+   T1  canon=(+40[low(1f)], ?<=+0(hit1/1)) n=1
+   T2  canon=(?<=-40(hit1/8), -5[HIGH(4p)]) n=8
+   T3  canon=(?<=-50(hit1/1), +5[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+Product [IconShape=1,Inputs=2]   orientations seen: [('down', 'on'), ('left', 'off'), ('left', 'on'), ('right', 'off'), ('up', 'off'), ('up', 'on')]
+   T1  canon=(?<=+20(hit1/31), +0[HIGH(8p)]) n=32
+   T2  canon=(-30[med(1p)], -5[HIGH(50p)]) n=72
+   T3  canon=(-30[med(2f)], +5[HIGH(54p)]) n=74
+------------------------------------------------------------------------------------------
+Product [IconShape=1,Inputs=3]   orientations seen: [('up', 'off')]
+   T1  canon=(?<=+65(hit3/3), +0[med(3f)]) n=3
+   T2  canon=(?<=-40(hit5/5), -10[HIGH(5p)]) n=5
+   T3  canon=(?, +0[low(1f)]) n=1
+   T4  canon=(?<=-35(hit3/5), +10[HIGH(5p)]) n=5
+------------------------------------------------------------------------------------------
+Product [IconShape=2,Inputs=**|]   orientations seen: [('up', 'off')]
+   T1  canon=(+45[low(1f)], ?<=+0(hit1/1)) n=1
+   T2  canon=(+0[low(1f)], -25[med(1p)]) n=2
+   T3  canon=(-30[low(1f)], ?<=+0(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+Product [IconShape=2,Inputs=|**]   orientations seen: [('up', 'off')]
+   T1  canon=(?<=+20(hit1/3), +0[med(3f)]) n=3
+        NOTE: u ambiguous [20.0, 30.0, 45.0]
+   T2  canon=(?<=-25(hit1/2), +0[med(2f)]) n=2
+        NOTE: u ambiguous [-30.0, -25.0]
+   T3  canon=(+0[med(1p)], +25[med(1p)]) n=5
+------------------------------------------------------------------------------------------
+Product [Inputs=**]   orientations seen: [('up', 'off')]
+   T1  canon=(?, +0[low(1f)]) n=1
+   T2  canon=(?<=-50(hit2/2), -5[med(1p)]) n=2
+   T3  canon=(-30[med(1p)], +5[high(2p)]) n=4
+------------------------------------------------------------------------------------------
+Product [Inputs=*/]   orientations seen: [('up', 'off')]
+   T1  canon=(?<=+25(hit1/3), +0[med(1p)]) n=3
+   T2  canon=(?<=-35(hit1/2), -5[HIGH(3p)]) n=4
+   T3  canon=(?<=-35(hit1/4), +5[HIGH(6p)]) n=7
+------------------------------------------------------------------------------------------
+PulseGenerator   orientations seen: [('right', 'off')]
+   T1  canon=(+0[HIGH(3p)], ?<=-25(hit2/10)) n=12
+------------------------------------------------------------------------------------------
+Reference [Frame=[-10,-10;10,10]]   orientations seen: [('left', 'on'), ('up', 'off')]
+   T1  canon=(?<=+25(hit1/3), +0[high(2p)]) n=4
+   T2  canon=(?<=-20(hit1/1), +0[med(1p)]) n=2
+------------------------------------------------------------------------------------------
+Reference [Frame=[-10,-8;10,8]]   orientations seen: [('left', 'off')]
+   T2  canon=(+0[low(1f)], ?<=+35(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+Reference [Frame=[-100,-70;100,70]]   orientations seen: [('up', 'off')]
+   T4  canon=(?, ?) n=1 unexpl=1
+   T6  canon=(?, ?) n=1 unexpl=1
+------------------------------------------------------------------------------------------
+Reference [Frame=[-15,-15;15,15]]   orientations seen: [('down', 'off'), ('down', 'on'), ('right', 'on'), ('up', 'off'), ('up', 'on')]
+   T1  canon=(+35[med(7f)], -5[HIGH(18p)]) n=72 unexpl=31
+        NOTE: v votes {0.0: 17, -5.0: 18}
+   T2  canon=(-35[med(2f)], +0[HIGH(4p)]) n=42
+   T3  canon=(-30[high(2p)], +5[HIGH(51p)]) n=72
+------------------------------------------------------------------------------------------
+Reference [Frame=[-15,-17;15,0]]   orientations seen: [('right', 'on')]
+   T2  canon=(-45[low(1f)], ?<=+0(hit1/1)) n=1
+   T3  canon=(+0[low(1f)], ?<=+45(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+Reference [Frame=[-15,-8;15,8]]   orientations seen: [('left', 'off'), ('left', 'on')]
+   T1  canon=(-0[med(8f)], ?<=-25(hit1/8)) n=8
+   T2  canon=(+0[med(7f)], ?<=+25(hit1/7)) n=7
+------------------------------------------------------------------------------------------
+Reference [Frame=[-20,-20;20,20]]   orientations seen: [('down', 'on'), ('up', 'off'), ('up', 'on')]
+   T1  canon=(-40[med(8f)], -0[HIGH(9p)]) n=36 unexpl=11
+        NOTE: v votes {-10.0: 6, -0.0: 9, 10.0: 4}
+   T2  canon=(-60[med(6f)], -10[HIGH(10p)]) n=36 unexpl=20
+        NOTE: v votes {-10.0: 10, 10.0: 5, 0.0: 4}
+   T3  canon=(?<=+35(hit1/5), -10[HIGH(4p)]) n=25 unexpl=18
+        NOTE: v votes {0.0: 1, -10.0: 4, 10.0: 1}
+        NOTE: u ambiguous [30.0, 50.0, 60.0]
+   T4  canon=(+0[med(4f)], ?<=+60(hit1/4)) n=4
+------------------------------------------------------------------------------------------
+Reference [Frame=[-20,-50;20,50]]   orientations seen: [('up', 'off')]
+   T2  canon=(+0[med(1p)], ?<=-60(hit1/3)) n=3
+   T3  canon=(+0[med(1p)], ?<=+60(hit1/3)) n=3
+   T4  canon=(+25[low(1f)], +0[low(1f)]) n=2
+   T5  canon=(?<=-40(hit3/3), +30[HIGH(3p)]) n=3
+------------------------------------------------------------------------------------------
+Reference [Frame=[-20,-60;20,60]]   orientations seen: [('up', 'off')]
+   T1  canon=(?<=-40(hit6/6), -20[HIGH(6p)]) n=6
+   T4  canon=(+60[med(6f)], ?<=-40(hit6/6)) n=6
+   T5  canon=(?<=-40(hit6/6), +20[HIGH(6p)]) n=6
+   T6  canon=(+60[med(6f)], ?<=+40(hit6/6)) n=6
+------------------------------------------------------------------------------------------
+Reference [Frame=[-20,-65;20,65]]   orientations seen: [('up', 'off')]
+   T1  canon=(?<=-60(hit1/1), -30[HIGH(3p)]) n=3
+   T2  canon=(?<=+60(hit1/1), +0[med(1p)]) n=2
+   T3  canon=(?<=-75(hit2/2), -50[med(3f)]) n=3
+   T4  canon=(?<=-50(hit1/1), +30[HIGH(3p)]) n=3
+   T5  canon=(?<=-75(hit2/2), +50[med(3f)]) n=3
+   T6  canon=(+0[HIGH(3p)], ?<=-80(hit3/3)) n=3
+   T7  canon=(+0[high(2p)], ?<=+80(hit1/1)) n=3
+------------------------------------------------------------------------------------------
+Reference [Frame=[-25,-15;25,15]]   orientations seen: [('up', 'off')]
+   T1  canon=(-30[med(1p)], -10[high(2p)]) n=3
+   T2  canon=(?<=-55(hit3/3), +0[high(2p)]) n=3
+   T3  canon=(-30[med(1p)], +10[high(2p)]) n=3
+   T4  canon=(-15[low(1f)], ?<=+45(hit1/1)) n=1
+   T5  canon=(?, -10[high(2p)]) n=2
+   T6  canon=(?, +0[high(2p)]) n=2
+   T7  canon=(?, +10[high(2p)]) n=2
+------------------------------------------------------------------------------------------
+Reference [Frame=[-25,-18;25,45]]   orientations seen: [('up', 'off')]
+   T3  canon=(?<=-50(hit1/1), +30[med(1p)]) n=1
+   T4  canon=(?<=+50(hit1/1), +30[med(1p)]) n=1
+   T5  canon=(?<=+75(hit1/1), +40[low(1f)]) n=1
+------------------------------------------------------------------------------------------
+Reference [Frame=[-25,-25;25,25]]   orientations seen: [('down', 'on'), ('left', 'off'), ('left', 'on'), ('up', 'off')]
+   T1  canon=(+10[med(7f)], -10[med(1p)]) n=8
+   T2  canon=(+0[med(7f)], +0[low(1f)]) n=8
+   T3  canon=(-10[med(6f)], +10[med(1p)]) n=8
+   T4  canon=(-15[HIGH(3p)], +0[med(1p)]) n=15 unexpl=6
+   T5  canon=(-0[HIGH(7p)], -0[HIGH(4p)]) n=16
+   T6  canon=(-0[HIGH(6p)], -0[HIGH(3p)]) n=15
+------------------------------------------------------------------------------------------
+Reference [Frame=[-25,-25;25,35]]   orientations seen: [('down', 'on'), ('up', 'off')]
+   T1  canon=(?<=-80(hit1/1), -10[low(1f)]) n=1
+   T2  canon=(?, +0[low(1f)]) n=1
+   T3  canon=(+55[med(3f)], ?<=+30(hit3/3)) n=3
+   T4  canon=(+60[med(5f)], -10[med(1p)]) n=14 unexpl=8
+   T5  canon=(?<=+65(hit1/1), +10[med(1p)]) n=1
+   T6  canon=(?<=+65(hit1/1), +30[low(1f)]) n=1
+------------------------------------------------------------------------------------------
+Reference [Frame=[-25,-45;25,45]]   orientations seen: [('up', 'off')]
+   T1  canon=(?<=+35(hit1/1), +0[med(1p)]) n=1
+   T2  canon=(?<=+65(hit1/1), -15[low(1f)]) n=1
+   T3  canon=(?<=-35(hit1/1), +0[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+Reference [Frame=[-30,-30;30,30]]   orientations seen: [('up', 'off')]
+   T1  canon=(?<=-50(hit1/6), -20[HIGH(7p)]) n=7
+   T2  canon=(?<=-50(hit1/3), +20[HIGH(8p)]) n=8
+   T3  canon=(-45[low(1f)], +0[med(1p)]) n=7
+   T4  canon=(+50[low(1f)], ?<=+0(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+Reference [Frame=[-40,-20;40,20]]   orientations seen: [('down', 'on'), ('up', 'off')]
+   T1  canon=(-55[med(1p)], +0[HIGH(10p)]) n=13
+   T2  canon=(+45[low(1f)], -10[med(1p)]) n=12
+   T5  canon=(+0[low(1f)], ?<=-55(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+Reference [Frame=[-40,-25;40,25]]   orientations seen: [('down', 'on'), ('up', 'off'), ('up', 'on')]
+   T1  canon=(?<=-65(hit1/1), +0[high(2p)]) n=3
+   T2  canon=(?<=+60(hit1/6), +0[med(1p)]) n=8
+   T6  canon=(-55[HIGH(3p)], -15[HIGH(7p)]) n=11
+   T7  canon=(-55[med(3f)], +10[high(2p)]) n=5
+------------------------------------------------------------------------------------------
+Reference [Frame=[-60,-60;60,60]]   orientations seen: [('up', 'off')]
+   T1  canon=(?, -30[med(3f)]) n=3
+   T2  canon=(?<=+70(hit1/3), -5[HIGH(5p)]) n=5
+   T3  canon=(?<=+70(hit4/6), +5[HIGH(4p)]) n=6
+   T4  canon=(?, -55[med(6f)]) n=6
+   T6  canon=(?, +55[med(6f)]) n=6
+   T7  canon=(?<=-5(hit2/3), -30[HIGH(3p)]) n=3
+   T8  canon=(+5[high(2p)], +30[med(1p)]) n=3
+------------------------------------------------------------------------------------------
+Reference [Frame=[-8,-15;8,15]]   orientations seen: [('up', 'off')]
+   T1  canon=(+0[HIGH(14p)], ?<=-25(hit9/14)) n=15
+   T2  canon=(+0[HIGH(12p)], ?<=+25(hit9/10)) n=12
+------------------------------------------------------------------------------------------
+RelationalOperator   orientations seen: [('right', 'off'), ('right', 'on')]
+   T1  canon=(-5[HIGH(21p)], +30[low(1f)]) n=46
+   T2  canon=(+5[HIGH(45p)], +30[med(3f)]) n=75
+   T3  canon=(+0[HIGH(18p)], -20[med(14f)]) n=48
+------------------------------------------------------------------------------------------
+Relay   orientations seen: [('right', 'off'), ('right', 'on')]
+   T1  canon=(+0[HIGH(3p)], ?<=+30(hit1/3)) n=5
+   T2  canon=(+0[HIGH(9p)], ?<=-25(hit7/15)) n=15
+------------------------------------------------------------------------------------------
+Resistor   orientations seen: [('down', 'off'), ('down', 'on'), ('left', 'off'), ('left', 'on'), ('right', 'off'), ('right', 'on'), ('up', 'off'), ('up', 'on')]
+   T1  canon=(+0[HIGH(35p)], -20[med(4f)]) n=161
+   T2  canon=(+0[HIGH(35p)], +20[med(4f)]) n=171
+------------------------------------------------------------------------------------------
+RotationalBacklash   orientations seen: [('up', 'off')]
+   T1  canon=(-50[low(1f)], ?<=+0(hit1/1)) n=1
+   T2  canon=(+45[low(1f)], ?<=+0(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+RotationalClutch   orientations seen: [('right', 'off')]
+   T1  canon=(?<=-75(hit1/1), -0[low(1f)]) n=1
+   T3  canon=(+0[med(1p)], ?<=-70(hit1/1)) n=2
+------------------------------------------------------------------------------------------
+RotationalDamper   orientations seen: [('down', 'on'), ('right', 'off'), ('right', 'on'), ('up', 'off'), ('up', 'on')]
+   T1  canon=(?<=-25(hit2/24), +0[HIGH(13p)]) n=24
+   T2  canon=(?<=+25(hit2/13), +0[HIGH(13p)]) n=13
+------------------------------------------------------------------------------------------
+RotationalFriction   orientations seen: [('right', 'off')]
+   T1  canon=(-35[med(4f)], ?<=-0(hit4/4)) n=4
+------------------------------------------------------------------------------------------
+RotationalPort   orientations seen: [('right', 'off'), ('right', 'on')]
+   T1  canon=(+0[med(7f)], ?<=-40(hit4/7)) n=7
+------------------------------------------------------------------------------------------
+RotationalSpeedSensor   orientations seen: [('down', 'off'), ('down', 'on'), ('right', 'off'), ('right', 'on'), ('up', 'on')]
+   T1  canon=(-20[low(1f)], -0[HIGH(4p)]) n=20
+   T2  canon=(-0[HIGH(5p)], ?<=-25(hit3/9)) n=10
+------------------------------------------------------------------------------------------
+RotationalSpring   orientations seen: [('down', 'on'), ('up', 'off')]
+   T1  canon=(?<=-25(hit2/13), +0[HIGH(13p)]) n=13
+   T2  canon=(?<=+25(hit2/13), +0[HIGH(13p)]) n=13
+------------------------------------------------------------------------------------------
+Saturation   orientations seen: [('left', 'on'), ('right', 'off'), ('right', 'on')]
+   T1  canon=(+0[HIGH(9p)], ?<=+30(hit1/23)) n=24
+   T2  canon=(+0[HIGH(11p)], -20[med(1p)]) n=40
+------------------------------------------------------------------------------------------
+Scope [Nin=1]   orientations seen: [('down', 'on'), ('up', 'off')]
+   T1  canon=(-30[med(2f)], +0[HIGH(16p)]) n=33
+------------------------------------------------------------------------------------------
+Scope [Nin=2]   orientations seen: [('up', 'off')]
+   T1  canon=(-30[med(2f)], -5[HIGH(23p)]) n=33
+   T2  canon=(-30[med(5f)], +5[HIGH(28p)]) n=39
+------------------------------------------------------------------------------------------
+Scope [Nin=3]   orientations seen: [('up', 'off')]
+   T1  canon=(-30[med(1p)], -10[HIGH(13p)]) n=22
+   T2  canon=(?<=-45(hit1/4), +0[HIGH(5p)]) n=12
+   T3  canon=(-30[med(1p)], +10[HIGH(21p)]) n=24
+------------------------------------------------------------------------------------------
+Scope [Nin=4]   orientations seen: [('up', 'off')]
+   T1  canon=(-30[med(3f)], -15[HIGH(9p)]) n=19
+   T2  canon=(?<=-35(hit3/8), -5[HIGH(10p)]) n=11
+   T3  canon=(?<=-35(hit2/11), +5[HIGH(12p)]) n=13
+   T4  canon=(-30[med(1p)], +15[HIGH(12p)]) n=16
+------------------------------------------------------------------------------------------
+Scope [Nin=5]   orientations seen: [('up', 'off')]
+   T1  canon=(?<=-35(hit2/3), -20[HIGH(3p)]) n=3
+   T2  canon=(?<=-55(hit2/3), -10[med(1p)]) n=3
+   T3  canon=(-45[med(2f)], ?<=+0(hit2/2)) n=2
+   T4  canon=(?<=-45(hit3/4), +10[HIGH(4p)]) n=4
+   T5  canon=(?<=-35(hit3/4), +20[HIGH(4p)]) n=4
+------------------------------------------------------------------------------------------
+Scope [Nin=6]   orientations seen: [('up', 'off')]
+   T1  canon=(?<=-45(hit1/1), -25[med(1p)]) n=1
+   T5  canon=(?<=-45(hit1/1), +15[med(1p)]) n=1
+   T6  canon=(?<=-45(hit1/1), +25[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+SignalDemux [Width=2]   orientations seen: [('down', 'off'), ('left', 'off'), ('left', 'on'), ('right', 'off'), ('right', 'on'), ('up', 'off')]
+   T1  canon=(+0[HIGH(8p)], -20[med(2f)]) n=17
+   T2  canon=(-5[HIGH(39p)], ?<=+10(hit19/73)) n=80
+   T3  canon=(+5[HIGH(43p)], +5[med(1p)]) n=76
+------------------------------------------------------------------------------------------
+SignalDemux [Width=3]   orientations seen: [('left', 'off'), ('left', 'on'), ('right', 'off'), ('right', 'on'), ('up', 'off'), ('up', 'on')]
+   T1  canon=(+0[med(7f)], ?<=-30(hit1/7)) n=7
+   T2  canon=(-10[HIGH(7p)], +5[med(1p)]) n=25
+   T3  canon=(+0[HIGH(8p)], ?<=+15(hit3/18)) n=22
+   T4  canon=(+10[HIGH(12p)], +5[HIGH(3p)]) n=27
+------------------------------------------------------------------------------------------
+SignalDemux [Width=4]   orientations seen: [('right', 'on'), ('up', 'on')]
+   T1  canon=(+0[high(2p)], ?<=-25(hit1/3)) n=4
+   T2  canon=(-15[high(2p)], ?<=+10(hit1/2)) n=4
+   T3  canon=(-5[med(1p)], ?<=+15(hit1/2)) n=4
+   T4  canon=(+5[high(2p)], ?<=+15(hit1/1)) n=4
+   T5  canon=(+15[high(2p)], ?<=+10(hit1/3)) n=4
+------------------------------------------------------------------------------------------
+SignalDemux [Width=6]   orientations seen: [('right', 'on')]
+   T2  canon=(-25[HIGH(4p)], ?<=+20(hit1/6)) n=7
+   T3  canon=(-15[HIGH(5p)], ?<=+25(hit1/2)) n=7
+   T4  canon=(-5[HIGH(3p)], ?) n=6
+   T5  canon=(+5[HIGH(5p)], ?<=+15(hit1/5)) n=7
+   T6  canon=(+15[HIGH(5p)], ?<=+25(hit1/3)) n=7
+   T7  canon=(+25[HIGH(5p)], ?<=+15(hit1/2)) n=7
+------------------------------------------------------------------------------------------
+SignalDemux [Width=[1 1 2 1 2]]   orientations seen: [('right', 'on')]
+   T2  canon=(-20[high(2p)], ?<=+30(hit2/2)) n=2
+   T4  canon=(+0[high(2p)], ?<=+30(hit2/2)) n=2
+   T5  canon=(+10[high(2p)], ?<=+20(hit2/2)) n=2
+   T6  canon=(+20[high(2p)], ?<=+10(hit2/2)) n=2
+------------------------------------------------------------------------------------------
+SignalDemux [Width=[1 1 2]]   orientations seen: [('right', 'on')]
+   T4  canon=(+10[med(1p)], ?<=+15(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+SignalDemux [Width=[2 1 2 1]]   orientations seen: [('right', 'on')]
+   T2  canon=(-15[med(1p)], ?<=+10(hit1/1)) n=1
+   T3  canon=(-5[med(1p)], ?<=+15(hit1/1)) n=1
+   T5  canon=(+15[med(1p)], ?<=+15(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+SignalDemux [Width=[2 1]]   orientations seen: [('right', 'on')]
+   T1  canon=(+0[low(1f)], ?<=-40(hit1/1)) n=1
+   T3  canon=(+5[med(1p)], ?<=+10(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+SignalDemux [Width=[2 2 2]]   orientations seen: [('right', 'off'), ('right', 'on')]
+   T2  canon=(-10[high(2p)], ?<=+15(hit2/2)) n=2
+   T3  canon=(+0[med(1p)], ?) n=1
+   T4  canon=(+10[high(2p)], ?<=+15(hit1/1)) n=2
+------------------------------------------------------------------------------------------
+SignalDemux [Width=[3 1 3 2]]   orientations seen: [('right', 'on')]
+   T2  canon=(-15[high(2p)], ?<=+35(hit2/2)) n=2
+   T5  canon=(+15[med(2f)], ?<=+25(hit2/2)) n=2
+------------------------------------------------------------------------------------------
+SignalDemux [Width=[3 2 3]]   orientations seen: [('right', 'on')]
+   T2  canon=(-10[med(2f)], ?<=+40(hit2/2)) n=2
+   T3  canon=(+0[med(2f)], ?<=+30(hit2/2)) n=2
+   T4  canon=(+10[high(2p)], ?<=+20(hit2/2)) n=2
+------------------------------------------------------------------------------------------
+SignalDemux [Width=[3 3]]   orientations seen: [('down', 'on'), ('right', 'on')]
+   T2  canon=(-5[low(1f)], ?<=+10(hit1/1)) n=1
+   T3  canon=(+5[med(1p)], ?) n=1
+------------------------------------------------------------------------------------------
+SignalDemux [Width=[4 4]]   orientations seen: [('down', 'on')]
+   T3  canon=(+5[med(1p)], ?) n=1
+------------------------------------------------------------------------------------------
+SignalDemux [Width=[5 5]]   orientations seen: [('down', 'on')]
+   T3  canon=(+5[med(1p)], ?) n=1
+------------------------------------------------------------------------------------------
+SignalDemux [Width=[6 2 2]]   orientations seen: [('right', 'on')]
+   T2  canon=(-10[high(2p)], ?<=+45(hit2/2)) n=2
+   T4  canon=(+10[med(2f)], ?<=+15(hit2/2)) n=2
+------------------------------------------------------------------------------------------
+SignalDemux [Width=[num_sm num_sm num_sm num_sm]]   orientations seen: [('up', 'on')]
+   T1  canon=(+0[med(3f)], ?<=-75(hit3/3)) n=3
+   T2  canon=(-15[med(3f)], ?) n=3
+   T4  canon=(+5[HIGH(3p)], ?<=+40(hit3/3)) n=3
+   T5  canon=(+15[HIGH(3p)], ?<=+30(hit3/3)) n=3
+------------------------------------------------------------------------------------------
+SignalDemux [Width=[num_sm num_sm]]   orientations seen: [('right', 'off'), ('right', 'on')]
+   T2  canon=(-5[HIGH(9p)], ?<=+10(hit6/9)) n=9
+   T3  canon=(+5[HIGH(9p)], ?<=+10(hit6/9)) n=9
+------------------------------------------------------------------------------------------
+SignalDemux [Width=[phase phase]]   orientations seen: [('down', 'on')]
+   T3  canon=(+5[med(1p)], ?) n=1
+------------------------------------------------------------------------------------------
+SignalMux [Width=2]   orientations seen: [('down', 'off'), ('left', 'off'), ('left', 'on'), ('right', 'off'), ('right', 'on')]
+   T1  canon=(+0[HIGH(26p)], ?<=-10(hit1/44)) n=45
+   T2  canon=(-5[HIGH(100p)], +15[med(1p)]) n=135
+   T3  canon=(+5[HIGH(82p)], +15[HIGH(4p)]) n=122
+------------------------------------------------------------------------------------------
+SignalMux [Width=3]   orientations seen: [('left', 'on'), ('right', 'off'), ('right', 'on')]
+   T1  canon=(-0[med(1p)], ?<=-10(hit1/3)) n=3
+   T2  canon=(-10[HIGH(11p)], +15[low(1f)]) n=17
+   T3  canon=(+0[HIGH(5p)], ?<=+25(hit2/4)) n=6
+   T4  canon=(+10[HIGH(15p)], +15[low(1f)]) n=18
+------------------------------------------------------------------------------------------
+SignalMux [Width=4]   orientations seen: [('right', 'off')]
+   T2  canon=(-15[med(1p)], +15[HIGH(3p)]) n=4
+   T3  canon=(-5[HIGH(4p)], ?<=+25(hit3/4)) n=4
+   T4  canon=(+5[med(1p)], ?<=+30(hit1/1)) n=1
+   T5  canon=(+15[HIGH(4p)], ?<=+20(hit1/4)) n=4
+------------------------------------------------------------------------------------------
+SignalMux [Width=6]   orientations seen: [('right', 'off')]
+   T2  canon=(-25[med(1p)], +15[low(1f)]) n=2
+   T3  canon=(-15[high(2p)], ?<=+20(hit1/2)) n=2
+   T4  canon=(-5[med(1p)], ?<=+25(hit1/1)) n=1
+   T5  canon=(+5[high(2p)], ?<=+25(hit1/2)) n=2
+   T6  canon=(+15[high(2p)], ?<=+20(hit1/2)) n=2
+   T7  canon=(+25[med(1p)], +15[low(1f)]) n=2
+------------------------------------------------------------------------------------------
+SignalMux [Width=[1 1 1 3]]   orientations seen: [('left', 'on')]
+   T2  canon=(-15[med(5f)], ?) n=5
+   T3  canon=(-5[med(5f)], ?) n=5
+   T4  canon=(+5[med(5f)], ?) n=5
+   T5  canon=(+15[HIGH(5p)], ?<=+20(hit3/5)) n=5
+------------------------------------------------------------------------------------------
+SignalMux [Width=[1 1 1 6]]   orientations seen: [('left', 'on')]
+   T1  canon=(+0[med(2f)], ?<=-60(hit2/2)) n=2
+   T2  canon=(-15[med(2f)], ?) n=2
+   T3  canon=(-5[med(2f)], ?) n=2
+   T4  canon=(+5[med(2f)], ?) n=2
+   T5  canon=(+15[high(2p)], ?<=+20(hit2/2)) n=2
+------------------------------------------------------------------------------------------
+SignalMux [Width=[1 2]]   orientations seen: [('left', 'on'), ('right', 'off')]
+   T2  canon=(-5[med(2f)], +15[high(2p)]) n=6
+   T3  canon=(+25[med(2f)], ?<=+15(hit2/2)) n=2
+------------------------------------------------------------------------------------------
+SignalMux [Width=[2 1 1]]   orientations seen: [('right', 'off')]
+   T3  canon=(+0[high(2p)], ?<=+35(hit2/2)) n=2
+   T4  canon=(+10[high(2p)], ?<=+25(hit2/2)) n=2
+------------------------------------------------------------------------------------------
+SignalMux [Width=[2 1]]   orientations seen: [('right', 'off')]
+   T1  canon=(+0[med(1p)], ?<=-25(hit1/1)) n=1
+   T2  canon=(-5[med(1p)], +15[low(1f)]) n=2
+   T3  canon=(+5[med(1p)], +15[low(1f)]) n=2
+------------------------------------------------------------------------------------------
+SignalMux [Width=[2 2 2]]   orientations seen: [('right', 'off')]
+   T2  canon=(-10[med(1p)], ?<=+35(hit1/1)) n=1
+   T4  canon=(+10[med(1p)], ?<=+35(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+SignalMux [Width=[2 2]]   orientations seen: [('right', 'off')]
+   T1  canon=(+0[low(1f)], ?<=-15(hit1/1)) n=1
+   T2  canon=(-5[HIGH(8p)], +15[med(3f)]) n=12
+   T3  canon=(+5[HIGH(6p)], +15[med(3f)]) n=12
+------------------------------------------------------------------------------------------
+SignalMux [Width=[2,1,2,2]]   orientations seen: [('right', 'off')]
+   T2  canon=(-15[HIGH(8p)], ?<=+35(hit8/8)) n=8
+   T3  canon=(-5[HIGH(8p)], ?<=+45(hit8/8)) n=8
+   T4  canon=(+5[HIGH(8p)], ?<=+45(hit8/8)) n=8
+   T5  canon=(+15[HIGH(8p)], ?<=+35(hit8/8)) n=8
+------------------------------------------------------------------------------------------
+SignalMux [Width=[3 1 1]]   orientations seen: [('right', 'off')]
+   T1  canon=(+0[low(1f)], ?<=-20(hit1/1)) n=1
+   T3  canon=(+0[HIGH(3p)], ?<=+25(hit1/3)) n=3
+   T4  canon=(+10[high(2p)], +15[low(1f)]) n=3
+------------------------------------------------------------------------------------------
+SignalMux [Width=[3 1]]   orientations seen: [('down', 'off'), ('right', 'off')]
+   T1  canon=(+0[med(5f)], ?<=-10(hit1/5)) n=5
+   T2  canon=(-5[high(2p)], ?<=+40(hit2/5)) n=5
+   T3  canon=(+5[HIGH(3p)], ?<=+20(hit1/5)) n=5
+------------------------------------------------------------------------------------------
+SignalMux [Width=[3 3]]   orientations seen: [('right', 'off')]
+   T1  canon=(+0[med(3f)], ?<=-15(hit3/3)) n=3
+   T2  canon=(-5[HIGH(4p)], ?<=+20(hit1/9)) n=10
+   T3  canon=(+5[HIGH(5p)], ?<=+20(hit4/8)) n=9
+------------------------------------------------------------------------------------------
+SignalMux [Width=[4 4]]   orientations seen: [('right', 'off')]
+   T2  canon=(-5[med(1p)], ?<=+25(hit1/1)) n=1
+   T3  canon=(+5[med(1p)], ?<=+25(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+SignalMux [Width=[5 5]]   orientations seen: [('right', 'off')]
+   T2  canon=(-5[med(1p)], ?<=+25(hit1/1)) n=1
+   T3  canon=(+5[med(1p)], ?<=+25(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+SignalMux [Width=[6 1]]   orientations seen: [('right', 'off')]
+   T2  canon=(-5[med(1p)], ?<=+20(hit1/1)) n=1
+   T3  canon=(+5[med(1p)], ?<=+20(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+SignalMux [Width=[num_module num_module 1]]   orientations seen: [('right', 'off')]
+   T2  canon=(-10[HIGH(6p)], ?<=+25(hit6/6)) n=6
+   T4  canon=(+10[HIGH(6p)], ?<=+25(hit6/6)) n=6
+------------------------------------------------------------------------------------------
+SignalMux [Width=[num_sm num_sm num_sm num_sm num_sm num_sm]]   orientations seen: [('right', 'off')]
+   T1  canon=(+0[low(1f)], ?<=-20(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+SignalMux [Width=[num_sm num_sm num_sm num_sm]]   orientations seen: [('right', 'off')]
+   T2  canon=(-15[HIGH(3p)], ?<=+80(hit3/3)) n=3
+   T3  canon=(-5[HIGH(3p)], ?<=+20(hit3/3)) n=3
+   T4  canon=(+5[HIGH(3p)], ?<=+20(hit3/3)) n=3
+   T5  canon=(+15[HIGH(3p)], ?<=+80(hit3/3)) n=3
+------------------------------------------------------------------------------------------
+SignalMux [Width=[num_sm num_sm]]   orientations seen: [('right', 'on')]
+   T2  canon=(-5[HIGH(6p)], ?<=+20(hit6/6)) n=6
+   T3  canon=(+5[HIGH(6p)], ?<=+20(hit6/6)) n=6
+------------------------------------------------------------------------------------------
+SignalMux [Width=[phase phase]]   orientations seen: [('right', 'off')]
+   T2  canon=(-5[med(1p)], ?<=+20(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+SignalSelector   orientations seen: [('left', 'on'), ('right', 'off'), ('right', 'on')]
+   T1  canon=(+0[HIGH(5p)], +30[low(1f)]) n=14
+   T2  canon=(+0[HIGH(12p)], ?<=-25(hit2/8)) n=14
+------------------------------------------------------------------------------------------
+SignalSwitch   orientations seen: [('left', 'on'), ('right', 'off')]
+   T1  canon=(-0[HIGH(6p)], ?<=-25(hit2/9)) n=9
+   T2  canon=(-5[HIGH(20p)], +30[high(2p)]) n=26
+   T3  canon=(+5[HIGH(28p)], +30[med(5f)]) n=33
+   T4  canon=(-30[med(1p)], -0[HIGH(5p)]) n=40
+------------------------------------------------------------------------------------------
+Signum   orientations seen: [('right', 'off'), ('right', 'on')]
+   T1  canon=(+0[high(2p)], ?<=+35(hit2/2)) n=2
+   T2  canon=(+0[med(1p)], ?) n=1
+------------------------------------------------------------------------------------------
+SineGenerator   orientations seen: [('right', 'off')]
+   T1  canon=(+0[HIGH(5p)], ?<=-40(hit4/7)) n=7
+------------------------------------------------------------------------------------------
+SmallSignalPerturbation   orientations seen: [('left', 'on'), ('right', 'on')]
+   T1  canon=(+0[low(1f)], ?<=-35(hit1/1)) n=1
+   T2  canon=(+0[med(1p)], ?<=+35(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+SmallSignalResponse   orientations seen: [('right', 'off')]
+   T1  canon=(+0[med(4f)], ?<=+30(hit1/2)) n=5 unexpl=1
+   T2  canon=(-5[low(1f)], ?) n=1
+------------------------------------------------------------------------------------------
+Step   orientations seen: [('left', 'on'), ('right', 'off'), ('right', 'on')]
+   T1  canon=(+0[HIGH(11p)], ?<=-25(hit6/32)) n=32
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-10,-10;10,10]]   orientations seen: [('left', 'on'), ('right', 'off')]
+   T1  canon=(-0[med(1p)], ?<=-45(hit2/2)) n=2
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-10,-20;10,20]]   orientations seen: [('down', 'on'), ('up', 'off')]
+   T1  canon=(-0[high(2p)], ?<=-30(hit4/5)) n=5
+   T2  canon=(-0[HIGH(3p)], ?<=+30(hit4/5)) n=5
+   T3  canon=(-30[med(3f)], +0[med(1p)]) n=5 unexpl=1
+        NOTE: v votes {0.0: 1, 10.0: 1}
+   T4  canon=(-25[low(1f)], +0[high(2p)]) n=3
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-120,-75;120,75]]   orientations seen: [('up', 'off')]
+   T1  canon=(?, -60[low(1f)]) n=1
+   T2  canon=(?, +60[low(1f)]) n=1
+   T3  canon=(?, -60[low(1f)]) n=1
+   T4  canon=(?, +60[low(1f)]) n=1
+   T5  canon=(-5[low(1f)], ?) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-140,-60;140,60]]   orientations seen: [('up', 'off')]
+   T1  canon=(?, +0[med(2f)]) n=2
+   T2  canon=(+70[med(1p)], ?) n=2
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-15,-10;15,10]]   orientations seen: [('up', 'off')]
+   T1  canon=(?<=+30(hit1/2), +0[med(1p)]) n=2
+   T2  canon=(?<=-35(hit1/1), +0[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-15,-15;15,15]]   orientations seen: [('down', 'off'), ('down', 'on'), ('up', 'off')]
+   T1  canon=(-0[med(4f)], +0[HIGH(4p)]) n=11 unexpl=2
+        NOTE: v votes {0.0: 4, -5.0: 1}
+   T2  canon=(-45[low(1f)], +0[HIGH(13p)]) n=16
+   T3  canon=(+25[low(1f)], +5[high(2p)]) n=4 unexpl=1
+        NOTE: v votes {5.0: 2, 0.0: 1}
+   T4  canon=(?<=-40(hit1/1), -5[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-20,-10;20,10]]   orientations seen: [('down', 'off'), ('down', 'on'), ('left', 'off'), ('left', 'on'), ('right', 'off'), ('right', 'on'), ('up', 'off')]
+   T1  canon=(+0[high(2p)], +0[med(10f)]) n=14
+   T2  canon=(-0[high(2p)], +0[HIGH(8p)]) n=13
+   T3  canon=(-30[med(4f)], ?<=+0(hit4/4)) n=4
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-20,-15;20,15]]   orientations seen: [('up', 'off')]
+   T1  canon=(+0[low(1f)], +10[high(2p)]) n=3
+   T2  canon=(?<=-55(hit2/2), +0[high(2p)]) n=2
+   T3  canon=(+0[low(1f)], -10[high(2p)]) n=3
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-20,-20;20,20]]   orientations seen: [('down', 'on'), ('right', 'off'), ('right', 'on'), ('up', 'off'), ('up', 'on')]
+   T1  canon=(+0[HIGH(5p)], +0[HIGH(6p)]) n=47 unexpl=3
+        NOTE: v votes {-10.0: 2, 0.0: 6}
+   T2  canon=(+0[HIGH(6p)], +10[HIGH(3p)]) n=44 unexpl=14
+        NOTE: v votes {10.0: 3, -10.0: 1, 0.0: 1}
+   T3  canon=(+0[HIGH(11p)], -10[HIGH(3p)]) n=59 unexpl=2
+        NOTE: v votes {-10.0: 3, 10.0: 1}
+   T4  canon=(+0[med(1p)], -5[low(1f)]) n=2
+   T5  canon=(-35[med(1p)], ?<=+0(hit1/2)) n=2
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-20,-30;20,30]]   orientations seen: [('up', 'off')]
+   T5  canon=(?<=-45(hit1/1), +0[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-25,-10;25,10]]   orientations seen: [('up', 'off')]
+   T1  canon=(?<=+35(hit1/1), +0[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-25,-15;25,15]]   orientations seen: [('left', 'on'), ('right', 'off'), ('up', 'off')]
+   T1  canon=(-0[med(1p)], ?<=+55(hit1/1)) n=1
+   T3  canon=(+0[med(1p)], ?<=-40(hit4/5)) n=5
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-25,-20;25,20]]   orientations seen: [('down', 'off'), ('down', 'on'), ('up', 'off')]
+   T1  canon=(?<=-50(hit2/3), +10[HIGH(3p)]) n=15 unexpl=12
+        NOTE: v votes {10.0: 3, 5.0: 1, -10.0: 3, 0.0: 1}
+        NOTE: u ambiguous [-55.0, 35.0, 40.0]
+   T2  canon=(+40[med(8f)], +10[HIGH(6p)]) n=22 unexpl=7
+        NOTE: v votes {5.0: 1, 0.0: 1, 10.0: 6, -10.0: 1}
+   T3  canon=(-40[med(8f)], -10[high(2p)]) n=21 unexpl=10
+        NOTE: v votes {-5.0: 1, -10.0: 2, 10.0: 2, 0.0: 2}
+   T4  canon=(+45[med(3f)], -5[high(2p)]) n=10 unexpl=3
+        NOTE: v votes {-5.0: 2, 10.0: 1, -10.0: 1}
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-25,-25;25,25]]   orientations seen: [('down', 'on'), ('right', 'off'), ('up', 'off')]
+   T1  canon=(?<=+35(hit1/2), -15[high(2p)]) n=4 unexpl=2
+        NOTE: v votes {-15.0: 2, -10.0: 2}
+        NOTE: u ambiguous [-55.0, -50.0]
+   T2  canon=(?<=+35(hit1/3), +15[HIGH(3p)]) n=3
+   T3  canon=(+10[med(1p)], +10[med(1p)]) n=7 unexpl=5
+   T4  canon=(-0[HIGH(5p)], ?<=-35(hit1/5)) n=10 unexpl=5
+        NOTE: u votes {-0.0: 5, -10.0: 1}
+        NOTE: v ambiguous [40.0, 45.0]
+   T5  canon=(-0[HIGH(9p)], ?<=+40(hit1/9)) n=9
+   T6  canon=(-0[high(2p)], ?<=+50(hit1/4)) n=5 unexpl=1
+   T7  canon=(+60[low(1f)], ?<=+0(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-25,-30;25,30]]   orientations seen: [('up', 'off')]
+   T4  canon=(-15[low(1f)], ?<=+45(hit1/1)) n=1
+   T8  canon=(?<=+65(hit1/1), +5[low(1f)]) n=1
+   T9  canon=(?<=+75(hit1/1), +15[low(1f)]) n=1
+   T10 canon=(?, +25[low(1f)]) n=1
+   T11 canon=(+15[low(1f)], ?<=+45(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-25,-35;25,35]]   orientations seen: [('up', 'on')]
+   T1  canon=(+40[med(2f)], ?<=+0(hit2/2)) n=2
+   T2  canon=(?<=-45(hit2/2), -15[high(2p)]) n=2
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-30,-15;30,15]]   orientations seen: [('left', 'off'), ('up', 'off'), ('up', 'on')]
+   T1  canon=(-0[med(1p)], -40[low(1f)]) n=2
+        NOTE: u votes {-0.0: 1, 10.0: 1}
+   T2  canon=(-45[med(6f)], ?<=-0(hit6/6)) n=7 unexpl=1
+   T3  canon=(+40[low(1f)], ?<=+5(hit1/1)) n=1
+   T4  canon=(-10[med(1p)], ?<=-30(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-30,-20;30,20]]   orientations seen: [('down', 'off'), ('left', 'off'), ('up', 'off'), ('up', 'on')]
+   T1  canon=(+0[high(2p)], -10[med(1p)]) n=10 unexpl=7
+   T2  canon=(-45[high(2p)], -10[HIGH(6p)]) n=13 unexpl=3
+        NOTE: u votes {-45.0: 2, -10.0: 1}
+        NOTE: v votes {10.0: 2, -10.0: 6}
+   T3  canon=(-0[med(1p)], -0[HIGH(6p)]) n=13 unexpl=3
+        NOTE: v votes {-0.0: 6, 10.0: 1}
+   T4  canon=(+10[med(1p)], +10[HIGH(3p)]) n=5 unexpl=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-30,-30;30,30]]   orientations seen: [('up', 'off'), ('up', 'on')]
+   T1  canon=(-45[med(1p)], +0[HIGH(3p)]) n=16 unexpl=8
+        NOTE: v votes {-20.0: 2, 0.0: 3, 15.0: 1}
+   T2  canon=(+10[med(3f)], -20[HIGH(3p)]) n=14 unexpl=5
+        NOTE: v votes {20.0: 2, -20.0: 3, -15.0: 1, -25.0: 1}
+   T3  canon=(-45[med(2f)], +20[HIGH(3p)]) n=12 unexpl=4
+        NOTE: v votes {-20.0: 2, 20.0: 3, -10.0: 1, 10.0: 1}
+   T4  canon=(-50[med(6f)], +0[HIGH(3p)]) n=12 unexpl=3
+        NOTE: v votes {20.0: 2, 5.0: 1, 0.0: 3}
+   T5  canon=(?<=+40(hit1/8), +20[high(2p)]) n=10 unexpl=2
+        NOTE: u ambiguous [-5.0, 0.0]
+   T6  canon=(?<=-45(hit1/3), -20[HIGH(4p)]) n=4
+   T7  canon=(?<=-45(hit1/2), +20[HIGH(3p)]) n=5 unexpl=2
+        NOTE: u ambiguous [0.0, 20.0]
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-30,-35;30,35]]   orientations seen: [('up', 'off')]
+   T4  canon=(?, +25[HIGH(3p)]) n=3
+   T5  canon=(?, -25[HIGH(3p)]) n=3
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-30,-40;30,40]]   orientations seen: [('up', 'off')]
+   T1  canon=(?<=-50(hit1/2), -30[high(2p)]) n=4 unexpl=2
+        NOTE: v votes {-30.0: 2, -25.0: 1}
+   T2  canon=(-45[med(2f)], +30[med(1p)]) n=4 unexpl=1
+   T3  canon=(-45[low(1f)], +30[high(2p)]) n=5 unexpl=1
+   T4  canon=(+0[low(1f)], +15[med(1p)]) n=3 unexpl=1
+   T5  canon=(?<=-65(hit1/1), +0[med(1p)]) n=4 unexpl=3
+        NOTE: v votes {0.0: 1, -30.0: 1, 5.0: 1}
+        NOTE: u ambiguous [-50.0, 15.0, 55.0]
+   T6  canon=(?<=-60(hit1/2), -15[high(2p)]) n=2
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-30,-60;30,60]]   orientations seen: [('up', 'off')]
+   T6  canon=(+40[low(1f)], ?<=+10(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-35,-10;35,10]]   orientations seen: [('down', 'on'), ('up', 'off')]
+   T1  canon=(?<=+55(hit1/2), +0[HIGH(4p)]) n=4
+   T2  canon=(-55[low(1f)], ?<=+0(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-35,-15;35,15]]   orientations seen: [('down', 'off'), ('up', 'off')]
+   T1  canon=(?<=+40(hit1/2), -0[med(1p)]) n=2
+   T2  canon=(?<=+50(hit1/1), -0[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-35,-20;35,20]]   orientations seen: [('down', 'off'), ('down', 'on'), ('up', 'off'), ('up', 'on')]
+   T1  canon=(+45[low(1f)], -10[med(1p)]) n=2
+   T2  canon=(?<=-55(hit2/6), +10[HIGH(3p)]) n=9 unexpl=2
+        NOTE: v votes {10.0: 3, -10.0: 1}
+        NOTE: u ambiguous [-55.0, 55.0]
+   T3  canon=(+55[med(4f)], +10[high(2p)]) n=8 unexpl=2
+        NOTE: v votes {10.0: 2, 0.0: 2, -10.0: 1}
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-35,-25;35,25]]   orientations seen: [('up', 'off')]
+   T1  canon=(?<=-60(hit8/8), -15[HIGH(8p)]) n=8
+   T2  canon=(?, -5[HIGH(8p)]) n=8
+   T3  canon=(?<=-60(hit7/8), +5[HIGH(8p)]) n=10 unexpl=2
+   T4  canon=(-50[med(1p)], ?<=+50(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-35,-30;35,30]]   orientations seen: [('up', 'off')]
+   T1  canon=(+55[low(1f)], -20[med(1p)]) n=7 unexpl=5
+   T2  canon=(-55[low(1f)], -20[HIGH(4p)]) n=9 unexpl=2
+        NOTE: v votes {20.0: 2, -20.0: 4}
+   T3  canon=(+60[low(1f)], +20[high(2p)]) n=4 unexpl=1
+        NOTE: v votes {20.0: 2, 0.0: 1}
+   T4  canon=(?<=-60(hit4/4), +20[HIGH(4p)]) n=7 unexpl=3
+        NOTE: v votes {0.0: 1, 20.0: 4}
+   T5  canon=(?, +0[med(1p)]) n=1
+   T6  canon=(?<=-55(hit1/1), -20[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-35,-40;35,40]]   orientations seen: [('down', 'off'), ('up', 'off'), ('up', 'on')]
+   T1  canon=(?<=+50(hit4/5), -0[HIGH(5p)]) n=11 unexpl=5
+        NOTE: v votes {-0.0: 5, 10.0: 2}
+        NOTE: u ambiguous [50.0, 55.0]
+   T2  canon=(-55[med(2f)], +30[HIGH(3p)]) n=10 unexpl=5
+   T3  canon=(?<=-75(hit2/2), -10[HIGH(3p)]) n=10 unexpl=7
+        NOTE: v votes {-20.0: 1, -10.0: 3, 30.0: 1}
+   T4  canon=(-55[low(1f)], ?<=+30(hit1/1)) n=1
+   T5  canon=(-50[med(1p)], +10[HIGH(3p)]) n=7 unexpl=3
+   T6  canon=(?<=+75(hit2/2), +30[med(3f)]) n=3
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-35,-45;35,45]]   orientations seen: [('up', 'off')]
+   T2  canon=(?<=-55(hit1/1), -15[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-35,-50;35,50]]   orientations seen: [('up', 'off')]
+   T1  canon=(+45[low(1f)], +0[HIGH(6p)]) n=8
+   T2  canon=(-55[low(1f)], +40[HIGH(3p)]) n=8 unexpl=4
+        NOTE: v votes {20.0: 1, 40.0: 3}
+   T3  canon=(?, -20[HIGH(4p)]) n=7 unexpl=3
+   T5  canon=(?<=-65(hit1/1), +20[HIGH(3p)]) n=7 unexpl=4
+        NOTE: v votes {0.0: 1, 20.0: 3}
+   T6  canon=(?<=-75(hit1/1), +0[HIGH(3p)]) n=8 unexpl=5
+        NOTE: v votes {40.0: 1, 0.0: 3}
+   T8  canon=(+55[low(1f)], ?<=+0(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-35,-55;35,55]]   orientations seen: [('up', 'off')]
+   T2  canon=(?, +10[med(1p)]) n=1
+   T5  canon=(?, +10[med(1p)]) n=1
+   T6  canon=(?, -35[med(1p)]) n=1
+   T7  canon=(?, +35[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-35,-60;35,60]]   orientations seen: [('up', 'on')]
+   T1  canon=(+55[low(1f)], ?<=+0(hit1/1)) n=1
+   T2  canon=(?, +10[med(1p)]) n=1
+   T3  canon=(?, +50[med(1p)]) n=1
+   T5  canon=(?, +30[med(1p)]) n=1
+   T6  canon=(?<=-65(hit1/1), -30[med(1p)]) n=1
+   T7  canon=(?, -10[low(1f)]) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-40,-10;40,10]]   orientations seen: [('up', 'off'), ('up', 'on')]
+   T2  canon=(?<=-70(hit3/3), +0[high(2p)]) n=3
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-40,-15;40,15]]   orientations seen: [('down', 'on'), ('up', 'off')]
+   T1  canon=(-55[med(4f)], -5[high(2p)]) n=7 unexpl=1
+        NOTE: v votes {0.0: 1, -5.0: 2}
+   T2  canon=(-55[med(4f)], -5[low(1f)]) n=5
+   T3  canon=(?<=+50(hit4/5), +5[HIGH(5p)]) n=5
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-40,-20;40,20]]   orientations seen: [('down', 'on'), ('left', 'off'), ('up', 'off'), ('up', 'on')]
+   T1  canon=(?<=-65(hit1/3), -10[HIGH(4p)]) n=8 unexpl=3
+   T2  canon=(-55[high(2p)], +10[HIGH(9p)]) n=17 unexpl=5
+        NOTE: v votes {0.0: 1, 10.0: 9, -10.0: 1}
+   T3  canon=(+0[med(4f)], -10[high(2p)]) n=9 unexpl=3
+        NOTE: v votes {-10.0: 2, 0.0: 1, 10.0: 1}
+   T4  canon=(?<=-65(hit1/1), +10[med(1p)]) n=2 unexpl=1
+        NOTE: v votes {10.0: 1, -10.0: 1}
+   T5  canon=(+0[low(1f)], ?<=-40(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-40,-25;40,25]]   orientations seen: [('up', 'off')]
+   T1  canon=(+50[low(1f)], -5[med(1p)]) n=2
+   T2  canon=(?, +0[low(1f)]) n=1
+   T3  canon=(+0[low(1f)], ?<=+50(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-40,-30;40,30]]   orientations seen: [('down', 'on'), ('up', 'off')]
+   T1  canon=(+50[med(3f)], -20[HIGH(4p)]) n=9 unexpl=2
+        NOTE: v votes {10.0: 1, -20.0: 4, -10.0: 1}
+   T2  canon=(?<=-60(hit3/3), -20[HIGH(3p)]) n=5 unexpl=2
+        NOTE: v votes {-15.0: 1, 10.0: 1, -20.0: 3}
+   T3  canon=(+60[low(1f)], +20[HIGH(4p)]) n=10 unexpl=1
+        NOTE: v votes {20.0: 4, 10.0: 1, -10.0: 1}
+   T4  canon=(-55[high(2p)], +20[med(1p)]) n=11 unexpl=8
+   T5  canon=(?<=+50(hit4/4), +20[HIGH(4p)]) n=7 unexpl=3
+        NOTE: v votes {20.0: 4, -10.0: 3}
+   T6  canon=(+50[low(1f)], +10[HIGH(3p)]) n=4
+        NOTE: v votes {-20.0: 1, 10.0: 3}
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-40,-40;40,40]]   orientations seen: [('up', 'off')]
+   T1  canon=(-60[low(1f)], -20[med(1p)]) n=12 unexpl=8
+        NOTE: v votes {-20.0: 1, 20.0: 1, -30.0: 1, 30.0: 1}
+   T2  canon=(-60[low(1f)], -20[HIGH(6p)]) n=11 unexpl=4
+        NOTE: v votes {-20.0: 6, -30.0: 3}
+   T3  canon=(+55[low(1f)], +20[HIGH(4p)]) n=6 unexpl=1
+        NOTE: v votes {20.0: 4, -5.0: 1}
+   T4  canon=(?, -10[HIGH(3p)]) n=8 unexpl=3
+        NOTE: v votes {-10.0: 3, 20.0: 1, -15.0: 1}
+        NOTE: u ambiguous [-60.0, 55.0]
+   T5  canon=(?<=+50(hit1/4), +30[HIGH(7p)]) n=10 unexpl=3
+        NOTE: v votes {30.0: 7, 20.0: 1, 10.0: 1}
+        NOTE: u ambiguous [-60.0, -55.0]
+   T6  canon=(?<=+60(hit1/1), +10[med(1p)]) n=4 unexpl=3
+        NOTE: v votes {10.0: 1, -20.0: 1}
+   T7  canon=(?, +0[HIGH(3p)]) n=6 unexpl=1
+        NOTE: v votes {0.0: 3, 5.0: 1}
+   T8  canon=(+0[low(1f)], ?<=-60(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-40,-50;40,50]]   orientations seen: [('down', 'on'), ('up', 'off')]
+   T1  canon=(+60[low(1f)], +0[low(1f)]) n=2
+   T2  canon=(?, +15[med(1p)]) n=2 unexpl=1
+   T4  canon=(?, -35[low(1f)]) n=1
+   T5  canon=(?<=+75(hit1/1), +35[med(1p)]) n=1
+   T7  canon=(?<=+60(hit1/1), -35[med(1p)]) n=2 unexpl=1
+   T8  canon=(?<=+60(hit1/1), +35[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-40,-60;40,60]]   orientations seen: [('up', 'off')]
+   T1  canon=(-55[med(1p)], -20[med(2f)]) n=3
+   T2  canon=(?, +20[med(2f)]) n=3 unexpl=1
+   T6  canon=(?, +40[med(2f)]) n=2
+   T8  canon=(?<=+70(hit2/2), +0[med(2f)]) n=2
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-40,-80;40,80]]   orientations seen: [('up', 'off')]
+   T1  canon=(?, -40[low(1f)]) n=1
+   T2  canon=(?, -20[low(1f)]) n=1
+   T3  canon=(+60[low(1f)], ?<=+0(hit1/1)) n=1
+   T4  canon=(?, +60[med(1p)]) n=1
+   T5  canon=(?, +40[low(1f)]) n=1
+   T12 canon=(?<=+60(hit1/1), -60[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-45,-20;45,20]]   orientations seen: [('up', 'off')]
+   T1  canon=(?<=-75(hit1/1), -10[low(1f)]) n=1
+   T2  canon=(?, -10[low(1f)]) n=1
+   T3  canon=(-60[med(2f)], +10[HIGH(3p)]) n=7 unexpl=2
+        NOTE: v votes {0.0: 2, 10.0: 3}
+   T4  canon=(+55[low(1f)], +10[HIGH(5p)]) n=6
+        NOTE: v votes {10.0: 5, -10.0: 1}
+   T5  canon=(?<=-70(hit2/2), +10[high(2p)]) n=2
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-45,-25;45,25]]   orientations seen: [('up', 'off')]
+   T3  canon=(?, -5[low(1f)]) n=1
+   T5  canon=(?<=+65(hit1/1), -15[med(1p)]) n=1
+   T6  canon=(?<=-75(hit1/1), +5[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-45,-30;45,30]]   orientations seen: [('up', 'off')]
+   T1  canon=(?<=-65(hit1/1), +0[med(1p)]) n=4 unexpl=3
+        NOTE: v votes {0.0: 1, -15.0: 1, -20.0: 1}
+   T2  canon=(+60[low(1f)], +0[med(1p)]) n=3 unexpl=1
+   T3  canon=(?<=+70(hit1/5), +0[med(1p)]) n=6 unexpl=1
+        NOTE: v votes {0.0: 1, 15.0: 1}
+   T4  canon=(?<=-65(hit1/2), +20[HIGH(6p)]) n=7 unexpl=1
+        NOTE: v votes {20.0: 6, 0.0: 1}
+   T5  canon=(+0[low(1f)], ?<=+60(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-45,-35;45,35]]   orientations seen: [('up', 'off'), ('up', 'on')]
+   T1  canon=(?<=+55(hit1/1), +5[med(1p)]) n=3 unexpl=2
+        NOTE: v votes {5.0: 1, 0.0: 1}
+   T2  canon=(+55[low(1f)], +20[med(1p)]) n=2
+        NOTE: v votes {20.0: 1, 15.0: 1}
+   T3  canon=(+55[low(1f)], +5[med(1p)]) n=3 unexpl=1
+        NOTE: v votes {5.0: 1, -15.0: 1}
+   T4  canon=(+0[low(1f)], -5[low(1f)]) n=2
+   T5  canon=(?<=-65(hit1/1), -25[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-45,-65;45,65]]   orientations seen: [('up', 'off')]
+   T1  canon=(?, -40[med(1p)]) n=1
+   T2  canon=(?, -55[med(1p)]) n=1
+   T3  canon=(?, -25[med(1p)]) n=1
+   T4  canon=(?, -20[med(1p)]) n=1
+   T5  canon=(?, -10[med(1p)]) n=1
+   T6  canon=(?<=-65(hit1/1), +20[med(1p)]) n=1
+   T7  canon=(?<=+70(hit1/1), +40[med(1p)]) n=1
+   T8  canon=(+60[low(1f)], ?<=+55(hit1/1)) n=1
+   T9  canon=(?<=+80(hit1/1), +25[med(1p)]) n=1
+   T10 canon=(?, +5[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-5,-10;5,10]]   orientations seen: [('right', 'off')]
+   T1  canon=(?, +0[low(1f)]) n=1
+   T2  canon=(?, -0[low(1f)]) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-50,-10;50,10]]   orientations seen: [('up', 'on')]
+   T2  canon=(?, -0[HIGH(4p)]) n=4
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-50,-15;50,15]]   orientations seen: [('up', 'off')]
+   T1  canon=(?, +0[med(1p)]) n=1
+   T2  canon=(?<=-70(hit1/1), -5[med(1p)]) n=1
+   T4  canon=(+0[low(1f)], ?<=-35(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-50,-20;50,20]]   orientations seen: [('down', 'off'), ('up', 'off')]
+   T1  canon=(?, -10[high(2p)]) n=4 unexpl=2
+        NOTE: v votes {-10.0: 2, 10.0: 2}
+   T2  canon=(?<=+80(hit1/1), +5[med(1p)]) n=4 unexpl=3
+   T3  canon=(?<=-70(hit1/1), +10[HIGH(3p)]) n=7 unexpl=4
+        NOTE: v votes {0.0: 1, 10.0: 3, -10.0: 2}
+   T4  canon=(?<=-70(hit1/1), -10[med(1p)]) n=5 unexpl=2
+        NOTE: v votes {-10.0: 1, 10.0: 1}
+   T5  canon=(+0[low(1f)], ?<=-55(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-50,-30;50,30]]   orientations seen: [('up', 'on')]
+   T3  canon=(?, +15[low(1f)]) n=1
+   T4  canon=(?<=-80(hit1/1), -15[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-50,-35;50,35]]   orientations seen: [('up', 'off')]
+   T1  canon=(+60[low(1f)], +20[med(1p)]) n=3 unexpl=1
+        NOTE: v votes {20.0: 1, -15.0: 1}
+   T2  canon=(?<=+70(hit1/1), +0[high(2p)]) n=3 unexpl=1
+        NOTE: v votes {0.0: 2, 10.0: 1}
+   T3  canon=(?, -10[med(1p)]) n=2 unexpl=1
+   T4  canon=(?<=-80(hit1/1), -10[med(1p)]) n=1
+   T5  canon=(?<=-75(hit1/1), -20[med(1p)]) n=2 unexpl=1
+   T6  canon=(?<=+70(hit1/1), -25[high(2p)]) n=2
+   T7  canon=(?<=-70(hit1/1), -25[med(1p)]) n=2 unexpl=1
+        NOTE: v votes {-25.0: 1, -15.0: 1}
+   T9  canon=(+0[low(1f)], ?<=-60(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-50,-45;50,45]]   orientations seen: [('down', 'on'), ('right', 'off'), ('up', 'off')]
+   T1  canon=(+30[med(1p)], ?<=+70(hit1/1)) n=1
+   T2  canon=(?, ?) n=2 unexpl=2
+        NOTE: u ambiguous [-40.0, 30.0]
+        NOTE: v ambiguous [-55.0, 60.0]
+   T3  canon=(-40[low(1f)], ?<=-75(hit1/1)) n=1
+   T4  canon=(-0[med(1p)], +20[low(1f)]) n=3
+   T5  canon=(-35[med(1p)], ?<=+70(hit1/1)) n=3 unexpl=2
+        NOTE: u votes {-35.0: 1, -0.0: 1}
+        NOTE: v ambiguous [-25.0, 60.0]
+   T6  canon=(?, ?) n=2 unexpl=2
+        NOTE: u ambiguous [-30.0, 25.0]
+        NOTE: v ambiguous [-60.0, 60.0]
+   T7  canon=(+35[low(1f)], ?<=-60(hit1/1)) n=1
+   T8  canon=(-10[med(1p)], ?<=+75(hit1/1)) n=1
+   T9  canon=(+5[med(1p)], ?<=+75(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-50,-60;50,60]]   orientations seen: [('up', 'off')]
+   T6  canon=(?, +30[med(1p)]) n=1
+   T7  canon=(?, +45[med(1p)]) n=1
+   T8  canon=(?<=-70(hit1/1), -45[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-55,-20;55,20]]   orientations seen: [('left', 'off'), ('up', 'off')]
+   T1  canon=(-0[med(1p)], ?) n=1
+   T2  canon=(-5[med(1p)], ?) n=1
+   T3  canon=(+10[med(1p)], +10[med(1p)]) n=2
+   T4  canon=(?, -5[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-55,-30;55,30]]   orientations seen: [('down', 'on')]
+   T1  canon=(?, +10[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-60,-25;60,25]]   orientations seen: [('up', 'off')]
+   T1  canon=(?, -10[med(1p)]) n=1
+   T2  canon=(?, +10[low(1f)]) n=1
+   T3  canon=(?, -10[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-60,-30;60,30]]   orientations seen: [('up', 'off')]
+   T1  canon=(?, +20[med(1p)]) n=2
+   T2  canon=(?, -20[low(1f)]) n=1
+   T3  canon=(?, +20[med(1p)]) n=2
+   T5  canon=(+0[low(1f)], ?<=+55(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-60,-45;60,45]]   orientations seen: [('up', 'off')]
+   T8  canon=(-20[low(1f)], ?<=-65(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-60,-60;60,60]]   orientations seen: [('up', 'off')]
+   T1  canon=(?, +0[low(1f)]) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-65,-25;65,25]]   orientations seen: [('left', 'off')]
+   T2  canon=(-15[med(1p)], ?) n=1
+   T4  canon=(+15[med(1p)], ?) n=1
+   T5  canon=(+55[low(1f)], ?<=+10(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-70,-45;70,45]]   orientations seen: [('up', 'off')]
+   T1  canon=(?, ?) n=1 unexpl=1
+   T2  canon=(?, -20[med(1p)]) n=1
+   T5  canon=(?, +30[low(1f)]) n=1
+   T6  canon=(?<=+80(hit1/1), -30[low(1f)]) n=1
+   T8  canon=(?, +60[low(1f)]) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-80,-35;80,35]]   orientations seen: [('up', 'off')]
+   T1  canon=(?, -10[med(1p)]) n=1
+   T2  canon=(?, -10[med(1p)]) n=1
+   T3  canon=(?, +10[low(1f)]) n=1
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-85,-50;85,50]]   orientations seen: [('up', 'off'), ('up', 'on')]
+   T3  canon=(?, -30[med(4f)]) n=4
+------------------------------------------------------------------------------------------
+Sum [IconShape=1,Inputs=++]   orientations seen: [('right', 'off'), ('up', 'off')]
+   T1  canon=(+20[low(1f)], +0[high(2p)]) n=5
+   T2  canon=(-30[med(7f)], -5[HIGH(5p)]) n=13
+   T3  canon=(-30[med(1p)], +5[HIGH(3p)]) n=12
+------------------------------------------------------------------------------------------
+Sum [IconShape=1,Inputs=+++]   orientations seen: [('up', 'off')]
+   T1  canon=(?<=+25(hit1/1), +0[med(1p)]) n=1
+   T2  canon=(?<=-35(hit1/2), -10[high(2p)]) n=2
+   T4  canon=(?<=-35(hit1/2), +10[high(2p)]) n=2
+------------------------------------------------------------------------------------------
+Sum [IconShape=1,Inputs=++-]   orientations seen: [('up', 'off')]
+   T2  canon=(-30[med(2f)], ?<=-70(hit2/2)) n=2
+   T4  canon=(-30[med(2f)], ?) n=2
+------------------------------------------------------------------------------------------
+Sum [IconShape=1,Inputs=+-]   orientations seen: [('down', 'on'), ('left', 'off'), ('up', 'off'), ('up', 'on')]
+   T1  canon=(+20[low(1f)], +0[HIGH(8p)]) n=14
+   T2  canon=(-30[med(1p)], -5[HIGH(24p)]) n=33
+   T3  canon=(-30[low(1f)], +5[HIGH(26p)]) n=32
+------------------------------------------------------------------------------------------
+Sum [IconShape=1,Inputs=+--+]   orientations seen: [('up', 'off')]
+   T2  canon=(?<=-45(hit1/1), -15[med(1p)]) n=1
+   T4  canon=(?<=-45(hit1/1), +5[med(1p)]) n=1
+   T5  canon=(?<=-35(hit1/1), +15[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+Sum [IconShape=1,Inputs=-+]   orientations seen: [('down', 'on'), ('up', 'off')]
+   T2  canon=(-30[low(1f)], -5[HIGH(10p)]) n=11
+   T3  canon=(-30[med(2f)], +5[HIGH(8p)]) n=12
+------------------------------------------------------------------------------------------
+Sum [IconShape=1,Inputs=|++]   orientations seen: [('down', 'off'), ('up', 'off')]
+   T1  canon=(?<=+45(hit1/1), -0[med(1p)]) n=1
+   T2  canon=(?<=-35(hit1/5), -5[HIGH(6p)]) n=6
+   T3  canon=(?<=-35(hit2/7), +5[HIGH(7p)]) n=7
+------------------------------------------------------------------------------------------
+Sum [IconShape=1,Inputs=|+-]   orientations seen: [('up', 'off')]
+   T1  canon=(+30[med(2f)], ?<=+0(hit2/2)) n=2
+   T2  canon=(-30[low(1f)], ?<=-55(hit1/1)) n=1
+   T3  canon=(?<=-35(hit6/7), +5[HIGH(7p)]) n=7
+------------------------------------------------------------------------------------------
+Sum [IconShape=1,Inputs=|-+]   orientations seen: [('up', 'off')]
+   T2  canon=(?<=-40(hit1/1), -5[med(1p)]) n=1
+   T3  canon=(?<=-40(hit1/1), +5[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=+]   orientations seen: [('down', 'on'), ('up', 'off')]
+   T1  canon=(?<=+20(hit2/2), +0[high(2p)]) n=2
+   T2  canon=(?<=-25(hit3/5), +0[med(1p)]) n=5
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=++]   orientations seen: [('up', 'on')]
+   T1  canon=(?, +0[med(6f)]) n=6
+   T2  canon=(+0[med(6f)], ?<=-40(hit6/6)) n=6
+   T3  canon=(+0[med(6f)], ?<=+40(hit6/6)) n=6
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=+++]   orientations seen: [('up', 'off'), ('up', 'on')]
+   T1  canon=(?<=+70(hit2/2), +0[med(4f)]) n=4
+   T2  canon=(+0[med(20f)], ?<=-40(hit4/17)) n=20
+   T4  canon=(+0[med(19f)], ?<=+40(hit4/4)) n=19
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=++|]   orientations seen: [('up', 'off'), ('up', 'on')]
+   T1  canon=(?<=+20(hit1/9), +0[med(1p)]) n=9
+   T2  canon=(+0[med(1p)], ?<=-30(hit2/6)) n=13
+   T3  canon=(-40[med(6f)], +0[med(5f)]) n=11
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=+-+]   orientations seen: [('up', 'off')]
+   T1  canon=(?<=+45(hit1/2), +0[med(2f)]) n=2
+        NOTE: u ambiguous [45.0, 55.0]
+   T2  canon=(+0[med(8f)], ?<=-35(hit2/8)) n=8
+   T3  canon=(-60[med(2f)], ?<=+0(hit2/2)) n=2
+   T4  canon=(+0[HIGH(6p)], ?<=+45(hit6/6)) n=8
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=+-|]   orientations seen: [('down', 'on'), ('up', 'off')]
+   T1  canon=(?<=+40(hit8/15), +0[med(1p)]) n=16
+   T2  canon=(+0[med(1p)], ?<=-30(hit1/24)) n=25
+   T3  canon=(-35[med(14f)], +0[med(5f)]) n=19
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=+|+]   orientations seen: [('left', 'off'), ('up', 'off'), ('up', 'on')]
+   T1  canon=(?<=+30(hit1/1), +0[med(1p)]) n=7
+   T2  canon=(+0[HIGH(5p)], -25[med(1p)]) n=37
+   T3  canon=(+0[med(37f)], ?<=+30(hit25/37)) n=37
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=+|-]   orientations seen: [('down', 'on'), ('right', 'on'), ('up', 'on')]
+   T1  canon=(+55[low(1f)], +0[med(2f)]) n=3
+   T2  canon=(+0[med(1p)], ?<=-30(hit1/3)) n=3
+   T3  canon=(+0[med(1p)], ?<=+30(hit1/3)) n=3
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=-++]   orientations seen: [('up', 'off')]
+   T3  canon=(?, +0[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=-+-]   orientations seen: [('up', 'off')]
+   T2  canon=(+0[med(3f)], ?<=-30(hit3/3)) n=3
+   T4  canon=(+0[med(3f)], ?<=+55(hit2/3)) n=3
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=-+|]   orientations seen: [('down', 'off'), ('up', 'off'), ('up', 'on')]
+   T1  canon=(?<=+25(hit1/1), +0[med(1p)]) n=2
+   T2  canon=(+0[HIGH(3p)], ?<=-30(hit1/10)) n=10
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=-|+]   orientations seen: [('left', 'off'), ('right', 'off')]
+   T1  canon=(?<=+20(hit2/5), -0[high(2p)]) n=5
+   T2  canon=(+0[HIGH(5p)], ?<=-30(hit1/5)) n=5
+   T3  canon=(+0[HIGH(5p)], ?<=+35(hit1/5)) n=5
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=|+]   orientations seen: [('up', 'off')]
+   T1  canon=(+20[med(3f)], ?<=+0(hit3/3)) n=3
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=|++]   orientations seen: [('down', 'off'), ('down', 'on'), ('left', 'off'), ('up', 'off'), ('up', 'on')]
+   T1  canon=(?<=+20(hit11/22), +0[HIGH(20p)]) n=30
+   T2  canon=(?<=-30(hit3/5), -0[high(2p)]) n=13
+   T3  canon=(+0[HIGH(12p)], ?<=+30(hit13/63)) n=73
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=|+-]   orientations seen: [('down', 'off'), ('down', 'on'), ('left', 'off'), ('up', 'off'), ('up', 'on')]
+   T1  canon=(?<=+20(hit3/25), +0[HIGH(13p)]) n=30
+   T2  canon=(-25[low(1f)], +0[HIGH(11p)]) n=30
+   T3  canon=(+0[HIGH(22p)], ?<=+30(hit6/67)) n=96
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=|-+]   orientations seen: [('down', 'off'), ('down', 'on'), ('up', 'off'), ('up', 'on')]
+   T1  canon=(?<=+20(hit2/5), -0[HIGH(3p)]) n=5
+   T2  canon=(?<=-45(hit1/1), +0[med(1p)]) n=1
+   T3  canon=(+0[HIGH(6p)], ?<=+30(hit3/14)) n=15
+------------------------------------------------------------------------------------------
+Switch   orientations seen: [('down', 'off'), ('down', 'on'), ('left', 'off'), ('left', 'on'), ('right', 'off'), ('right', 'on'), ('up', 'on')]
+   T1  canon=(-0[HIGH(5p)], ?<=-20(hit2/26)) n=26
+   T2  canon=(-0[HIGH(5p)], +20[low(1f)]) n=20
+   T3  canon=(+20[med(1p)], -0[HIGH(5p)]) n=19
+------------------------------------------------------------------------------------------
+SwitchLossCalculator   orientations seen: [('right', 'off')]
+   T1  canon=(+0[med(9f)], ?<=-50(hit3/9)) n=9
+------------------------------------------------------------------------------------------
+ThermalChain   orientations seen: [('up', 'off')]
+   T1  canon=(-60[low(1f)], ?<=+0(hit1/1)) n=1
+   T2  canon=(?<=+65(hit1/1), +0[low(1f)]) n=1
+------------------------------------------------------------------------------------------
+ThermalResistor   orientations seen: [('down', 'on'), ('left', 'off'), ('right', 'off'), ('up', 'off')]
+   T1  canon=(+0[med(1p)], ?<=-20(hit1/8)) n=8
+   T2  canon=(+0[HIGH(4p)], ?<=+25(hit3/6)) n=6
+------------------------------------------------------------------------------------------
+ThreePhaseMeter   orientations seen: [('down', 'on'), ('left', 'off'), ('right', 'off'), ('up', 'off')]
+   T1  canon=(-15[high(2p)], -10[HIGH(8p)]) n=15
+   T2  canon=(-15[low(1f)], +0[high(2p)]) n=12
+   T3  canon=(-15[high(2p)], +10[HIGH(8p)]) n=17
+   T4  canon=(?<=+20(hit3/19), -10[HIGH(17p)]) n=20
+   T5  canon=(?<=+35(hit1/5), +0[med(1p)]) n=6
+   T6  canon=(?<=+20(hit3/17), +10[HIGH(17p)]) n=20
+   T7  canon=(-5[HIGH(3p)], ?<=-30(hit3/22)) n=26
+   T8  canon=(+5[HIGH(3p)], ?<=-25(hit1/30)) n=34
+   T9  canon=(+0[HIGH(19p)], +20[med(1p)]) n=25
+------------------------------------------------------------------------------------------
+ThreePhaseVoltageSource   orientations seen: [('down', 'on'), ('up', 'off')]
+   T1  canon=(?<=+25(hit2/2), -10[high(2p)]) n=2
+   T3  canon=(?<=+25(hit2/2), +10[high(2p)]) n=2
+   T4  canon=(?<=-25(hit4/9), +0[HIGH(8p)]) n=9
+------------------------------------------------------------------------------------------
+Thyristor   orientations seen: [('down', 'off'), ('left', 'off')]
+   T1  canon=(-0[HIGH(3p)], ?<=-20(hit3/15)) n=17
+   T2  canon=(-0[HIGH(3p)], ?<=+25(hit3/13)) n=17
+   T3  canon=(+30[med(1p)], +10[HIGH(9p)]) n=17
+------------------------------------------------------------------------------------------
+TransferFunction [Frame=[-30,-15;30,15]]   orientations seen: [('left', 'off'), ('left', 'on'), ('right', 'off'), ('right', 'on')]
+   T1  canon=(-0[HIGH(3p)], ?<=+55(hit3/3)) n=5
+   T2  canon=(+0[HIGH(6p)], ?<=-40(hit1/8)) n=10
+------------------------------------------------------------------------------------------
+TransferFunction [Frame=[-35,-15;35,15]]   orientations seen: [('right', 'off')]
+   T2  canon=(+0[low(1f)], ?<=-65(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+Transformer   orientations seen: [('right', 'on'), ('up', 'off')]
+   T1  canon=(-20[high(2p)], -10[HIGH(3p)]) n=6 unexpl=1
+   T2  canon=(+10[high(2p)], -10[HIGH(3p)]) n=6 unexpl=1
+   T3  canon=(-20[high(2p)], +10[med(3f)]) n=6 unexpl=1
+        NOTE: u votes {-20.0: 2, 0.0: 1}
+   T4  canon=(+10[high(2p)], +10[med(3f)]) n=6 unexpl=1
+   T5  canon=(-20[med(1p)], +10[med(2f)]) n=3
+   T6  canon=(+10[med(1p)], +10[low(1f)]) n=2
+   T7  canon=(+20[med(1p)], ?<=+25(hit1/1)) n=1
+   T8  canon=(?<=+80(hit1/1), +10[med(1p)]) n=1
+------------------------------------------------------------------------------------------
+TranslationalFriction   orientations seen: [('left', 'on')]
+   T2  canon=(+25[low(1f)], -0[low(1f)]) n=2
+------------------------------------------------------------------------------------------
+TranslationalHardStop   orientations seen: [('right', 'off')]
+   T1  canon=(-30[low(1f)], ?<=-0(hit1/1)) n=1
+------------------------------------------------------------------------------------------
+TranslationalSpeedSensor   orientations seen: [('right', 'off'), ('right', 'on')]
+   T1  canon=(-25[low(1f)], +0[med(4f)]) n=5
+   T2  canon=(+0[med(4f)], ?) n=4
+------------------------------------------------------------------------------------------
+TriangleGenerator   orientations seen: [('left', 'on'), ('right', 'off'), ('right', 'on')]
+   T1  canon=(+0[HIGH(30p)], ?<=-25(hit15/36)) n=37
+------------------------------------------------------------------------------------------
+Trigonometry   orientations seen: [('right', 'off')]
+   T1  canon=(+0[high(2p)], ?<=+40(hit2/2)) n=2
+   T2  canon=(+0[med(1p)], ?<=-30(hit1/2)) n=2
+------------------------------------------------------------------------------------------
+VoltageSource   orientations seen: [('down', 'on'), ('left', 'off'), ('right', 'on')]
+   T1  canon=(-0[HIGH(8p)], ?<=-35(hit2/14)) n=16
+   T2  canon=(-0[HIGH(38p)], ?<=+30(hit6/41)) n=47
+   T3  canon=(?<=+30(hit8/24), +0[HIGH(7p)]) n=39
+------------------------------------------------------------------------------------------
+Voltmeter   orientations seen: [('down', 'on'), ('right', 'on'), ('up', 'off'), ('up', 'on')]
+   T1  canon=(+0[HIGH(83p)], -20[med(1p)]) n=189
+   T2  canon=(+0[HIGH(88p)], +20[med(1p)]) n=184
+   T3  canon=(+15[med(1p)], +0[HIGH(60p)]) n=113
+------------------------------------------------------------------------------------------
+WireMux   orientations seen: [('right', 'on'), ('up', 'off'), ('up', 'on')]
+   T1  canon=(+0[med(6f)], ?<=-15(hit3/6)) n=6
+   T2  canon=(-10[high(2p)], +5[med(8f)]) n=14
+   T3  canon=(+0[med(6f)], +5[med(8f)]) n=14
+   T4  canon=(+10[high(2p)], +5[med(12f)]) n=14
+   T5  canon=(?<=+5(hit4/8), +5[med(8f)]) n=8
+        NOTE: u ambiguous [5.0, 10.0]
+   T6  canon=(+10[med(4f)], ?<=+5(hit4/4)) n=4
+------------------------------------------------------------------------------------------
+WireSelector   orientations seen: [('right', 'off'), ('right', 'on')]
+   T2  canon=(+0[med(3f)], ?) n=3
+------------------------------------------------------------------------------------------
+XYPlot [Nin=2]   orientations seen: [('up', 'off')]
+   T1  canon=(?<=-35(hit2/3), +5[HIGH(3p)]) n=3
+   T2  canon=(?<=-35(hit2/3), -5[HIGH(3p)]) n=3
+------------------------------------------------------------------------------------------
+ZeroOrderHold   orientations seen: [('right', 'off'), ('right', 'on'), ('up', 'off')]
+   T1  canon=(+0[HIGH(7p)], ?<=+35(hit1/10)) n=16
+   T2  canon=(+0[HIGH(11p)], ?<=-25(hit7/28)) n=47
+------------------------------------------------------------------------------------------

@@ -1,0 +1,1701 @@
+﻿Plecs {
+  Name          base64 "5LiJ55u45qGl5byP5YWo5o6n5pW05rWB"
+  Version       "4.8"
+  CircuitModel  "ContStateSpace"
+  StartTime     "0.0"
+  TimeSpan      "0.2"
+  Timeout       ""
+  Solver        "auto"
+  MaxStep       "1e-4"
+  InitStep      "-1"
+  FixedStep     "1e-3"
+  Refine        "1"
+  ZCStepSize    "1e-9"
+  RelTol        "1e-3"
+  AbsTol        "-1"
+  TurnOnThreshold "0"
+  NonIdealSwitchResistance "1"
+  SyncFixedStepTasks "2"
+  UseSingleCommonBaseRate "2"
+  LossVariableLimitExceededMsg "3"
+  NegativeSwitchLossMsg "3"
+  DivisionByZeroMsg "3"
+  DatatypeOverflowMsg "3"
+  DatatypeInheritanceConflictMsg "2"
+  ContSampleTimeConflictMsg "2"
+  StiffnessDetectionMsg "2"
+  MaxConsecutiveZCs "1000"
+  AlgebraicLoopWithStateMachineMsg "3"
+  AssertionAction "1"
+  FixedPointDatatypeOverride "1"
+  InitializationCommands "alpha_deg=30; f=50; U2=100; R=10; L=0.1;"
+  InitialState  "1"
+  SystemState   ""
+  TaskingMode   "1"
+  TaskConfigurations ""
+  CodeGenParameterInlining "2"
+  CodeGenFloatingPointFormat "2"
+  CodeGenAbsTimeUsageMsg "3"
+  CodeGenBaseName ""
+  CodeGenOutputDir ""
+  CodeGenExtraOpts ""
+  CodeGenTarget "Generic"
+  CodeGenTargetSettings ""
+  ExtendedMatrixPrecision "1"
+  MatrixSignificanceCheck "2"
+  RemoveUnusedStateSpaceOutputs "2"
+  EnableStateSpaceSplitting "2"
+  DisplayStateSpaceSplitting "1"
+  DiscretizationMethod "2"
+  ExternalModeSettings ""
+  AlgebraicLoopMethod "1"
+  AlgebraicLoopTolerance "1e-6"
+  ScriptsDialogGeometry ""
+  ScriptsDialogSplitterPos "0"
+
+  Terminal {
+    Type          Output
+    Index         "1"
+  }
+  Schematic {
+    Location      [100, 60; 1500, 1000]
+    ZoomFactor    1
+    SliderPosition [0, 0]
+    ShowBrowser   off
+    BrowserWidth  100
+    Component {
+      Type          ACVoltageSource
+      Name          "Va"
+      Show          on
+      Position      [120, 120]
+      Direction     down
+      Flipped       on
+      LabelPosition west
+      Parameter {
+        Variable      "V"
+        Value         "sqrt(2)*U2"
+        Show          off
+      }
+      Parameter {
+        Variable      "w"
+        Value         "2*pi*f"
+        Show          off
+      }
+      Parameter {
+        Variable      "phi"
+        Value         "0"
+        Show          off
+      }
+    }
+    Component {
+      Type          ACVoltageSource
+      Name          "Vb"
+      Show          on
+      Position      [120, 250]
+      Direction     down
+      Flipped       on
+      LabelPosition west
+      Parameter {
+        Variable      "V"
+        Value         "sqrt(2)*U2"
+        Show          off
+      }
+      Parameter {
+        Variable      "w"
+        Value         "2*pi*f"
+        Show          off
+      }
+      Parameter {
+        Variable      "phi"
+        Value         "-2*pi/3"
+        Show          off
+      }
+    }
+    Component {
+      Type          ACVoltageSource
+      Name          "Vc"
+      Show          on
+      Position      [120, 380]
+      Direction     down
+      Flipped       on
+      LabelPosition west
+      Parameter {
+        Variable      "V"
+        Value         "sqrt(2)*U2"
+        Show          off
+      }
+      Parameter {
+        Variable      "w"
+        Value         "2*pi*f"
+        Show          off
+      }
+      Parameter {
+        Variable      "phi"
+        Value         "2*pi/3"
+        Show          off
+      }
+    }
+    Component {
+      Type          ACVoltageSource
+      Name          "VaL"
+      Show          on
+      Position      [120, 520]
+      Direction     down
+      Flipped       on
+      LabelPosition west
+      Parameter {
+        Variable      "V"
+        Value         "sqrt(2)*U2"
+        Show          off
+      }
+      Parameter {
+        Variable      "w"
+        Value         "2*pi*f"
+        Show          off
+      }
+      Parameter {
+        Variable      "phi"
+        Value         "0"
+        Show          off
+      }
+    }
+    Component {
+      Type          ACVoltageSource
+      Name          "VbL"
+      Show          on
+      Position      [120, 650]
+      Direction     down
+      Flipped       on
+      LabelPosition west
+      Parameter {
+        Variable      "V"
+        Value         "sqrt(2)*U2"
+        Show          off
+      }
+      Parameter {
+        Variable      "w"
+        Value         "2*pi*f"
+        Show          off
+      }
+      Parameter {
+        Variable      "phi"
+        Value         "-2*pi/3"
+        Show          off
+      }
+    }
+    Component {
+      Type          ACVoltageSource
+      Name          "VcL"
+      Show          on
+      Position      [120, 780]
+      Direction     down
+      Flipped       on
+      LabelPosition west
+      Parameter {
+        Variable      "V"
+        Value         "sqrt(2)*U2"
+        Show          off
+      }
+      Parameter {
+        Variable      "w"
+        Value         "2*pi*f"
+        Show          off
+      }
+      Parameter {
+        Variable      "phi"
+        Value         "2*pi/3"
+        Show          off
+      }
+    }
+    Component {
+      Type          Thyristor
+      Name          "Thy1R"
+      Show          on
+      Position      [360, 120]
+      Direction     down
+      Flipped       off
+      LabelPosition east
+      Parameter {
+        Variable      "Vf"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "Ron"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "s_init"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "thermal"
+        Value         ""
+        Show          off
+      }
+      Parameter {
+        Variable      "Rth"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "T_init"
+        Value         "0"
+        Show          off
+      }
+    }
+    Component {
+      Type          Thyristor
+      Name          "Thy3R"
+      Show          on
+      Position      [500, 120]
+      Direction     down
+      Flipped       off
+      LabelPosition east
+      Parameter {
+        Variable      "Vf"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "Ron"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "s_init"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "thermal"
+        Value         ""
+        Show          off
+      }
+      Parameter {
+        Variable      "Rth"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "T_init"
+        Value         "0"
+        Show          off
+      }
+    }
+    Component {
+      Type          Thyristor
+      Name          "Thy5R"
+      Show          on
+      Position      [640, 120]
+      Direction     down
+      Flipped       off
+      LabelPosition east
+      Parameter {
+        Variable      "Vf"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "Ron"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "s_init"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "thermal"
+        Value         ""
+        Show          off
+      }
+      Parameter {
+        Variable      "Rth"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "T_init"
+        Value         "0"
+        Show          off
+      }
+    }
+    Component {
+      Type          Thyristor
+      Name          "Thy4R"
+      Show          on
+      Position      [360, 330]
+      Direction     down
+      Flipped       off
+      LabelPosition east
+      Parameter {
+        Variable      "Vf"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "Ron"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "s_init"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "thermal"
+        Value         ""
+        Show          off
+      }
+      Parameter {
+        Variable      "Rth"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "T_init"
+        Value         "0"
+        Show          off
+      }
+    }
+    Component {
+      Type          Thyristor
+      Name          "Thy6R"
+      Show          on
+      Position      [500, 330]
+      Direction     down
+      Flipped       off
+      LabelPosition east
+      Parameter {
+        Variable      "Vf"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "Ron"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "s_init"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "thermal"
+        Value         ""
+        Show          off
+      }
+      Parameter {
+        Variable      "Rth"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "T_init"
+        Value         "0"
+        Show          off
+      }
+    }
+    Component {
+      Type          Thyristor
+      Name          "Thy2R"
+      Show          on
+      Position      [640, 330]
+      Direction     down
+      Flipped       off
+      LabelPosition east
+      Parameter {
+        Variable      "Vf"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "Ron"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "s_init"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "thermal"
+        Value         ""
+        Show          off
+      }
+      Parameter {
+        Variable      "Rth"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "T_init"
+        Value         "0"
+        Show          off
+      }
+    }
+    Component {
+      Type          Resistor
+      Name          "RoR"
+      Show          on
+      Position      [840, 225]
+      Direction     up
+      Flipped       off
+      LabelPosition east
+      Parameter {
+        Variable      "R"
+        Value         "R"
+        Show          off
+      }
+    }
+    Component {
+      Type          Voltmeter
+      Name          "VdR"
+      Show          on
+      Position      [940, 225]
+      Direction     up
+      Flipped       off
+      LabelPosition east
+    }
+
+
+
+    Component {
+      Type          From
+      Name          "Fg1R"
+      Show          off
+      Position      [310, 120]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Tag"
+        Value         "g1"
+        Show          off
+      }
+      Parameter {
+        Variable      "Visibility"
+        Value         "1"
+        Show          off
+      }
+    }
+    Component {
+      Type          From
+      Name          "Fg3R"
+      Show          off
+      Position      [450, 120]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Tag"
+        Value         "g3"
+        Show          off
+      }
+      Parameter {
+        Variable      "Visibility"
+        Value         "1"
+        Show          off
+      }
+    }
+    Component {
+      Type          From
+      Name          "Fg5R"
+      Show          off
+      Position      [590, 120]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Tag"
+        Value         "g5"
+        Show          off
+      }
+      Parameter {
+        Variable      "Visibility"
+        Value         "1"
+        Show          off
+      }
+    }
+    Component {
+      Type          From
+      Name          "Fg4R"
+      Show          off
+      Position      [310, 330]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Tag"
+        Value         "g4"
+        Show          off
+      }
+      Parameter {
+        Variable      "Visibility"
+        Value         "1"
+        Show          off
+      }
+    }
+    Component {
+      Type          From
+      Name          "Fg6R"
+      Show          off
+      Position      [450, 330]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Tag"
+        Value         "g6"
+        Show          off
+      }
+      Parameter {
+        Variable      "Visibility"
+        Value         "1"
+        Show          off
+      }
+    }
+    Component {
+      Type          From
+      Name          "Fg2R"
+      Show          off
+      Position      [590, 330]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Tag"
+        Value         "g2"
+        Show          off
+      }
+      Parameter {
+        Variable      "Visibility"
+        Value         "1"
+        Show          off
+      }
+    }
+    Component {
+      Type          Thyristor
+      Name          "Thy1L"
+      Show          on
+      Position      [360, 520]
+      Direction     down
+      Flipped       off
+      LabelPosition east
+      Parameter {
+        Variable      "Vf"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "Ron"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "s_init"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "thermal"
+        Value         ""
+        Show          off
+      }
+      Parameter {
+        Variable      "Rth"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "T_init"
+        Value         "0"
+        Show          off
+      }
+    }
+    Component {
+      Type          Thyristor
+      Name          "Thy3L"
+      Show          on
+      Position      [500, 520]
+      Direction     down
+      Flipped       off
+      LabelPosition east
+      Parameter {
+        Variable      "Vf"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "Ron"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "s_init"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "thermal"
+        Value         ""
+        Show          off
+      }
+      Parameter {
+        Variable      "Rth"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "T_init"
+        Value         "0"
+        Show          off
+      }
+    }
+    Component {
+      Type          Thyristor
+      Name          "Thy5L"
+      Show          on
+      Position      [640, 520]
+      Direction     down
+      Flipped       off
+      LabelPosition east
+      Parameter {
+        Variable      "Vf"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "Ron"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "s_init"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "thermal"
+        Value         ""
+        Show          off
+      }
+      Parameter {
+        Variable      "Rth"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "T_init"
+        Value         "0"
+        Show          off
+      }
+    }
+    Component {
+      Type          Thyristor
+      Name          "Thy4L"
+      Show          on
+      Position      [360, 730]
+      Direction     down
+      Flipped       off
+      LabelPosition east
+      Parameter {
+        Variable      "Vf"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "Ron"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "s_init"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "thermal"
+        Value         ""
+        Show          off
+      }
+      Parameter {
+        Variable      "Rth"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "T_init"
+        Value         "0"
+        Show          off
+      }
+    }
+    Component {
+      Type          Thyristor
+      Name          "Thy6L"
+      Show          on
+      Position      [500, 730]
+      Direction     down
+      Flipped       off
+      LabelPosition east
+      Parameter {
+        Variable      "Vf"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "Ron"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "s_init"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "thermal"
+        Value         ""
+        Show          off
+      }
+      Parameter {
+        Variable      "Rth"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "T_init"
+        Value         "0"
+        Show          off
+      }
+    }
+    Component {
+      Type          Thyristor
+      Name          "Thy2L"
+      Show          on
+      Position      [640, 730]
+      Direction     down
+      Flipped       off
+      LabelPosition east
+      Parameter {
+        Variable      "Vf"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "Ron"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "s_init"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "thermal"
+        Value         ""
+        Show          off
+      }
+      Parameter {
+        Variable      "Rth"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "T_init"
+        Value         "0"
+        Show          off
+      }
+    }
+    Component {
+      Type          Ammeter
+      Name          "AmL"
+      Show          on
+      Position      [840, 520]
+      Direction     down
+      Flipped       off
+      LabelPosition east
+    }
+    Component {
+      Type          Resistor
+      Name          "RoL"
+      Show          on
+      Position      [840, 625]
+      Direction     up
+      Flipped       off
+      LabelPosition east
+      Parameter {
+        Variable      "R"
+        Value         "R"
+        Show          off
+      }
+    }
+    Component {
+      Type          Inductor
+      Name          "LoL"
+      Show          on
+      Position      [840, 730]
+      Direction     up
+      Flipped       off
+      LabelPosition east
+      Parameter {
+        Variable      "L"
+        Value         "L"
+        Show          off
+      }
+      Parameter {
+        Variable      "i_init"
+        Value         "0"
+        Show          off
+      }
+    }
+    Component {
+      Type          Voltmeter
+      Name          "VdL"
+      Show          on
+      Position      [950, 625]
+      Direction     up
+      Flipped       off
+      LabelPosition east
+    }
+
+
+
+
+    Component {
+      Type          From
+      Name          "Fg1L"
+      Show          off
+      Position      [310, 520]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Tag"
+        Value         "g1"
+        Show          off
+      }
+      Parameter {
+        Variable      "Visibility"
+        Value         "1"
+        Show          off
+      }
+    }
+    Component {
+      Type          From
+      Name          "Fg3L"
+      Show          off
+      Position      [450, 520]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Tag"
+        Value         "g3"
+        Show          off
+      }
+      Parameter {
+        Variable      "Visibility"
+        Value         "1"
+        Show          off
+      }
+    }
+    Component {
+      Type          From
+      Name          "Fg5L"
+      Show          off
+      Position      [590, 520]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Tag"
+        Value         "g5"
+        Show          off
+      }
+      Parameter {
+        Variable      "Visibility"
+        Value         "1"
+        Show          off
+      }
+    }
+    Component {
+      Type          From
+      Name          "Fg4L"
+      Show          off
+      Position      [310, 730]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Tag"
+        Value         "g4"
+        Show          off
+      }
+      Parameter {
+        Variable      "Visibility"
+        Value         "1"
+        Show          off
+      }
+    }
+    Component {
+      Type          From
+      Name          "Fg6L"
+      Show          off
+      Position      [450, 730]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Tag"
+        Value         "g6"
+        Show          off
+      }
+      Parameter {
+        Variable      "Visibility"
+        Value         "1"
+        Show          off
+      }
+    }
+    Component {
+      Type          From
+      Name          "Fg2L"
+      Show          off
+      Position      [590, 730]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Tag"
+        Value         "g2"
+        Show          off
+      }
+      Parameter {
+        Variable      "Visibility"
+        Value         "1"
+        Show          off
+      }
+    }
+    Component {
+      Type          Clock
+      Name          "Clock"
+      Show          on
+      Position      [1060, 930]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+    }
+
+
+
+
+
+    Component {
+      Type          Goto
+      Name          "Gg1"
+      Show          off
+      Position      [1520, 850]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Tag"
+        Value         "g1"
+        Show          off
+      }
+      Parameter {
+        Variable      "Visibility"
+        Value         "1"
+        Show          off
+      }
+    }
+    Component {
+      Type          Goto
+      Name          "Gg2"
+      Show          off
+      Position      [1520, 885]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Tag"
+        Value         "g2"
+        Show          off
+      }
+      Parameter {
+        Variable      "Visibility"
+        Value         "1"
+        Show          off
+      }
+    }
+    Component {
+      Type          Goto
+      Name          "Gg3"
+      Show          off
+      Position      [1520, 920]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Tag"
+        Value         "g3"
+        Show          off
+      }
+      Parameter {
+        Variable      "Visibility"
+        Value         "1"
+        Show          off
+      }
+    }
+    Component {
+      Type          Goto
+      Name          "Gg4"
+      Show          off
+      Position      [1520, 955]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Tag"
+        Value         "g4"
+        Show          off
+      }
+      Parameter {
+        Variable      "Visibility"
+        Value         "1"
+        Show          off
+      }
+    }
+    Component {
+      Type          Goto
+      Name          "Gg5"
+      Show          off
+      Position      [1520, 990]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Tag"
+        Value         "g5"
+        Show          off
+      }
+      Parameter {
+        Variable      "Visibility"
+        Value         "1"
+        Show          off
+      }
+    }
+    Component {
+      Type          Goto
+      Name          "Gg6"
+      Show          off
+      Position      [1520, 1025]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Tag"
+        Value         "g6"
+        Show          off
+      }
+      Parameter {
+        Variable      "Visibility"
+        Value         "1"
+        Show          off
+      }
+    }
+
+
+    Component {
+      Type          SignalMux
+      Name          "Mux_Uo_raw"
+      Show          off
+      Position      [1280, 400]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "Width"
+        Value         "8"
+        Show          off
+      }
+    }
+    Component {
+      Type          Output
+      Name          "Uo_raw"
+      Show          on
+      Position      [1380, 400]
+      Direction     right
+      Flipped       off
+      LabelPosition north
+      Parameter {
+        Variable      "Index"
+        Value         "1"
+        Show          on
+      }
+      Parameter {
+        Variable      "Width"
+        Value         "2"
+        Show          off
+      }
+    }
+    Component {
+      Type          Constant
+      Name          "FreqCmd"
+      Show          on
+      Position      [1110, 900]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Frame         [-20, -10; 20, 10]
+      Parameter {
+        Variable      "Value"
+        Value         "f"
+        Show          off
+      }
+      Parameter {
+        Variable      "DataType"
+        Value         "10"
+        Show          off
+      }
+    }
+    Component {
+      Type          Constant
+      Name          "AlphaCmd"
+      Show          on
+      Position      [1110, 960]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Frame         [-20, -10; 20, 10]
+      Parameter {
+        Variable      "Value"
+        Value         "alpha_deg"
+        Show          off
+      }
+      Parameter {
+        Variable      "DataType"
+        Value         "10"
+        Show          off
+      }
+    }
+    Component {
+      Type          CScript
+      Name          "GateGen"
+      Show          on
+      Position      [1300, 930]
+      Direction     right
+      Flipped       off
+      LabelPosition south
+      Parameter {
+        Variable      "DialogGeometry"
+        Value         ""
+        Show          off
+      }
+      Parameter {
+        Variable      "NumInputs"
+        Value         "3"
+        Show          off
+      }
+      Parameter {
+        Variable      "NumOutputs"
+        Value         "6"
+        Show          off
+      }
+      Parameter {
+        Variable      "NumContStates"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "NumDiscStates"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "NumZCSignals"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "DirectFeedthrough"
+        Value         "1"
+        Show          off
+      }
+      Parameter {
+        Variable      "Ts"
+        Value         "-1"
+        Show          off
+      }
+      Parameter {
+        Variable      "TerminalBasedSampleTimes"
+        Value         "1"
+        Show          off
+      }
+      Parameter {
+        Variable      "Parameters"
+        Value         ""
+        Show          off
+      }
+      Parameter {
+        Variable      "LangStandard"
+        Value         "2"
+        Show          off
+      }
+      Parameter {
+        Variable      "GnuExtensions"
+        Value         "1"
+        Show          off
+      }
+      Parameter {
+        Variable      "RuntimeCheck"
+        Value         "2"
+        Show          off
+      }
+      Parameter {
+        Variable      "HighlightLevel"
+        Value         "0"
+        Show          off
+      }
+      Parameter {
+        Variable      "Declarations"
+        Value         ""
+        Show          off
+      }
+      Parameter {
+        Variable      "StartFcn"
+        Value         ""
+        Show          off
+      }
+      Parameter {
+        Variable      "OutputFcn"
+        Value         "double t = InputSignal(0,0);\n"
+"double freq = InputSignal(0,1);\n"
+"double alpha = InputSignal(0,2);\n"
+"double x = 360.0 * freq * t - alpha;\n"
+"while (x < 0.0) x += 360.0;\n"
+"while (x >= 360.0) x -= 360.0;\n"
+"double starts[6] = {0.0, 60.0, 120.0, 180.0, 240.0, 300.0};\n"
+"for (int k = 0; k < 6; ++k) {\n"
+"    double d = x - starts[k];\n"
+"    if (d < 0.0) d += 360.0;\n"
+"    OutputSignal(0,k) = (d < 120.0) ? 1.0 : 0.0;\n"
+"}"
+        Show          off
+      }
+      Parameter {
+        Variable      "UpdateFcn"
+        Value         ""
+        Show          off
+      }
+      Parameter {
+        Variable      "DerivativeFcn"
+        Value         ""
+        Show          off
+      }
+      Parameter {
+        Variable      "TerminateFcn"
+        Value         ""
+        Show          off
+      }
+      Parameter {
+        Variable      "StoreCustomStateFcn"
+        Value         ""
+        Show          off
+      }
+      Parameter {
+        Variable      "RestoreCustomStateFcn"
+        Value         ""
+        Show          off
+      }
+    }
+    Connection {
+      Type          Wire
+      SrcComponent  "Va"
+      SrcTerminal   2
+      Branch {
+        DstComponent  "Vb"
+        DstTerminal   2
+      }
+      Branch {
+        DstComponent  "Vc"
+        DstTerminal   2
+      }
+    }
+    Connection {
+      Type          Wire
+      SrcComponent  "VaL"
+      SrcTerminal   2
+      Branch {
+        DstComponent  "VbL"
+        DstTerminal   2
+      }
+      Branch {
+        DstComponent  "VcL"
+        DstTerminal   2
+      }
+    }
+    Connection {
+      Type          Wire
+      SrcComponent  "Va"
+      SrcTerminal   1
+      Branch {
+        DstComponent  "Thy1R"
+        DstTerminal   1
+      }
+      Branch {
+        DstComponent  "Thy4R"
+        DstTerminal   2
+      }
+    }
+    Connection {
+      Type          Wire
+      SrcComponent  "Vb"
+      SrcTerminal   1
+      Branch {
+        DstComponent  "Thy3R"
+        DstTerminal   1
+      }
+      Branch {
+        DstComponent  "Thy6R"
+        DstTerminal   2
+      }
+    }
+    Connection {
+      Type          Wire
+      SrcComponent  "Vc"
+      SrcTerminal   1
+      Branch {
+        DstComponent  "Thy5R"
+        DstTerminal   1
+      }
+      Branch {
+        DstComponent  "Thy2R"
+        DstTerminal   2
+      }
+    }
+    Connection {
+      Type          Wire
+      SrcComponent  "VaL"
+      SrcTerminal   1
+      Branch {
+        DstComponent  "Thy1L"
+        DstTerminal   1
+      }
+      Branch {
+        DstComponent  "Thy4L"
+        DstTerminal   2
+      }
+    }
+    Connection {
+      Type          Wire
+      SrcComponent  "VbL"
+      SrcTerminal   1
+      Branch {
+        DstComponent  "Thy3L"
+        DstTerminal   1
+      }
+      Branch {
+        DstComponent  "Thy6L"
+        DstTerminal   2
+      }
+    }
+    Connection {
+      Type          Wire
+      SrcComponent  "VcL"
+      SrcTerminal   1
+      Branch {
+        DstComponent  "Thy5L"
+        DstTerminal   1
+      }
+      Branch {
+        DstComponent  "Thy2L"
+        DstTerminal   2
+      }
+    }
+    Connection {
+      Type          Wire
+      SrcComponent  "Thy1R"
+      SrcTerminal   2
+      Branch {
+        DstComponent  "Thy3R"
+        DstTerminal   2
+      }
+      Branch {
+        DstComponent  "Thy5R"
+        DstTerminal   2
+      }
+      Branch {
+        DstComponent  "RoR"
+        DstTerminal   1
+      }
+      Branch {
+        DstComponent  "VdR"
+        DstTerminal   1
+      }
+    }
+    Connection {
+      Type          Wire
+      SrcComponent  "Thy4R"
+      SrcTerminal   1
+      Branch {
+        DstComponent  "Thy6R"
+        DstTerminal   1
+      }
+      Branch {
+        DstComponent  "Thy2R"
+        DstTerminal   1
+      }
+      Branch {
+        DstComponent  "RoR"
+        DstTerminal   2
+      }
+      Branch {
+        DstComponent  "VdR"
+        DstTerminal   2
+      }
+    }
+    Connection {
+      Type          Wire
+      SrcComponent  "Thy1L"
+      SrcTerminal   2
+      Branch {
+        DstComponent  "Thy3L"
+        DstTerminal   2
+      }
+      Branch {
+        DstComponent  "Thy5L"
+        DstTerminal   2
+      }
+      Branch {
+        DstComponent  "AmL"
+        DstTerminal   1
+      }
+      Branch {
+        DstComponent  "VdL"
+        DstTerminal   1
+      }
+    }
+    Connection {
+      Type          Wire
+      SrcComponent  "AmL"
+      SrcTerminal   2
+      DstComponent  "RoL"
+      DstTerminal   1
+    }
+    Connection {
+      Type          Wire
+      SrcComponent  "RoL"
+      SrcTerminal   2
+      DstComponent  "LoL"
+      DstTerminal   1
+    }
+    Connection {
+      Type          Wire
+      SrcComponent  "Thy4L"
+      SrcTerminal   1
+      Branch {
+        DstComponent  "Thy6L"
+        DstTerminal   1
+      }
+      Branch {
+        DstComponent  "Thy2L"
+        DstTerminal   1
+      }
+      Branch {
+        DstComponent  "LoL"
+        DstTerminal   2
+      }
+      Branch {
+        DstComponent  "VdL"
+        DstTerminal   2
+      }
+    }
+
+
+
+
+
+
+
+
+
+
+
+    Connection {
+      Type          Signal
+      SrcComponent  "Fg1R"
+      SrcTerminal   1
+      DstComponent  "Thy1R"
+      DstTerminal   3
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "Fg3R"
+      SrcTerminal   1
+      DstComponent  "Thy3R"
+      DstTerminal   3
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "Fg5R"
+      SrcTerminal   1
+      DstComponent  "Thy5R"
+      DstTerminal   3
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "Fg4R"
+      SrcTerminal   1
+      DstComponent  "Thy4R"
+      DstTerminal   3
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "Fg6R"
+      SrcTerminal   1
+      DstComponent  "Thy6R"
+      DstTerminal   3
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "Fg2R"
+      SrcTerminal   1
+      DstComponent  "Thy2R"
+      DstTerminal   3
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "Fg1L"
+      SrcTerminal   1
+      DstComponent  "Thy1L"
+      DstTerminal   3
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "Fg3L"
+      SrcTerminal   1
+      DstComponent  "Thy3L"
+      DstTerminal   3
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "Fg5L"
+      SrcTerminal   1
+      DstComponent  "Thy5L"
+      DstTerminal   3
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "Fg4L"
+      SrcTerminal   1
+      DstComponent  "Thy4L"
+      DstTerminal   3
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "Fg6L"
+      SrcTerminal   1
+      DstComponent  "Thy6L"
+      DstTerminal   3
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "Fg2L"
+      SrcTerminal   1
+      DstComponent  "Thy2L"
+      DstTerminal   3
+    }
+
+
+
+
+
+
+    Connection {
+      Type          Signal
+      SrcComponent  "VdR"
+      SrcTerminal   3
+      DstComponent  "Mux_Uo_raw"
+      DstTerminal   2
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "VdL"
+      SrcTerminal   3
+      DstComponent  "Mux_Uo_raw"
+      DstTerminal   3
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "Mux_Uo_raw"
+      SrcTerminal   1
+      DstComponent  "Uo_raw"
+      DstTerminal   1
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "GateGen"
+      SrcTerminal   2
+      DstComponent  "Mux_Uo_raw"
+      DstTerminal   4
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "GateGen"
+      SrcTerminal   3
+      DstComponent  "Mux_Uo_raw"
+      DstTerminal   5
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "GateGen"
+      SrcTerminal   4
+      DstComponent  "Mux_Uo_raw"
+      DstTerminal   6
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "GateGen"
+      SrcTerminal   5
+      DstComponent  "Mux_Uo_raw"
+      DstTerminal   7
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "GateGen"
+      SrcTerminal   6
+      DstComponent  "Mux_Uo_raw"
+      DstTerminal   8
+    }
+    Connection {
+      Type          Signal
+      SrcComponent  "GateGen"
+      SrcTerminal   7
+      DstComponent  "Mux_Uo_raw"
+      DstTerminal   9
+    }
+    Annotation {
+      Name          "鎯呭喌涓€锛氱函鐢甸樆璐熻浇 R"
+      Position      [360, 90]
+    }
+    Annotation {
+      Name          "鎯呭喌浜岋細闃绘劅璐熻浇 R + L"
+      Position      [360, 405]
+    }
+    Annotation {
+      Name          "涓夌浉妗ュ紡鍏ㄦ帶鏁存祦 | 鏀?alpha_deg(搴? 璋冭Е鍙戣"
+      Position      [130, 700]
+    }
+  }
+}
+
+

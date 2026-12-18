@@ -1,0 +1,506 @@
+====================================================================================================
+ACVoltageSource | dir=down flip=on
+   T1  = (+0, -25)   [x-evid 2, y-evid 1, samples 2]
+        e.g. 单相整流器.plecs: V_ac.T1 ->firstPt
+        e.g. 单相有源电力滤波装置6.plecs: V_ac.T1 ->firstPt
+   T2  = (+0, +25)   [x-evid 2, y-evid 1, samples 2]
+        e.g. 单相整流器.plecs: FETD1.T2 br->V_ac.T2
+        e.g. 单相有源电力滤波装置6.plecs: D3.T1 br->V_ac.T2
+----------------------------------------------------------------------------------------------------
+Ammeter | dir=down flip=off
+   T1  = (+0, ?)   [x-evid 1, y-evid 0, samples 1]
+        e.g. 单相有源电力滤波装置6.plecs: Am3.T1 ->firstPt
+   T2  = (+0, ?)   [x-evid 1, y-evid 0, samples 1]
+        e.g. 单相有源电力滤波装置6.plecs: Am3.T2 ->firstPt
+----------------------------------------------------------------------------------------------------
+Ammeter | dir=left flip=off
+   T1  = (?, +0)   [x-evid 0, y-evid 1, samples 1]
+        e.g. 单相有源电力滤波装置6.plecs: V_ac.T1 br->Am2.T1
+   T2  = (?, +0)   [x-evid 0, y-evid 1, samples 1]
+        e.g. 单相有源电力滤波装置6.plecs: Am2.T2 ->firstPt
+   T3  = (+0, -45)   [x-evid 1, y-evid 1, samples 1]
+        e.g. 单相有源电力滤波装置6.plecs: Am2.T3 ->firstPt
+----------------------------------------------------------------------------------------------------
+Ammeter | dir=right flip=off
+   T1  = (+30, +0)   [x-evid 1, y-evid 1, samples 1]
+        e.g. 单相有源电力滤波装置6.plecs: D1.T1 br->Am1.T1
+   T2  = (-45, +0)   [x-evid 1, y-evid 1, samples 1]
+        e.g. 单相有源电力滤波装置6.plecs: Am2.T2 br->Am1.T2
+   T3  = (+0, +35)   [x-evid 1, y-evid 1, samples 1]
+        e.g. 单相有源电力滤波装置6.plecs: Am1.T3 ->firstPt
+----------------------------------------------------------------------------------------------------
+CScript | dir=up flip=off
+   T1  = (-50, +0)   [x-evid 1, y-evid 2, samples 2]
+        e.g. 单相有源电力滤波装置6.plecs: Sum3.T1 br->RPT.T1
+        e.g. 三相逆变PR控制.plecs: Mux15.T1 br->SVPWM.T1
+   T2  = (+55, +0)   [x-evid 1, y-evid 5, samples 5]
+        e.g. 单相有源电力滤波装置6.plecs: LPF1.T2 ->firstPt
+        e.g. 单相有源电力滤波装置6.plecs: LPF3.T2 ->firstPt
+        e.g. 单项逆变PR闭环控制.plecs: PR Controller.T2 ->firstPt
+----------------------------------------------------------------------------------------------------
+Capacitor | dir=down flip=on
+   T1  = (+0, -40)   [x-evid 12, y-evid 2, samples 12]
+        e.g. 单相整流器.plecs: FETD.T1 br->C1.T1
+        e.g. 单相有源电力滤波装置6.plecs: FETD1.T1 br->C4.T1
+        e.g. 单相有源电力滤波装置6.plecs: KC.T1 ->C1.T1 lastPt
+   T2  = (+0, +35)   [x-evid 14, y-evid 3, samples 14]
+        e.g. 单相整流器.plecs: FETD2.T2 br->C1.T2
+        e.g. 单相有源电力滤波装置6.plecs: D2.T1 br->C1.T2
+        e.g. 单相有源电力滤波装置6.plecs: FETD.T2 br->C4.T2
+----------------------------------------------------------------------------------------------------
+Comparator | dir=right flip=off
+   T1  = (-40, -5)   [x-evid 1, y-evid 5, samples 5]
+        e.g. 单相有源电力滤波装置6.plecs: Saturation.T2 br->Comparator2.T1
+        e.g. 单相有源电力滤波装置6.plecs: Saturation.T2 br->Comparator3.T1
+        e.g. 单项逆变PR闭环控制.plecs: Divide.T1 br->Comparator1.T1
+   T2  = (-45, +5)   [x-evid 3, y-evid 6, samples 6]
+        e.g. 单相有源电力滤波装置6.plecs: Triangular Wave2.T1 ->Comparator2.T2 lastPt
+        e.g. 单相有源电力滤波装置6.plecs: Triangular Wave3.T1 ->Comparator3.T2 lastPt
+        e.g. 单项逆变PR闭环控制.plecs: Triangular Wave1.T1 ->Comparator1.T2 lastPt
+   T3  = (+40, +0)   [x-evid 2, y-evid 6, samples 6]
+        e.g. 单相有源电力滤波装置6.plecs: Comparator2.T3 ->firstPt
+        e.g. 单相有源电力滤波装置6.plecs: Comparator3.T3 ->firstPt
+        e.g. 单项逆变PR闭环控制.plecs: Comparator1.T3 ->firstPt
+----------------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-50,-35;50,35]] | dir=up flip=off
+   T3  = (?, +0)   [x-evid 0, y-evid 1, samples 1]
+        e.g. buck_converter_with_voltage_controls.plecs: Vm1.T3 ->Voltage Controller.T3 lastPt
+----------------------------------------------------------------------------------------------------
+Constant [Frame=[-10,-10;10,10]] | dir=right flip=off
+   T1  = (+20, +0)   [x-evid 1, y-evid 5, samples 5]
+        e.g. 单相整流器.plecs: Constant.T1 ->firstPt
+        e.g. 单相有源电力滤波装置6.plecs: Constant5.T1 ->firstPt
+        e.g. 单项逆变PR闭环控制.plecs: target_AC1.T1 ->firstPt
+----------------------------------------------------------------------------------------------------
+DCVoltageSource | dir=down flip=on
+   T1  = (+0, -25)   [x-evid 7, y-evid 3, samples 7]
+        e.g. 单相有源电力滤波装置6.plecs: FETD1.T1 br->V_dc.T1
+        e.g. 单项逆变PR闭环控制.plecs: FETD.T1 br->V_dc.T1
+        e.g. 单项逆变PR闭环控制.plecs: FETD4.T1 br->V_dc1.T1
+   T2  = (+0, +20)   [x-evid 7, y-evid 2, samples 7]
+        e.g. 单相有源电力滤波装置6.plecs: R4.T1 ->V_dc.T2 lastPt
+        e.g. 单项逆变PR闭环控制.plecs: FETD1.T2 br->V_dc.T2
+        e.g. 单项逆变PR闭环控制.plecs: FETD5.T2 br->V_dc1.T2
+----------------------------------------------------------------------------------------------------
+Diode | dir=down flip=off
+   T1  = (+0, +20)   [x-evid 4, y-evid 2, samples 4]
+        e.g. 单相有源电力滤波装置6.plecs: D2.T1 ->firstPt
+        e.g. 单相有源电力滤波装置6.plecs: D2.T1 br->D4.T1
+        e.g. 单相有源电力滤波装置6.plecs: D3.T1 ->firstPt
+   T2  = (+0, -30)   [x-evid 3, y-evid 2, samples 3]
+        e.g. 单相有源电力滤波装置6.plecs: D3.T2 ->firstPt
+        e.g. 单相有源电力滤波装置6.plecs: D3.T2 br->D1.T2
+        e.g. 单相有源电力滤波装置6.plecs: D3.T1 br->D4.T2
+----------------------------------------------------------------------------------------------------
+Diode | dir=up flip=on
+   T1  = (+0, +55)   [x-evid 1, y-evid 1, samples 1]
+        e.g. buck_converter_with_voltage_controls.plecs: D1.T1 ->firstPt
+   T2  = (+0, -45)   [x-evid 1, y-evid 1, samples 1]
+        e.g. buck_converter_with_voltage_controls.plecs: MOSFET.T2 br->D1.T2
+----------------------------------------------------------------------------------------------------
+Display [Frame=[-31,-11;31,11]] | dir=up flip=off
+   T1  = (-50, +0)   [x-evid 4, y-evid 9, samples 9]
+        e.g. 单项逆变PR闭环控制.plecs: Vm2.T3 ->Display1.T1 lastPt
+        e.g. 单项逆变PR闭环控制.plecs: RMS Value.T2 br->Display.T1
+        e.g. 单项逆变PR闭环控制.plecs: Vm4.T3 ->Display3.T1 lastPt
+----------------------------------------------------------------------------------------------------
+From | dir=right flip=off
+   T1  = (+10, +0)   [x-evid 3, y-evid 20, samples 20]
+        e.g. 单相有源电力滤波装置6.plecs: From11.T1 ->firstPt
+        e.g. 单相有源电力滤波装置6.plecs: From7.T1 ->firstPt
+        e.g. 单相有源电力滤波装置6.plecs: From17.T1 ->firstPt
+----------------------------------------------------------------------------------------------------
+Gain | dir=right flip=off
+   T1  = (-60, +0)   [x-evid 1, y-evid 1, samples 1]
+        e.g. 单项逆变PR闭环控制.plecs: PR Controller.T2 br->Gain.T1
+   T2  = (+40, +0)   [x-evid 2, y-evid 4, samples 4]
+        e.g. 单相整流器.plecs: Gain.T2 ->firstPt
+        e.g. 单相整流器.plecs: Gain1.T2 ->firstPt
+        e.g. 单相整流器.plecs: Gain2.T2 ->firstPt
+----------------------------------------------------------------------------------------------------
+Goto | dir=left flip=off
+   T1  = (+50, +0)   [x-evid 1, y-evid 1, samples 1]
+        e.g. 三相逆变PR控制.plecs: Vm4.T3 br->Goto18.T1
+----------------------------------------------------------------------------------------------------
+Goto | dir=right flip=off
+   T1  = (-20, +0)   [x-evid 3, y-evid 24, samples 25]
+        e.g. 单相整流器.plecs: Relational\nOperator.T3 br->Goto.T1
+        e.g. 单相有源电力滤波装置6.plecs: Am2.T3 ->Goto5.T1 lastPt
+        e.g. 单相有源电力滤波装置6.plecs: Vm2.T3 ->Goto6.T1 lastPt
+----------------------------------------------------------------------------------------------------
+Ground | dir=up flip=off
+   T1  = (+0, -20)   [x-evid 1, y-evid 1, samples 1]
+        e.g. buck_converter_with_voltage_controls.plecs: D1.T1 br->Ground2.T1
+----------------------------------------------------------------------------------------------------
+Inductor | dir=left flip=off
+   T1  = (-40, +0)   [x-evid 1, y-evid 10, samples 10]
+        e.g. 单相整流器.plecs: V_ac.T1 br->L1.T1
+        e.g. 单项逆变PR闭环控制.plecs: FETD.T2 br->L1.T1
+        e.g. 单项逆变PR闭环控制.plecs: FETD4.T2 br->L2.T1
+   T2  = (+60, +0)   [x-evid 2, y-evid 10, samples 10]
+        e.g. 单相整流器.plecs: FETD.T2 br->L1.T2
+        e.g. 单项逆变PR闭环控制.plecs: L1.T2 ->firstPt
+        e.g. 单项逆变PR闭环控制.plecs: L2.T2 ->firstPt
+----------------------------------------------------------------------------------------------------
+Inductor | dir=right flip=off
+   T1  = (?, +0)   [x-evid 0, y-evid 2, samples 2]
+        e.g. 单相有源电力滤波装置6.plecs: FETD3.T2 br->L2.T1
+        e.g. 单相有源电力滤波装置6.plecs: FETD.T1 br->L3.T1
+   T2  = (-40, +0)   [x-evid 1, y-evid 2, samples 2]
+        e.g. 单相有源电力滤波装置6.plecs: KF1.T1 br->L3.T2
+        e.g. 单相有源电力滤波装置6.plecs: Am3.T1 br->L2.T2
+----------------------------------------------------------------------------------------------------
+Label | dir=up flip=off
+   T1  = (+0, +20)   [x-evid 1, y-evid 1, samples 1]
+        e.g. buck_converter_with_voltage_controls.plecs: R.T2 br->Label.T1
+----------------------------------------------------------------------------------------------------
+LogicalOperator [Operator=6,Inputs=1] | dir=up flip=off
+   T2  = (-40, +0)   [x-evid 1, y-evid 2, samples 2]
+        e.g. buck电路闭环控制.plecs: Comparator.T3 br->Logical\nOperator1.T2
+        e.g. boost电路闭环控制.plecs: Comparator.T3 br->Logical\nOperator1.T2
+----------------------------------------------------------------------------------------------------
+LogicalOperator [Operator=6,Inputs=2] | dir=up flip=off
+   T1  = (+30, +0)   [x-evid 2, y-evid 2, samples 2]
+        e.g. 单相有源电力滤波装置6.plecs: Logical\nOperator1.T1 ->firstPt
+        e.g. 单相有源电力滤波装置6.plecs: Logical\nOperator2.T1 ->firstPt
+   T2  = (-30, +0)   [x-evid 1, y-evid 7, samples 8]
+        e.g. 单相整流器.plecs: Relational\nOperator.T3 br->Logical\nOperator.T2
+        e.g. 单相有源电力滤波装置6.plecs: Comparator2.T3 br->Logical\nOperator1.T2
+        e.g. 单相有源电力滤波装置6.plecs: Comparator3.T3 br->Logical\nOperator2.T2
+----------------------------------------------------------------------------------------------------
+ManualSwitch | dir=down flip=off
+   T2  = (+0, -40)   [x-evid 3, y-evid 1, samples 3]
+        e.g. 三相逆变PR控制.plecs: Vm5.T1 br->S1.T2
+        e.g. 三相逆变PR控制.plecs: L2.T2 br->S2.T2
+        e.g. 三相逆变PR控制.plecs: S3.T2 ->firstPt
+----------------------------------------------------------------------------------------------------
+MosfetWithDiode | dir=left flip=off
+   T1  = (?, +0)   [x-evid 0, y-evid 1, samples 1]
+        e.g. buck电路闭环控制.plecs: FETD3.T1 ->firstPt
+   T2  = (?, +0)   [x-evid 0, y-evid 1, samples 1]
+        e.g. buck电路闭环控制.plecs: FETD3.T2 ->firstPt
+----------------------------------------------------------------------------------------------------
+MosfetWithDiode | dir=right flip=off
+   T1  = (+60, +0)   [x-evid 1, y-evid 1, samples 1]
+        e.g. boost电路闭环控制.plecs: C1.T1 br->FETD1.T1
+   T2  = (?, +0)   [x-evid 0, y-evid 1, samples 1]
+        e.g. boost电路闭环控制.plecs: FETD.T1 br->FETD1.T2
+----------------------------------------------------------------------------------------------------
+MosfetWithDiode | dir=right flip=on
+   T1  = (-40, +0)   [x-evid 1, y-evid 1, samples 1]
+        e.g. buck_converter_with_voltage_controls.plecs: MOSFET.T1 ->firstPt
+   T2  = (+55, +0)   [x-evid 1, y-evid 1, samples 1]
+        e.g. buck_converter_with_voltage_controls.plecs: MOSFET.T2 ->firstPt
+   T3  = (+0, ?)   [x-evid 1, y-evid 0, samples 1]
+        e.g. buck_converter_with_voltage_controls.plecs: PWM\nGeneration.T1 ->MOSFET.T3 lastPt
+----------------------------------------------------------------------------------------------------
+MosfetWithDiode | dir=up flip=off
+   T1  = (+0, -40)   [x-evid 24, y-evid 5, samples 24]
+        e.g. 单相整流器.plecs: FETD.T2 br->FETD2.T1
+        e.g. 单相整流器.plecs: FETD1.T2 br->FETD3.T1
+        e.g. 单相整流器.plecs: FETD.T1 ->firstPt
+   T2  = (+0, +40)   [x-evid 24, y-evid 3, samples 24]
+        e.g. 单相整流器.plecs: FETD.T2 ->firstPt
+        e.g. 单相整流器.plecs: FETD1.T2 ->firstPt
+        e.g. 单相整流器.plecs: FETD2.T2 ->firstPt
+   T3  = (-35, +20)   [x-evid 4, y-evid 2, samples 4]
+        e.g. 单相有源电力滤波装置6.plecs: From6.T1 ->FETD1.T3 lastPt
+        e.g. 单相有源电力滤波装置6.plecs: From2.T1 ->FETD.T3 lastPt
+        e.g. 单相有源电力滤波装置6.plecs: From8.T1 ->FETD2.T3 lastPt
+----------------------------------------------------------------------------------------------------
+PlecsProbe | dir=right flip=off
+   T1  = (+30, +0)   [x-evid 1, y-evid 2, samples 2]
+        e.g. 单相整流器.plecs: Probe1.T1 ->firstPt
+        e.g. 单相整流器.plecs: Probe2.T1 ->firstPt
+----------------------------------------------------------------------------------------------------
+Product [Inputs=**] | dir=up flip=off
+   T1  = (+40, +0)   [x-evid 1, y-evid 1, samples 1]
+        e.g. 单项逆变PR闭环控制.plecs: Divide.T1 ->firstPt
+   T2  = (-45, -5)   [x-evid 2, y-evid 2, samples 2]
+        e.g. 单相整流器.plecs: Gain.T2 ->Product.T2 lastPt
+        e.g. 单项逆变PR闭环控制.plecs: Saturation.T2 ->Divide.T2 lastPt
+   T3  = (-45, +5)   [x-evid 2, y-evid 2, samples 2]
+        e.g. 单相整流器.plecs: Gain1.T2 ->Product.T3 lastPt
+        e.g. 单项逆变PR闭环控制.plecs: Sine Wave1.T1 ->Divide.T3 lastPt
+----------------------------------------------------------------------------------------------------
+Product [Inputs=**|] | dir=up flip=off
+   T1  = (+45, +0)   [x-evid 1, y-evid 1, samples 1]
+        e.g. 单相有源电力滤波装置6.plecs: Product9.T1 ->firstPt
+   T2  = (+0, -25)   [x-evid 1, y-evid 1, samples 2]
+        e.g. 单相有源电力滤波装置6.plecs: From23.T1 br->Product7.T2
+        e.g. 单相有源电力滤波装置6.plecs: LPF3.T2 br->Product9.T2
+   T3  = (-30, +0)   [x-evid 1, y-evid 1, samples 1]
+        e.g. 单相有源电力滤波装置6.plecs: LPF3.T2 br->Product9.T3
+----------------------------------------------------------------------------------------------------
+Product [Inputs=|**] | dir=up flip=off
+   T1  = (+20, +0)   [x-evid 1, y-evid 2, samples 2]
+        e.g. 单相有源电力滤波装置6.plecs: Product5.T1 ->firstPt
+        e.g. 单相有源电力滤波装置6.plecs: Product8.T1 ->firstPt
+   T2  = (-25, +0)   [x-evid 1, y-evid 2, samples 2]
+        e.g. 单相有源电力滤波装置6.plecs: LPF1.T2 br->Product8.T2
+        e.g. 单相有源电力滤波装置6.plecs: Gain5.T2 br->Product10.T2
+   T3  = (+0, +25)   [x-evid 3, y-evid 1, samples 4]
+        e.g. 单相有源电力滤波装置6.plecs: Sine Wave.T1 br->Product4.T3
+        e.g. 单相有源电力滤波装置6.plecs: Sine Wave.T1 br->Product5.T3
+        e.g. 单相有源电力滤波装置6.plecs: From23.T1 br->Product6.T3
+----------------------------------------------------------------------------------------------------
+Reference [Frame=[-15,-15;15,15]] | dir=up flip=off
+   T1  = (-50, +0)   [x-evid 3, y-evid 4, samples 4]
+        e.g. 单项逆变PR闭环控制.plecs: Vm1.T3 br->RMS Value.T1
+        e.g. 单项逆变PR闭环控制.plecs: Vm3.T3 br->RMS Value1.T1
+        e.g. 单项逆变PR闭环控制.plecs: Sine Wave3.T1 br->RMS Value2.T1
+   T2  = (+30, +0)   [x-evid 2, y-evid 2, samples 2]
+        e.g. 单项逆变PR闭环控制.plecs: RMS Value.T2 ->firstPt
+        e.g. 单项逆变PR闭环控制.plecs: RMS Value1.T2 ->firstPt
+----------------------------------------------------------------------------------------------------
+Reference [Frame=[-40,-20;40,20]] | dir=up flip=off
+   T5  = (+0, -55)   [x-evid 1, y-evid 1, samples 1]
+        e.g. 单相有源电力滤波装置6.plecs: Single-Phase PLL.T5 ->firstPt
+----------------------------------------------------------------------------------------------------
+Reference [Frame=[-40,-25;40,25]] | dir=up flip=off
+   T1  = (?, +0)   [x-evid 0, y-evid 1, samples 1]
+        e.g. 单相有源电力滤波装置6.plecs: Sum3.T1 br->Discrete PID\nController.T1
+   T2  = (+60, +0)   [x-evid 1, y-evid 2, samples 2]
+        e.g. 单相有源电力滤波装置6.plecs: Discrete PID\nController.T2 ->firstPt
+        e.g. 单项逆变PR闭环控制.plecs: Discrete PID\nController.T2 ->firstPt
+----------------------------------------------------------------------------------------------------
+RelationalOperator | dir=right flip=off
+   T1  = (-50, -5)   [x-evid 2, y-evid 3, samples 3]
+        e.g. 单相整流器.plecs: Gain2.T2 ->Relational\nOperator.T1 lastPt
+        e.g. 三相逆变PR控制.plecs: Demux.T4 ->Relational\nOperator2.T1 lastPt
+        e.g. 三相逆变PR控制.plecs: Demux.T2 ->Relational\nOperator.T1 lastPt
+   T2  = (-35, +5)   [x-evid 4, y-evid 5, samples 5]
+        e.g. 单相整流器.plecs: Triangular Wave.T1 ->Relational\nOperator.T2 lastPt
+        e.g. 三相逆变PR控制.plecs: Triangular Wave.T1 br->Relational\nOperator2.T2
+        e.g. 三相逆变PR控制.plecs: Triangular Wave.T1 br->Relational\nOperator1.T2
+   T3  = (+60, +0)   [x-evid 3, y-evid 4, samples 4]
+        e.g. 单相整流器.plecs: Relational\nOperator.T3 ->firstPt
+        e.g. 三相逆变PR控制.plecs: Relational\nOperator.T3 ->firstPt
+        e.g. 三相逆变PR控制.plecs: Relational\nOperator2.T3 ->firstPt
+----------------------------------------------------------------------------------------------------
+Resistor | dir=down flip=off
+   T1  = (+0, +60)   [x-evid 5, y-evid 3, samples 5]
+        e.g. 三相逆变PR控制.plecs: R1.T1 ->firstPt
+        e.g. 三相逆变PR控制.plecs: R1.T1 br->R2.T1
+        e.g. 三相逆变PR控制.plecs: R1.T1 br->R3.T1
+   T2  = (+0, -50)   [x-evid 3, y-evid 2, samples 3]
+        e.g. 三相逆变PR控制.plecs: FETD1.T1 br->R4.T2
+        e.g. buck_converter_with_voltage_controls.plecs: R.T2 ->firstPt
+        e.g. buck_converter_with_voltage_controls.plecs: S1.T1 ->R5.T2 lastPt
+----------------------------------------------------------------------------------------------------
+Resistor | dir=right flip=off
+   T1  = (+40, +0)   [x-evid 1, y-evid 2, samples 2]
+        e.g. 单相有源电力滤波装置6.plecs: R4.T1 ->firstPt
+        e.g. 单相有源电力滤波装置6.plecs: Am3.T1 br->R5.T1
+   T2  = (-30, +0)   [x-evid 1, y-evid 3, samples 3]
+        e.g. 单相有源电力滤波装置6.plecs: FETD.T2 br->R4.T2
+        e.g. 单相有源电力滤波装置6.plecs: KF1.T1 br->R3.T2
+        e.g. 单相有源电力滤波装置6.plecs: R5.T2 ->firstPt
+----------------------------------------------------------------------------------------------------
+Resistor | dir=up flip=off
+   T1  = (+0, -25)   [x-evid 7, y-evid 2, samples 7]
+        e.g. 单相整流器.plecs: FETD.T1 br->R1.T1
+        e.g. 单相有源电力滤波装置6.plecs: D3.T2 br->R1.T1
+        e.g. 单项逆变PR闭环控制.plecs: L1.T2 br->R1.T1
+   T2  = (+0, +35)   [x-evid 6, y-evid 3, samples 6]
+        e.g. 单相整流器.plecs: FETD2.T2 br->R1.T2
+        e.g. 单相有源电力滤波装置6.plecs: D2.T1 br->R1.T2
+        e.g. 单项逆变PR闭环控制.plecs: FETD3.T1 br->R1.T2
+----------------------------------------------------------------------------------------------------
+Saturation | dir=right flip=off
+   T1  = (-40, +0)   [x-evid 1, y-evid 1, samples 1]
+        e.g. 单项逆变PR闭环控制.plecs: Discrete PID\nController.T2 br->Saturation.T1
+   T2  = (+20, +0)   [x-evid 1, y-evid 3, samples 4]
+        e.g. 单相有源电力滤波装置6.plecs: Saturation.T2 ->firstPt
+        e.g. 单项逆变PR闭环控制.plecs: Saturation.T2 ->firstPt
+        e.g. buck电路闭环控制.plecs: Saturation.T2 ->firstPt
+----------------------------------------------------------------------------------------------------
+Scope | dir=up flip=off
+   T1  = (-30, +0)   [x-evid 3, y-evid 18, samples 24]
+        e.g. 单相整流器.plecs: Vm2.T3 ->Scope1.T1 lastPt
+        e.g. 单相整流器.plecs: Vm1.T3 ->Scope.T1 lastPt
+        e.g. 单相有源电力滤波装置6.plecs: Mux.T1 ->Scope10.T1 lastPt
+   T2  = (-35, -5)   [x-evid 2, y-evid 2, samples 3]
+        e.g. 单相有源电力滤波装置6.plecs: From9.T1 ->Scope10.T2 lastPt
+        e.g. 单相有源电力滤波装置6.plecs: Logical\nOperator1.T1 br->Scope11.T2
+        e.g. 三相逆变PR控制.plecs: Triangular Wave.T1 br->Scope4.T2
+   T3  = (-35, +5)   [x-evid 1, y-evid 2, samples 2]
+        e.g. 单相有源电力滤波装置6.plecs: From17.T1 ->Scope10.T3 lastPt
+        e.g. 单相有源电力滤波装置6.plecs: Comparator3.T3 br->Scope11.T3
+   T4  = (-30, +15)   [x-evid 1, y-evid 1, samples 2]
+        e.g. 单相有源电力滤波装置6.plecs: From21.T1 ->Scope10.T4 lastPt
+        e.g. 单相有源电力滤波装置6.plecs: Logical\nOperator2.T1 br->Scope11.T4
+   !! CONTRADICTION: T1 dx=-205 dy=-15 单相有源电力滤波装置6.plecs: Comparator2.T3 br->Scope11.T1
+   !! CONTRADICTION: T1 dx=-55 dy=-5 三相逆变PR控制.plecs: SVPWM.T2 br->Scope4.T1
+   !! CONTRADICTION: T1 dx=-50 dy=-5 三相逆变PR控制.plecs: From28.T1 br->Scope5.T1
+----------------------------------------------------------------------------------------------------
+SignalDemux [Width=2] | dir=right flip=on
+   T2  = (+10, -5)   [x-evid 1, y-evid 2, samples 2]
+        e.g. 三相逆变PR控制.plecs: Demux2.T2 ->firstPt
+        e.g. 三相逆变PR控制.plecs: Demux1.T2 ->firstPt
+   T3  = (+10, +5)   [x-evid 1, y-evid 2, samples 2]
+        e.g. 三相逆变PR控制.plecs: Demux1.T3 ->firstPt
+        e.g. 三相逆变PR控制.plecs: Demux2.T3 ->firstPt
+----------------------------------------------------------------------------------------------------
+SignalDemux [Width=3] | dir=right flip=on
+   T1  = (-55, +0)   [x-evid 1, y-evid 1, samples 1]
+        e.g. 三相逆变PR控制.plecs: SVPWM.T2 br->Demux.T1
+   T2  = (+30, -10)   [x-evid 1, y-evid 1, samples 1]
+        e.g. 三相逆变PR控制.plecs: Demux.T2 ->firstPt
+   T4  = (+30, +10)   [x-evid 1, y-evid 1, samples 1]
+        e.g. 三相逆变PR控制.plecs: Demux.T4 ->firstPt
+----------------------------------------------------------------------------------------------------
+SignalMux [Width=2] | dir=right flip=off
+   T1  = (+55, +0)   [x-evid 1, y-evid 1, samples 1]
+        e.g. 单相有源电力滤波装置6.plecs: Mux.T1 ->firstPt
+   T2  = (-30, -5)   [x-evid 2, y-evid 8, samples 8]
+        e.g. 单相有源电力滤波装置6.plecs: From11.T1 ->Mux.T2 lastPt
+        e.g. 单相有源电力滤波装置6.plecs: Sine Wave.T1 br->Mux1.T2
+        e.g. 单项逆变PR闭环控制.plecs: From5.T1 ->Mux.T2 lastPt
+   T3  = (-30, +5)   [x-evid 2, y-evid 8, samples 8]
+        e.g. 单相有源电力滤波装置6.plecs: From7.T1 ->Mux.T3 lastPt
+        e.g. 单相有源电力滤波装置6.plecs: From22.T1 ->Mux1.T3 lastPt
+        e.g. 单项逆变PR闭环控制.plecs: Sine Wave3.T1 br->Mux.T3
+----------------------------------------------------------------------------------------------------
+SignalMux [Width=3] | dir=right flip=off
+   T1  = (+20, +0)   [x-evid 1, y-evid 1, samples 1]
+        e.g. 三相逆变PR控制.plecs: Mux15.T1 ->firstPt
+   T2  = (-30, -10)   [x-evid 1, y-evid 2, samples 2]
+        e.g. 三相逆变PR控制.plecs: Sum.T1 ->Mux15.T2 lastPt
+        e.g. 三相逆变PR控制.plecs: Va_target1.T1 ->Mux16.T2 lastPt
+   T4  = (-30, +10)   [x-evid 1, y-evid 2, samples 2]
+        e.g. 三相逆变PR控制.plecs: Sum1.T1 ->Mux15.T4 lastPt
+        e.g. 三相逆变PR控制.plecs: Vc_target3.T1 ->Mux16.T4 lastPt
+----------------------------------------------------------------------------------------------------
+SignalSelector | dir=right flip=off
+   T1  = (?, +0)   [x-evid 0, y-evid 1, samples 1]
+        e.g. 单相有源电力滤波装置6.plecs: Single-Phase PLL.T5 ->Selector1.T1 lastPt
+   T2  = (+35, +0)   [x-evid 1, y-evid 1, samples 1]
+        e.g. 单相有源电力滤波装置6.plecs: Selector1.T2 ->firstPt
+----------------------------------------------------------------------------------------------------
+SineGenerator | dir=right flip=off
+   T1  = (+40, +0)   [x-evid 4, y-evid 7, samples 7]
+        e.g. 单相有源电力滤波装置6.plecs: Sine Wave.T1 ->firstPt
+        e.g. 单项逆变PR闭环控制.plecs: Sine Wave1.T1 ->firstPt
+        e.g. 单项逆变PR闭环控制.plecs: Sine Wave3.T1 ->firstPt
+----------------------------------------------------------------------------------------------------
+Step | dir=right flip=on
+   T1  = (?, +0)   [x-evid 0, y-evid 1, samples 1]
+        e.g. buck_converter_with_voltage_controls.plecs: Step.T1 ->firstPt
+----------------------------------------------------------------------------------------------------
+Subsystem [Frame=[-20,-20;20,20]] | dir=down flip=on
+   T1  = (-45, +0)   [x-evid 1, y-evid 1, samples 1]
+        e.g. buck_converter_with_voltage_controls.plecs: PWM\nGeneration.T1 ->firstPt
+----------------------------------------------------------------------------------------------------
+Sum [IconShape=1,Inputs=+-] | dir=up flip=off
+   T2  = (-40, -5)   [x-evid 2, y-evid 4, samples 4]
+        e.g. 单相整流器.plecs: Probe2.T1 ->Subtract1.T2 lastPt
+        e.g. 单项逆变PR闭环控制.plecs: From4.T1 ->Subtract.T2 lastPt
+        e.g. buck电路闭环控制.plecs: Constant.T1 ->Subtract.T2 lastPt
+   T3  = (-40, +5)   [x-evid 1, y-evid 3, samples 3]
+        e.g. 单项逆变PR闭环控制.plecs: target_AC1.T1 ->Subtract.T3 lastPt
+        e.g. buck电路闭环控制.plecs: From.T1 ->Subtract.T3 lastPt
+        e.g. boost电路闭环控制.plecs: From.T1 ->Subtract.T3 lastPt
+----------------------------------------------------------------------------------------------------
+Sum [IconShape=1,Inputs=-+] | dir=up flip=off
+   T2  = (-35, -5)   [x-evid 1, y-evid 1, samples 1]
+        e.g. 单相整流器.plecs: Probe1.T1 ->Subtract.T2 lastPt
+   T3  = (-35, +5)   [x-evid 1, y-evid 1, samples 1]
+        e.g. 单相整流器.plecs: Constant.T1 ->Subtract.T3 lastPt
+----------------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=+++] | dir=up flip=off
+   T2  = (+0, ?)   [x-evid 1, y-evid 0, samples 1]
+        e.g. 单相有源电力滤波装置6.plecs: Discrete PID\nController.T2 ->Sum5.T2 lastPt
+----------------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=++|] | dir=up flip=off
+   T1  = (+45, +0)   [x-evid 1, y-evid 1, samples 1]
+        e.g. 三相逆变PR控制.plecs: Sum.T1 ->firstPt
+   T2  = (+0, -30)   [x-evid 1, y-evid 1, samples 1]
+        e.g. 三相逆变PR控制.plecs: From22.T1 br->Sum.T2
+   T3  = (-55, +0)   [x-evid 1, y-evid 1, samples 1]
+        e.g. 三相逆变PR控制.plecs: PR Crtl_alpha.T2 br->Sum.T3
+----------------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=+|+] | dir=up flip=off
+   T2  = (+0, -55)   [x-evid 1, y-evid 1, samples 1]
+        e.g. 单相有源电力滤波装置6.plecs: Product8.T1 ->Sum4.T2 lastPt
+   T3  = (+0, +55)   [x-evid 1, y-evid 1, samples 1]
+        e.g. 单相有源电力滤波装置6.plecs: Product9.T1 ->Sum4.T3 lastPt
+----------------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=|++] | dir=up flip=off
+   T1  = (+45, +0)   [x-evid 1, y-evid 1, samples 1]
+        e.g. 三相逆变PR控制.plecs: Sum1.T1 ->firstPt
+   T3  = (+0, +40)   [x-evid 1, y-evid 1, samples 1]
+        e.g. 三相逆变PR控制.plecs: From23.T1 br->Sum1.T3
+----------------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=|+-] | dir=up flip=off
+   T1  = (+35, +0)   [x-evid 1, y-evid 1, samples 1]
+        e.g. 单相有源电力滤波装置6.plecs: Sum1.T1 ->firstPt
+   T2  = (-35, +0)   [x-evid 1, y-evid 1, samples 1]
+        e.g. 单相有源电力滤波装置6.plecs: Product5.T1 br->Sum1.T2
+----------------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=|-+] | dir=up flip=off
+   T1  = (+55, +0)   [x-evid 1, y-evid 1, samples 1]
+        e.g. 单相有源电力滤波装置6.plecs: Sum3.T1 ->firstPt
+----------------------------------------------------------------------------------------------------
+Switch | dir=down flip=off
+   T1  = (+0, +45)   [x-evid 3, y-evid 1, samples 3]
+        e.g. 单相有源电力滤波装置6.plecs: Am3.T2 br->KF2.T1
+        e.g. 单相有源电力滤波装置6.plecs: KC.T1 ->firstPt
+        e.g. 单相有源电力滤波装置6.plecs: KF1.T1 ->firstPt
+   T2  = (+0, -50)   [x-evid 4, y-evid 1, samples 4]
+        e.g. 单相有源电力滤波装置6.plecs: D3.T2 br->KC.T2
+        e.g. 单相有源电力滤波装置6.plecs: D3.T1 br->KF1.T2
+        e.g. 单相有源电力滤波装置6.plecs: D1.T1 br->KD.T2
+----------------------------------------------------------------------------------------------------
+Switch | dir=left flip=on
+   T1  = (+30, +0)   [x-evid 1, y-evid 1, samples 1]
+        e.g. buck_converter_with_voltage_controls.plecs: S1.T1 ->firstPt
+   T2  = (-30, +0)   [x-evid 1, y-evid 1, samples 1]
+        e.g. buck_converter_with_voltage_controls.plecs: R.T2 br->S1.T2
+   T3  = (+0, -35)   [x-evid 1, y-evid 1, samples 1]
+        e.g. buck_converter_with_voltage_controls.plecs: Step.T1 ->S1.T3 lastPt
+----------------------------------------------------------------------------------------------------
+Switch | dir=right flip=off
+   T1  = (+25, +0)   [x-evid 1, y-evid 1, samples 1]
+        e.g. 单相有源电力滤波装置6.plecs: Am3.T2 br->KLF.T1
+   T3  = (+0, ?)   [x-evid 1, y-evid 0, samples 1]
+        e.g. 单相有源电力滤波装置6.plecs: Constant5.T1 ->KLF.T3 lastPt
+----------------------------------------------------------------------------------------------------
+TriangleGenerator | dir=right flip=off
+   T1  = (+35, +0)   [x-evid 3, y-evid 9, samples 9]
+        e.g. 单相整流器.plecs: Triangular Wave.T1 ->firstPt
+        e.g. 单相有源电力滤波装置6.plecs: Triangular Wave2.T1 ->firstPt
+        e.g. 单相有源电力滤波装置6.plecs: Triangular Wave3.T1 ->firstPt
+----------------------------------------------------------------------------------------------------
+Voltmeter | dir=up flip=off
+   T1  = (+0, -20)   [x-evid 12, y-evid 3, samples 15]
+        e.g. 单相整流器.plecs: FETD.T1 br->Vm1.T1
+        e.g. 单相整流器.plecs: V_ac.T1 br->Vm2.T1
+        e.g. 单相有源电力滤波装置6.plecs: D3.T2 br->Vm1.T1
+   T2  = (+0, +20)   [x-evid 13, y-evid 2, samples 15]
+        e.g. 单相整流器.plecs: FETD1.T2 br->Vm2.T2
+        e.g. 单相整流器.plecs: FETD2.T2 br->Vm1.T2
+        e.g. 单相有源电力滤波装置6.plecs: D2.T1 br->Vm1.T2
+   T3  = (+15, +0)   [x-evid 5, y-evid 9, samples 13]
+        e.g. 单相整流器.plecs: Vm2.T3 ->firstPt
+        e.g. 单相整流器.plecs: Vm1.T3 ->firstPt
+        e.g. 单相有源电力滤波装置6.plecs: Vm2.T3 ->firstPt
+----------------------------------------------------------------------------------------------------
+
+DIRECT src--dst straight connections (validation / extra constraints):
+  MISALIGNED 单相整流器.plecs From3.T1--FETD2.T3 : src(200,260) dst(205,280)
+  MISALIGNED 单项逆变PR闭环控制.plecs From.T1--FETD1.T3 : src(230,330) dst(240,350)
+  MISALIGNED 单项逆变PR闭环控制.plecs From1.T1--FETD2.T3 : src(355,175) dst(360,195)
+  MISALIGNED 单项逆变PR闭环控制.plecs From2.T1--FETD.T3 : src(225,175) dst(240,195)
+  MISALIGNED 单项逆变PR闭环控制.plecs From6.T1--FETD5.T3 : src(1115,885) dst(1125,905)
+  MISALIGNED 单项逆变PR闭环控制.plecs From7.T1--FETD6.T3 : src(1240,730) dst(1245,750)
+  MISALIGNED 单项逆变PR闭环控制.plecs From8.T1--FETD4.T3 : src(1110,730) dst(1125,750)
+  MISALIGNED 三相逆变PR控制.plecs From8.T1--FETD2.T3 : src(510,375) dst(515,395)
+  MISALIGNED 三相逆变PR控制.plecs From9.T1--FETD1.T3 : src(640,125) dst(650,145)
+  MISALIGNED 三相逆变PR控制.plecs From10.T1--FETD4.T3 : src(780,125) dst(790,145)
+  MISALIGNED 三相逆变PR控制.plecs From11.T1--FETD5.T3 : src(780,375) dst(790,395)
+  MISALIGNED 三相逆变PR控制.plecs From12.T1--FETD3.T3 : src(640,375) dst(650,395)
+  MISALIGNED 三相逆变PR控制.plecs From29.T1--Scope5.T2 : src(1395,210) dst(1480,200)
+  MISALIGNED buck_converter_with_voltage_controls.plecs Demux.T4--Scope.T3 : src(460,75) dst(430,70)
+  MISALIGNED buck_converter_with_voltage_controls.plecs Demux.T2--Scope.T1 : src(460,55) dst(435,65)
+  direct connections: 54 orthogonal-consistent, 15 misaligned, 41 skipped (unsolved offsets)

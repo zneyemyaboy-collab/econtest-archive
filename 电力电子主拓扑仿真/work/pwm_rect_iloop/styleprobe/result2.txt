@@ -1,0 +1,519 @@
+ACVoltageSource | dir=down flip=on
+   T1  = (+0, ?)   x:med(2 forced) y:none  adj=2
+        单相整流器.plecs V_ac.T1 src(1pt)
+   T2  = (+0, ?)   x:med(2 forced) y:none  adj=2
+        单相整流器.plecs V_ac.T2<-br(node)
+------------------------------------------------------------------------------------------
+Ammeter | dir=down flip=off
+   T1  = (+0, ?)   x:med(1 pin) y:none  adj=1
+        单相有源电力滤波装置6.plecs Am3.T1 src pin_ox
+   T2  = (+0, ?)   x:low(1 forced) y:none  adj=1
+        单相有源电力滤波装置6.plecs Am3.T2 src(1pt)
+------------------------------------------------------------------------------------------
+Ammeter | dir=left flip=off
+   T1  = (?, +0)   x:none y:low(1 forced)  adj=1
+        单相有源电力滤波装置6.plecs Am2.T1<-br(node)
+   T2  = (?, +0)   x:none y:low(1 forced)  adj=1
+        单相有源电力滤波装置6.plecs Am2.T2 src(1pt)
+   T3  = (+0, ?)   x:low(1 forced) y:none  adj=1
+        单相有源电力滤波装置6.plecs Am2.T3 src(1pt)
+------------------------------------------------------------------------------------------
+Ammeter | dir=right flip=off
+   T1  = (?, +0)   x:none y:med(1 pin)  adj=1
+        单相有源电力滤波装置6.plecs Am1.T1<-br pin_oy
+   T2  = (?, +0)   x:none y:med(1 pin)  adj=1
+        单相有源电力滤波装置6.plecs Am1.T2<-br pin_oy
+   T3  = (+0, ?)   x:med(1 pin) y:none  adj=1
+        单相有源电力滤波装置6.plecs Am1.T3 src pin_ox
+------------------------------------------------------------------------------------------
+CScript | dir=up flip=off
+   T1  = (?, +0)   x:none y:med(2 forced)  adj=2
+        单相有源电力滤波装置6.plecs RPT.T1<-br(node)
+        NOTE: x forced-vote ambiguous {-50.0: 1, -100.0: 1}
+   T2  = (?, +0)   x:none y:med(5 forced)  adj=5
+        单相有源电力滤波装置6.plecs LPF1.T2 src(1pt)
+        NOTE: x forced-vote ambiguous {60.0: 1, 55.0: 1, 65.0: 1, 80.0: 1}
+------------------------------------------------------------------------------------------
+Capacitor | dir=down flip=on
+   T1  = (+0, ?)   x:med(1 pin) y:none  adj=12
+        单相有源电力滤波装置6.plecs C1.T1<-KC dst pin_ox
+        单相整流器.plecs C1.T1<-br(node)
+   T2  = (+0, ?)   x:high(2 pins) y:none  adj=14
+        三相逆变PR控制.plecs C3.T2 src pin_ox
+        三相逆变PR控制.plecs C1.T2<-br pin_ox
+        单相整流器.plecs C1.T2<-br(node)
+------------------------------------------------------------------------------------------
+Capacitor | dir=left flip=on
+   T2  = (?, +0)   x:none y:low(1 forced)  adj=1
+        buck_converter_with_voltage_controls.plecs/Voltage Controller C3.T2<-br(node)
+------------------------------------------------------------------------------------------
+Capacitor | dir=right flip=on
+   T1  = (?, +0)   x:none y:med(1 pin)  adj=1
+        buck_converter_with_voltage_controls.plecs/Voltage Controller C2.T1<-br pin_oy
+   T2  = (?, +0)   x:none y:med(1 pin)  adj=1
+        buck_converter_with_voltage_controls.plecs/Voltage Controller C2.T2<-br pin_oy
+------------------------------------------------------------------------------------------
+Comparator | dir=right flip=off
+   T1  = (?, -5)   x:none y:high(5 pins)  adj=5
+        单相有源电力滤波装置6.plecs Comparator2.T1<-br pin_oy
+        单相有源电力滤波装置6.plecs Comparator3.T1<-br pin_oy
+   T2  = (?, +5)   x:none y:high(6 pins)  adj=6
+        单相有源电力滤波装置6.plecs Comparator2.T2<-Triangular Wave2 dst pin_oy
+        单相有源电力滤波装置6.plecs Comparator3.T2<-Triangular Wave3 dst pin_oy
+   T3  = (?, +0)   x:none y:med(6 forced)  adj=6
+        单相有源电力滤波装置6.plecs Comparator2.T3 src(1pt)
+        NOTE: x forced-vote ambiguous {50.0: 2, 40.0: 2, 55.0: 1, 30.0: 1}
+------------------------------------------------------------------------------------------
+ConfigurableSubsystem [Frame=[-50,-35;50,35]] | dir=up flip=off
+   T3  = (?, +0)   x:none y:med(1 pin)  adj=1
+        buck_converter_with_voltage_controls.plecs Voltage Controller.T3<-Vm1 dst pin_oy
+------------------------------------------------------------------------------------------
+Constant [Frame=[-10,-10;10,10]] | dir=right flip=off
+   T1  = (?, +0)   x:none y:high(4 pins)  adj=5
+        单相整流器.plecs Constant.T1 src pin_oy
+        单项逆变PR闭环控制.plecs target_AC1.T1 src pin_oy
+        单相有源电力滤波装置6.plecs Constant5.T1 src(1pt)
+------------------------------------------------------------------------------------------
+DCVoltageSource | dir=down flip=on
+   T1  = (+0, ?)   x:med(1 pin) y:none  adj=7
+        单相有源电力滤波装置6.plecs V_dc.T1<-br pin_ox
+        单项逆变PR闭环控制.plecs V_dc.T1<-br(node)
+   T2  = (+0, ?)   x:med(1 pin) y:none  adj=7
+        buck_converter_with_voltage_controls.plecs V_dc.T2<-br pin_ox
+        单相有源电力滤波装置6.plecs V_dc.T2<-R4 dst(1pt)
+------------------------------------------------------------------------------------------
+DCVoltageSource | dir=up flip=off
+   T1  = (+0, ?)   x:low(1 forced) y:none  adj=1
+        buck_converter_with_voltage_controls.plecs/Voltage Controller V_ref.T1<-Op-Amp1 dst(1pt)
+   T2  = (+0, ?)   x:low(1 forced) y:none  adj=1
+        buck_converter_with_voltage_controls.plecs/Voltage Controller V_ref.T2<-br(node)
+------------------------------------------------------------------------------------------
+Diode | dir=down flip=off
+   T1  = (+0, ?)   x:high(2 pins) y:none  adj=4
+        单相有源电力滤波装置6.plecs D2.T1 src pin_ox
+        单相有源电力滤波装置6.plecs D3.T1 src pin_ox
+        单相有源电力滤波装置6.plecs D4.T1<-br(node)
+   T2  = (+0, ?)   x:med(1 pin) y:none  adj=3
+        单相有源电力滤波装置6.plecs D1.T2<-br pin_ox
+        单相有源电力滤波装置6.plecs D3.T2 src(1pt)
+------------------------------------------------------------------------------------------
+Diode | dir=up flip=on
+   T1  = (+0, ?)   x:low(1 forced) y:none  adj=1
+        buck_converter_with_voltage_controls.plecs D1.T1 src(1pt)
+   T2  = (+0, ?)   x:low(1 forced) y:none  adj=1
+        buck_converter_with_voltage_controls.plecs D1.T2<-br(node)
+------------------------------------------------------------------------------------------
+DiscreteTransferFunction [Frame=[-30,-15;30,15]] | dir=right flip=off
+   T2  = (+50, ?)   x:med(2 forced) y:none  adj=2
+        buck_converter_with_voltage_controls.plecs/Voltage Controller Discrete\nTransfer Fcn.T2 src(1pt)
+------------------------------------------------------------------------------------------
+Display [Frame=[-31,-11;31,11]] | dir=up flip=off
+   T1  = (?, +0)   x:none y:high(2 pins)  adj=9
+        三相逆变PR控制.plecs Display3.T1<-br pin_oy
+        buck电路闭环控制.plecs Display2.T1<-Vm3 dst pin_oy
+        单项逆变PR闭环控制.plecs Display1.T1<-Vm2 dst(1pt)
+------------------------------------------------------------------------------------------
+From | dir=right flip=off
+   T1  = (?, +0)   x:none y:high(11 pins)  adj=20
+        单相有源电力滤波装置6.plecs From11.T1 src pin_oy
+        单相有源电力滤波装置6.plecs From7.T1 src pin_oy
+        单相有源电力滤波装置6.plecs From6.T1 src(1pt)
+------------------------------------------------------------------------------------------
+Gain | dir=right flip=off
+   T1  = (?, +0)   x:none y:high(2 pins)  adj=3
+        buck_converter_with_voltage_controls.plecs/Voltage Controller Integrator\nGain.T1<-br pin_oy
+        buck_converter_with_voltage_controls.plecs/Voltage Controller Integrator\nGain.T1<-br pin_oy
+        单项逆变PR闭环控制.plecs Gain.T1<-br(node)
+   T2  = (?, +0)   x:none y:high(3 pins)  adj=4
+        单相整流器.plecs Gain.T2 src pin_oy
+        单相整流器.plecs Gain1.T2 src pin_oy
+        单相有源电力滤波装置6.plecs Gain5.T2 src(1pt)
+------------------------------------------------------------------------------------------
+Goto | dir=left flip=off
+   T1  = (+50, ?)   x:low(1 forced) y:none  adj=1
+        三相逆变PR控制.plecs Goto18.T1<-br(node)
+------------------------------------------------------------------------------------------
+Goto | dir=right flip=off
+   T1  = (-20, +0)   x:med(1 pin) y:high(7 pins)  adj=25
+        单相有源电力滤波装置6.plecs Goto6.T1<-Vm2 dst pin_oy
+        单相有源电力滤波装置6.plecs Goto11.T1<-Am1 dst pin_ox
+        单相整流器.plecs Goto.T1<-br(node)
+------------------------------------------------------------------------------------------
+Ground | dir=up flip=off
+   T1  = (+0, ?)   x:med(2 forced) y:none  adj=2
+        buck_converter_with_voltage_controls.plecs/Voltage Controller Ground1.T1 src(1pt)
+------------------------------------------------------------------------------------------
+Inductor | dir=left flip=off
+   T1  = (?, +0)   x:none y:med(1 pin)  adj=10
+        boost电路闭环控制.plecs L1.T1<-br pin_oy
+        单相整流器.plecs L1.T1<-br(node)
+   T2  = (?, +0)   x:none y:med(10 forced)  adj=10
+        单相整流器.plecs L1.T2<-br(node)
+        NOTE: x forced-vote ambiguous {75.0: 3, 70.0: 2, 60.0: 2, 110.0: 1}
+------------------------------------------------------------------------------------------
+Inductor | dir=right flip=off
+   T1  = (?, +0)   x:none y:med(2 forced)  adj=2
+        单相有源电力滤波装置6.plecs L2.T1<-br(node)
+        NOTE: x forced-vote ambiguous {75.0: 1, 205.0: 1}
+   T2  = (?, +0)   x:none y:med(1 pin)  adj=2
+        单相有源电力滤波装置6.plecs L2.T2<-br pin_oy
+        单相有源电力滤波装置6.plecs L3.T2<-br(node)
+------------------------------------------------------------------------------------------
+Input | dir=right flip=off
+   T1  = (+60, ?)   x:med(2 forced) y:none  adj=2
+        buck_converter_with_voltage_controls.plecs/Voltage Controller vo_sen.T1 src(1pt)
+------------------------------------------------------------------------------------------
+Integrator | dir=right flip=off
+   T2  = (+40, ?)   x:low(1 forced) y:none  adj=1
+        buck_converter_with_voltage_controls.plecs/Voltage Controller Integrator.T2 src(1pt)
+------------------------------------------------------------------------------------------
+Label | dir=up flip=off
+   T1  = (+0, ?)   x:low(1 forced) y:none  adj=1
+        buck_converter_with_voltage_controls.plecs Label.T1<-br(node)
+------------------------------------------------------------------------------------------
+LogicalOperator [Operator=6,Inputs=1] | dir=up flip=off
+   T2  = (?, +0)   x:none y:high(2 pins)  adj=2
+        buck电路闭环控制.plecs Logical\nOperator1.T2<-br pin_oy
+        boost电路闭环控制.plecs Logical\nOperator1.T2<-br pin_oy
+------------------------------------------------------------------------------------------
+LogicalOperator [Operator=6,Inputs=2] | dir=up flip=off
+   T1  = (?, +0)   x:none y:med(1 pin)  adj=2
+        单相有源电力滤波装置6.plecs Logical\nOperator2.T1 src pin_oy
+        单相有源电力滤波装置6.plecs Logical\nOperator1.T1 src(1pt)
+   T2  = (-30, +0)   x:low(1 forced) y:high(7 pins)  adj=8
+        单相整流器.plecs Logical\nOperator.T2<-br pin_oy
+        单相有源电力滤波装置6.plecs Logical\nOperator1.T2<-br pin_oy
+        单相有源电力滤波装置6.plecs Logical\nOperator2.T2<-br(node)
+------------------------------------------------------------------------------------------
+ManualSwitch | dir=down flip=off
+   T2  = (+0, ?)   x:high(3 pins) y:none  adj=3
+        三相逆变PR控制.plecs S1.T2<-br pin_ox
+        三相逆变PR控制.plecs S2.T2<-br pin_ox
+------------------------------------------------------------------------------------------
+MosfetWithDiode | dir=left flip=off
+   T1  = (?, +0)   x:none y:low(1 forced)  adj=1
+        buck电路闭环控制.plecs FETD3.T1 src(1pt)
+   T2  = (?, +0)   x:none y:low(1 forced)  adj=1
+        buck电路闭环控制.plecs FETD3.T2 src(1pt)
+------------------------------------------------------------------------------------------
+MosfetWithDiode | dir=right flip=off
+   T1  = (+60, ?)   x:low(1 forced) y:none  adj=1
+        boost电路闭环控制.plecs FETD1.T1<-br(node)
+   T2  = (?, +0)   x:none y:low(1 forced)  adj=1
+        boost电路闭环控制.plecs FETD1.T2<-br(node)
+------------------------------------------------------------------------------------------
+MosfetWithDiode | dir=right flip=on
+   T1  = (-40, ?)   x:low(1 forced) y:none  adj=1
+        buck_converter_with_voltage_controls.plecs MOSFET.T1 src(1pt)
+   T2  = (+55, ?)   x:low(1 forced) y:none  adj=1
+        buck_converter_with_voltage_controls.plecs MOSFET.T2 src(1pt)
+   T3  = (+0, ?)   x:low(1 forced) y:none  adj=1
+        buck_converter_with_voltage_controls.plecs MOSFET.T3<-PWM\nGeneration dst(1pt)
+------------------------------------------------------------------------------------------
+MosfetWithDiode | dir=up flip=off
+   T1  = (+0, ?)   x:high(5 pins) y:none  adj=24
+        单相整流器.plecs FETD.T1 src pin_ox
+        单相有源电力滤波装置6.plecs FETD3.T1<-br pin_ox
+        单相整流器.plecs FETD2.T1<-br(node)
+   T2  = (+0, ?)   x:high(5 pins) y:none  adj=24
+        单相整流器.plecs FETD2.T2 src pin_ox
+        单相有源电力滤波装置6.plecs FETD2.T2<-br pin_ox
+        单相整流器.plecs FETD.T2 src(1pt)
+   T3  = (-35, ?)   x:med(4 forced) y:none  adj=4
+        单相有源电力滤波装置6.plecs FETD1.T3<-From6 dst(1pt)
+------------------------------------------------------------------------------------------
+PlecsProbe | dir=right flip=off
+   T1  = (?, +0)   x:none y:high(2 pins)  adj=2
+        单相整流器.plecs Probe1.T1 src pin_oy
+        单相整流器.plecs Probe2.T1 src pin_oy
+------------------------------------------------------------------------------------------
+Product [Inputs=**] | dir=up flip=off
+   T1  = (+40, ?)   x:low(1 forced) y:none  adj=1
+        单项逆变PR闭环控制.plecs Divide.T1 src(1pt)
+   T2  = (?, -5)   x:none y:high(2 pins)  adj=2
+        单相整流器.plecs Product.T2<-Gain dst pin_oy
+        单项逆变PR闭环控制.plecs Divide.T2<-Saturation dst pin_oy
+   T3  = (?, +5)   x:none y:high(2 pins)  adj=2
+        单相整流器.plecs Product.T3<-Gain1 dst pin_oy
+        单项逆变PR闭环控制.plecs Divide.T3<-Sine Wave1 dst pin_oy
+------------------------------------------------------------------------------------------
+Product [Inputs=**|] | dir=up flip=off
+   T1  = (+45, ?)   x:low(1 forced) y:none  adj=1
+        单相有源电力滤波装置6.plecs Product9.T1 src(1pt)
+   T2  = (+0, -25)   x:low(1 forced) y:med(1 pin)  adj=2
+        单相有源电力滤波装置6.plecs Product9.T2<-br pin_oy
+        单相有源电力滤波装置6.plecs Product7.T2<-br(node)
+   T3  = (-30, ?)   x:low(1 forced) y:none  adj=1
+        单相有源电力滤波装置6.plecs Product9.T3<-br(node)
+------------------------------------------------------------------------------------------
+Product [Inputs=|**] | dir=up flip=off
+   T1  = (?, +0)   x:none y:med(2 forced)  adj=2
+        单相有源电力滤波装置6.plecs Product5.T1 src(1pt)
+        NOTE: x forced-vote ambiguous {20.0: 1, 45.0: 1}
+   T2  = (?, +0)   x:none y:med(2 forced)  adj=2
+        单相有源电力滤波装置6.plecs Product8.T2<-br(node)
+        NOTE: x forced-vote ambiguous {-30.0: 1, -25.0: 1}
+   T3  = (+0, +25)   x:med(1 pin) y:med(1 pin)  adj=4
+        单相有源电力滤波装置6.plecs Product5.T3<-br pin_ox
+        单相有源电力滤波装置6.plecs Product8.T3<-br pin_oy
+        单相有源电力滤波装置6.plecs Product4.T3<-br(node)
+------------------------------------------------------------------------------------------
+Reference [Frame=[-15,-15;15,15]] | dir=up flip=off
+   T1  = (?, +0)   x:none y:med(1 pin)  adj=4
+        单项逆变PR闭环控制.plecs RMS Value2.T1<-br pin_oy
+        单项逆变PR闭环控制.plecs RMS Value.T1<-br(node)
+   T2  = (+30, ?)   x:med(2 forced) y:none  adj=2
+        单项逆变PR闭环控制.plecs RMS Value.T2 src(1pt)
+------------------------------------------------------------------------------------------
+Reference [Frame=[-20,-20;20,20]] | dir=up flip=off
+   T1  = (-55, ?)   x:low(1 forced) y:none  adj=1
+        buck_converter_with_voltage_controls.plecs/Voltage Controller Op-Amp1.T1 src(1pt)
+   T2  = (?, +10)   x:none y:low(1 forced)  adj=1
+        buck_converter_with_voltage_controls.plecs/Voltage Controller Op-Amp1.T2<-br(node)
+   T3  = (+60, ?)   x:low(1 forced) y:none  adj=1
+        buck_converter_with_voltage_controls.plecs/Voltage Controller Op-Amp1.T3 src(1pt)
+   T4  = (+0, ?)   x:low(1 forced) y:none  adj=1
+        buck_converter_with_voltage_controls.plecs/Voltage Controller Op-Amp1.T4<-br(node)
+------------------------------------------------------------------------------------------
+Reference [Frame=[-40,-20;40,20]] | dir=up flip=off
+   T5  = (+0, ?)   x:low(1 forced) y:none  adj=1
+        单相有源电力滤波装置6.plecs Single-Phase PLL.T5 src(1pt)
+------------------------------------------------------------------------------------------
+Reference [Frame=[-40,-25;40,25]] | dir=up flip=off
+   T1  = (?, +0)   x:none y:med(1 pin)  adj=1
+        单相有源电力滤波装置6.plecs Discrete PID\nController.T1<-br pin_oy
+   T2  = (?, +0)   x:none y:med(2 forced)  adj=2
+        单相有源电力滤波装置6.plecs Discrete PID\nController.T2 src(1pt)
+        NOTE: x forced-vote ambiguous {105.0: 1, 60.0: 1}
+------------------------------------------------------------------------------------------
+RelationalOperator | dir=right flip=off
+   T1  = (?, -5)   x:none y:high(3 pins)  adj=3
+        单相整流器.plecs Relational\nOperator.T1<-Gain2 dst pin_oy
+        三相逆变PR控制.plecs Relational\nOperator2.T1<-Demux dst pin_oy
+   T2  = (?, +5)   x:none y:high(3 pins)  adj=5
+        单相整流器.plecs Relational\nOperator.T2<-Triangular Wave dst pin_oy
+        三相逆变PR控制.plecs Relational\nOperator.T2<-br pin_oy
+        三相逆变PR控制.plecs Relational\nOperator2.T2<-br(node)
+   T3  = (?, +0)   x:none y:med(4 forced)  adj=4
+        单相整流器.plecs Relational\nOperator.T3 src(1pt)
+        NOTE: x forced-vote ambiguous {60.0: 3, 40.0: 1}
+------------------------------------------------------------------------------------------
+Resistor | dir=down flip=off
+   T1  = (+0, ?)   x:high(4 pins) y:none  adj=6
+        三相逆变PR控制.plecs R1.T1 src pin_ox
+        三相逆变PR控制.plecs R3.T1<-br pin_ox
+        三相逆变PR控制.plecs R2.T1<-br(node)
+   T2  = (+0, ?)   x:med(4 forced) y:none  adj=4
+        三相逆变PR控制.plecs R4.T2<-br(node)
+------------------------------------------------------------------------------------------
+Resistor | dir=left flip=on
+   T1  = (?, +0)   x:none y:med(1 pin)  adj=3
+        buck_converter_with_voltage_controls.plecs/Voltage Controller R3.T1<-br pin_oy
+        buck_converter_with_voltage_controls.plecs/Voltage Controller R2.T1<-br(node)
+   T2  = (-30, ?)   x:low(1 forced) y:none  adj=1
+        buck_converter_with_voltage_controls.plecs/Voltage Controller R2.T2 src(1pt)
+------------------------------------------------------------------------------------------
+Resistor | dir=right flip=off
+   T1  = (?, +0)   x:none y:med(1 pin)  adj=2
+        单相有源电力滤波装置6.plecs R5.T1<-br pin_oy
+        单相有源电力滤波装置6.plecs R4.T1 src(1pt)
+   T2  = (?, +0)   x:none y:med(3 forced)  adj=3
+        单相有源电力滤波装置6.plecs R4.T2<-br(node)
+        NOTE: x forced-vote ambiguous {-80.0: 1, -30.0: 1, -55.0: 1}
+------------------------------------------------------------------------------------------
+Resistor | dir=up flip=off
+   T1  = (+0, ?)   x:med(7 forced) y:none  adj=7
+        单相整流器.plecs R1.T1<-br(node)
+   T2  = (+0, ?)   x:med(1 pin) y:none  adj=6
+        单相有源电力滤波装置6.plecs R1.T2<-br pin_ox
+        单相整流器.plecs R1.T2<-br(node)
+------------------------------------------------------------------------------------------
+Saturation | dir=right flip=off
+   T1  = (-40, ?)   x:low(1 forced) y:none  adj=1
+        单项逆变PR闭环控制.plecs Saturation.T1<-br(node)
+   T2  = (+20, +0)   x:med(1 pin) y:high(3 pins)  adj=4
+        单相有源电力滤波装置6.plecs Saturation.T2 src pin_ox
+        单项逆变PR闭环控制.plecs Saturation.T2 src pin_oy
+------------------------------------------------------------------------------------------
+Scope [Nin=1] | dir=up flip=off
+   T1  = (-30, +0)   x:med(2 forced) y:high(15 pins)  adj=20
+        单相有源电力滤波装置6.plecs Scope9.T1<-br pin_oy
+        单相有源电力滤波装置6.plecs Scope4.T1<-br pin_oy
+        单相整流器.plecs Scope1.T1<-Vm2 dst(1pt)
+------------------------------------------------------------------------------------------
+Scope [Nin=2] | dir=up flip=off
+   T1  = (?, -5)   x:none y:high(2 pins)  adj=2
+        三相逆变PR控制.plecs Scope4.T1<-br pin_oy
+        三相逆变PR控制.plecs Scope5.T1<-br pin_oy
+   T2  = (?, +5)   x:none y:med(1 pin)  adj=1
+        三相逆变PR控制.plecs Scope4.T2<-br pin_oy
+------------------------------------------------------------------------------------------
+Scope [Nin=4] | dir=up flip=off
+   T1  = (-30, -15)   x:low(1 forced) y:med(1 pin)  adj=2
+        单相有源电力滤波装置6.plecs Scope11.T1<-br pin_oy
+        单相有源电力滤波装置6.plecs Scope10.T1<-Mux dst(1pt)
+   T2  = (?, -5)   x:none y:high(2 pins)  adj=2
+        单相有源电力滤波装置6.plecs Scope10.T2<-From9 dst pin_oy
+        单相有源电力滤波装置6.plecs Scope11.T2<-br pin_oy
+   T3  = (?, +5)   x:none y:high(2 pins)  adj=2
+        单相有源电力滤波装置6.plecs Scope10.T3<-From17 dst pin_oy
+        单相有源电力滤波装置6.plecs Scope11.T3<-br pin_oy
+   T4  = (-30, +15)   x:low(1 forced) y:med(1 pin)  adj=2
+        单相有源电力滤波装置6.plecs Scope11.T4<-br pin_oy
+        单相有源电力滤波装置6.plecs Scope10.T4<-From21 dst(1pt)
+------------------------------------------------------------------------------------------
+SignalDemux [Width=2] | dir=right flip=on
+   T2  = (?, -5)   x:none y:high(2 pins)  adj=2
+        三相逆变PR控制.plecs Demux2.T2 src pin_oy
+        三相逆变PR控制.plecs Demux1.T2 src pin_oy
+   T3  = (?, +5)   x:none y:high(2 pins)  adj=2
+        三相逆变PR控制.plecs Demux1.T3 src pin_oy
+        三相逆变PR控制.plecs Demux2.T3 src pin_oy
+------------------------------------------------------------------------------------------
+SignalDemux [Width=3] | dir=right flip=on
+   T1  = (-55, ?)   x:low(1 forced) y:none  adj=1
+        三相逆变PR控制.plecs Demux.T1<-br(node)
+   T2  = (?, -10)   x:none y:med(1 pin)  adj=1
+        三相逆变PR控制.plecs Demux.T2 src pin_oy
+   T4  = (?, +10)   x:none y:med(1 pin)  adj=1
+        三相逆变PR控制.plecs Demux.T4 src pin_oy
+------------------------------------------------------------------------------------------
+SignalMux [Width=2] | dir=right flip=off
+   T1  = (+55, ?)   x:low(1 forced) y:none  adj=1
+        单相有源电力滤波装置6.plecs Mux.T1 src(1pt)
+   T2  = (?, -5)   x:none y:high(8 pins)  adj=8
+        单相有源电力滤波装置6.plecs Mux.T2<-From11 dst pin_oy
+        单相有源电力滤波装置6.plecs Mux1.T2<-br pin_oy
+   T3  = (?, +5)   x:none y:high(7 pins)  adj=8
+        单相有源电力滤波装置6.plecs Mux.T3<-From7 dst pin_oy
+        单相有源电力滤波装置6.plecs Mux1.T3<-From22 dst pin_oy
+        三相逆变PR控制.plecs Mux1.T3<-br(node)
+------------------------------------------------------------------------------------------
+SignalMux [Width=3] | dir=right flip=off
+   T1  = (+20, ?)   x:low(1 forced) y:none  adj=1
+        三相逆变PR控制.plecs Mux15.T1 src(1pt)
+   T2  = (?, -10)   x:none y:high(2 pins)  adj=2
+        三相逆变PR控制.plecs Mux15.T2<-Sum dst pin_oy
+        三相逆变PR控制.plecs Mux16.T2<-Va_target1 dst pin_oy
+   T4  = (?, +10)   x:none y:high(2 pins)  adj=2
+        三相逆变PR控制.plecs Mux15.T4<-Sum1 dst pin_oy
+        三相逆变PR控制.plecs Mux16.T4<-Vc_target3 dst pin_oy
+------------------------------------------------------------------------------------------
+SignalSelector | dir=right flip=off
+   T1  = (?, +0)   x:none y:low(1 forced)  adj=1
+        单相有源电力滤波装置6.plecs Selector1.T1<-Single-Phase PLL dst(1pt)
+   T2  = (+35, ?)   x:low(1 forced) y:none  adj=1
+        单相有源电力滤波装置6.plecs Selector1.T2 src(1pt)
+------------------------------------------------------------------------------------------
+SineGenerator | dir=right flip=off
+   T1  = (?, +0)   x:none y:high(5 pins)  adj=7
+        单项逆变PR闭环控制.plecs Sine Wave1.T1 src pin_oy
+        单项逆变PR闭环控制.plecs Sine Wave4.T1 src pin_oy
+        单相有源电力滤波装置6.plecs Sine Wave.T1 src(1pt)
+------------------------------------------------------------------------------------------
+Step | dir=right flip=on
+   T1  = (?, +0)   x:none y:low(1 forced)  adj=1
+        buck_converter_with_voltage_controls.plecs Step.T1 src(1pt)
+------------------------------------------------------------------------------------------
+Subsystem [Frame=[-20,-20;20,20]] | dir=down flip=on
+   T1  = (-45, ?)   x:low(1 forced) y:none  adj=1
+        buck_converter_with_voltage_controls.plecs PWM\nGeneration.T1 src(1pt)
+------------------------------------------------------------------------------------------
+Sum [IconShape=1,Inputs=+-] | dir=up flip=off
+   T2  = (?, -5)   x:none y:high(4 pins)  adj=4
+        单相整流器.plecs Subtract1.T2<-Probe2 dst pin_oy
+        单项逆变PR闭环控制.plecs Subtract.T2<-From4 dst pin_oy
+   T3  = (?, +5)   x:none y:high(3 pins)  adj=3
+        单项逆变PR闭环控制.plecs Subtract.T3<-target_AC1 dst pin_oy
+        buck电路闭环控制.plecs Subtract.T3<-From dst pin_oy
+------------------------------------------------------------------------------------------
+Sum [IconShape=1,Inputs=-+] | dir=up flip=off
+   T2  = (?, -5)   x:none y:med(1 pin)  adj=1
+        单相整流器.plecs Subtract.T2<-Probe1 dst pin_oy
+   T3  = (?, +5)   x:none y:med(1 pin)  adj=1
+        单相整流器.plecs Subtract.T3<-Constant dst pin_oy
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=+++] | dir=up flip=off
+   T2  = (+0, ?)   x:low(1 forced) y:none  adj=1
+        单相有源电力滤波装置6.plecs Sum5.T2<-Discrete PID\nController dst(1pt)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=++|] | dir=up flip=off
+   T1  = (?, +0)   x:none y:med(1 pin)  adj=1
+        三相逆变PR控制.plecs Sum.T1 src pin_oy
+   T2  = (+0, ?)   x:med(1 pin) y:none  adj=1
+        三相逆变PR控制.plecs Sum.T2<-br pin_ox
+   T3  = (-55, ?)   x:low(1 forced) y:none  adj=1
+        三相逆变PR控制.plecs Sum.T3<-br(node)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=+|+] | dir=up flip=off
+   T2  = (+0, ?)   x:high(2 pins) y:none  adj=3
+        buck_converter_with_voltage_controls.plecs/Voltage Controller Sum1.T2<-br pin_ox
+        buck_converter_with_voltage_controls.plecs/Voltage Controller Sum1.T2<-br pin_ox
+        单相有源电力滤波装置6.plecs Sum4.T2<-Product8 dst(1pt)
+   T3  = (+0, ?)   x:med(3 forced) y:none  adj=3
+        单相有源电力滤波装置6.plecs Sum4.T3<-Product9 dst(1pt)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=|++] | dir=up flip=off
+   T1  = (?, +0)   x:none y:med(1 pin)  adj=1
+        三相逆变PR控制.plecs Sum1.T1 src pin_oy
+   T3  = (+0, ?)   x:med(1 pin) y:none  adj=1
+        三相逆变PR控制.plecs Sum1.T3<-br pin_ox
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=|+-] | dir=up flip=off
+   T1  = (+35, ?)   x:low(1 forced) y:none  adj=1
+        单相有源电力滤波装置6.plecs Sum1.T1 src(1pt)
+   T2  = (-35, ?)   x:low(1 forced) y:none  adj=1
+        单相有源电力滤波装置6.plecs Sum1.T2<-br(node)
+   T3  = (+0, ?)   x:med(2 forced) y:none  adj=2
+        buck_converter_with_voltage_controls.plecs/Voltage Controller Sum.T3<-vo_sen dst(1pt)
+------------------------------------------------------------------------------------------
+Sum [IconShape=2,Inputs=|-+] | dir=up flip=off
+   T1  = (+55, ?)   x:low(1 forced) y:none  adj=1
+        单相有源电力滤波装置6.plecs Sum3.T1 src(1pt)
+------------------------------------------------------------------------------------------
+Switch | dir=down flip=off
+   T1  = (+0, ?)   x:med(1 pin) y:none  adj=3
+        单相有源电力滤波装置6.plecs KC.T1 src pin_ox
+        单相有源电力滤波装置6.plecs KF2.T1<-br(node)
+   T2  = (+0, ?)   x:med(1 pin) y:none  adj=4
+        单相有源电力滤波装置6.plecs KD.T2<-br pin_ox
+        单相有源电力滤波装置6.plecs KC.T2<-br(node)
+------------------------------------------------------------------------------------------
+Switch | dir=left flip=on
+   T1  = (+30, ?)   x:low(1 forced) y:none  adj=1
+        buck_converter_with_voltage_controls.plecs S1.T1 src(1pt)
+   T2  = (-30, ?)   x:low(1 forced) y:none  adj=1
+        buck_converter_with_voltage_controls.plecs S1.T2<-br(node)
+   T3  = (+0, ?)   x:low(1 forced) y:none  adj=1
+        buck_converter_with_voltage_controls.plecs S1.T3<-Step dst(1pt)
+------------------------------------------------------------------------------------------
+Switch | dir=right flip=off
+   T1  = (+25, ?)   x:low(1 forced) y:none  adj=1
+        单相有源电力滤波装置6.plecs KLF.T1<-br(node)
+   T3  = (+0, ?)   x:low(1 forced) y:none  adj=1
+        单相有源电力滤波装置6.plecs KLF.T3<-Constant5 dst(1pt)
+------------------------------------------------------------------------------------------
+TransferFunction [Frame=[-30,-15;30,15]] | dir=right flip=off
+   T2  = (+50, ?)   x:low(1 forced) y:none  adj=1
+        buck_converter_with_voltage_controls.plecs/Voltage Controller Cotinuous\nTransfer Fcn.T2 src(1pt)
+------------------------------------------------------------------------------------------
+TriangleGenerator | dir=right flip=off
+   T1  = (?, +0)   x:none y:high(8 pins)  adj=9
+        单相整流器.plecs Triangular Wave.T1 src pin_oy
+        单相有源电力滤波装置6.plecs Triangular Wave2.T1 src pin_oy
+        三相逆变PR控制.plecs Triangular Wave.T1 src(1pt)
+------------------------------------------------------------------------------------------
+Voltmeter | dir=up flip=off
+   T1  = (+0, -20)   x:high(11 pins) y:med(1 pin)  adj=16
+        单相整流器.plecs Vm1.T1<-br pin_ox
+        单相整流器.plecs Vm2.T1<-br pin_ox
+        boost电路闭环控制.plecs Vm2.T1<-br(node)
+   T2  = (+0, +20)   x:high(12 pins) y:med(2 forced)  adj=16
+        单相整流器.plecs Vm2.T2<-br pin_ox
+        单相整流器.plecs Vm1.T2<-br pin_ox
+        三相逆变PR控制.plecs Vm5.T2<-br(node)
+   T3  = (+15, +0)   x:med(4 forced) y:high(4 pins)  adj=13
+        单相有源电力滤波装置6.plecs Vm2.T3 src pin_oy
+        三相逆变PR控制.plecs Vm4.T3 src pin_oy
+        单相整流器.plecs Vm2.T3 src(1pt)
+------------------------------------------------------------------------------------------

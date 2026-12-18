@@ -1,0 +1,12746 @@
+{
+ "ACVoltageSource||T1": {
+  "u": -0.0,
+  "v": -20.0,
+  "npin_u": 3,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 15,
+  "unexpl": 0
+ },
+ "ACVoltageSource||T2": {
+  "u": -0.0,
+  "v": null,
+  "npin_u": 11,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   25.0,
+   6,
+   18
+  ],
+  "n": 18,
+  "unexpl": 0
+ },
+ "Abs||T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 15,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   35.0,
+   9,
+   24
+  ],
+  "n": 29,
+  "unexpl": 0
+ },
+ "Abs||T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 8,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -25.0,
+   5,
+   22
+  ],
+  "n": 22,
+  "unexpl": 0
+ },
+ "AmbientTemperature||T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 25,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -20.0,
+   1,
+   25
+  ],
+  "n": 25,
+  "unexpl": 0
+ },
+ "Ammeter||T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 3,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -20.0,
+   4,
+   64
+  ],
+  "n": 72,
+  "unexpl": 0
+ },
+ "Ammeter||T2": {
+  "u": -0.0,
+  "v": 20.0,
+  "npin_u": 6,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 90,
+  "unexpl": 0
+ },
+ "Ammeter||T3": {
+  "u": 15.0,
+  "v": 0.0,
+  "npin_u": 2,
+  "npin_v": 21,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 109,
+  "unexpl": 0
+ },
+ "AngleSensor||T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 9,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -30.0,
+   5,
+   17
+  ],
+  "vbound": null,
+  "n": 17,
+  "unexpl": 0
+ },
+ "AngleSensor||T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 6,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -25.0,
+   10,
+   12
+  ],
+  "n": 12,
+  "unexpl": 0
+ },
+ "Breaker||T1": {
+  "u": -0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -20.0,
+   1,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "Breaker||T3": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 2,
+  "ubound": [
+   25.0,
+   1,
+   2
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "CScript||T1": {
+  "u": -50.0,
+  "v": -5.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 3,
+  "unexpl": 1
+ },
+ "CScript||T2": {
+  "u": 55.0,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 7,
+  "unexpl": 4
+ },
+ "Capacitor||T1": {
+  "u": -0.0,
+  "v": null,
+  "npin_u": 22,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -10.0,
+   1,
+   129
+  ],
+  "n": 149,
+  "unexpl": 0
+ },
+ "Capacitor||T2": {
+  "u": -0.0,
+  "v": null,
+  "npin_u": 21,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   10.0,
+   1,
+   135
+  ],
+  "n": 154,
+  "unexpl": 0
+ },
+ "Clock||T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -35.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "CombinatorialLogic||T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -25.0,
+   2,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "Comparator||T1": {
+  "u": -5.0,
+  "v": null,
+  "npin_u": 9,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   35.0,
+   6,
+   11
+  ],
+  "n": 12,
+  "unexpl": 0
+ },
+ "Comparator||T2": {
+  "u": 5.0,
+  "v": null,
+  "npin_u": 17,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   35.0,
+   6,
+   17
+  ],
+  "n": 17,
+  "unexpl": 0
+ },
+ "Comparator||T3": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 14,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -30.0,
+   7,
+   14
+  ],
+  "n": 14,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-10,-20;10,20]|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-10,-20;10,20]|T2": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": [
+   -75.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-15,-15;15,15]|T1": {
+  "u": -10.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -25.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-15,-15;15,15]|T2": {
+  "u": -10.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   25.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-15,-15;15,15]|T3": {
+  "u": 10.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -25.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-15,-15;15,15]|T4": {
+  "u": 10.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   25.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-20,-10;20,10]|T1": {
+  "u": 0.0,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 7,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-20,-15;20,15]|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   50.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-20,-20;20,20]|T2": {
+  "u": 40.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   0.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-20,-20;20,20]|T3": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 6,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -50.0,
+   5,
+   6
+  ],
+  "vbound": null,
+  "n": 6,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-20,-20;20,20]|T4": {
+  "u": null,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 6,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -40.0,
+   5,
+   6
+  ],
+  "vbound": null,
+  "n": 6,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-25,-10;25,10]|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": [
+   65.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-25,-20;25,20]|T1": {
+  "u": -40.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -15.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-25,-20;25,20]|T2": {
+  "u": -40.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   15.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-25,-20;25,20]|T3": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": [
+   70.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-25,-25;25,25]|T3": {
+  "u": null,
+  "v": 15.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -65.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-25,-35;25,35]|T3": {
+  "u": 55.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   30.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-25,-95;25,95]|T1": {
+  "u": -55.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -80.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-25,-95;25,95]|T2": {
+  "u": -55.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   80.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-25,-95;25,95]|T3": {
+  "u": 55.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -80.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-25,-95;25,95]|T4": {
+  "u": 55.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   80.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-30,-15;30,15]|T2": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-30,-20;30,20]|T2": {
+  "u": null,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -50.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-30,-20;30,20]|T3": {
+  "u": -50.0,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-30,-30;30,30]|T1": {
+  "u": -20.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 4,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 4,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-30,-30;30,30]|T2": {
+  "u": null,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -65.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-30,-30;30,30]|T3": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -55.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-30,-30;30,30]|T4": {
+  "u": null,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -45.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-30,-30;30,30]|T5": {
+  "u": -0.0,
+  "v": null,
+  "npin_u": 4,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -55.0,
+   2,
+   4
+  ],
+  "n": 4,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-30,-30;30,30]|T6": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 4,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   55.0,
+   2,
+   4
+  ],
+  "n": 4,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-30,-30;30,30]|T7": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 2,
+  "ubound": [
+   70.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-30,-60;30,60]|T1": {
+  "u": -0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 3,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-30,-60;30,60]|T5": {
+  "u": null,
+  "v": -50.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 2,
+  "ubound": [
+   80.0,
+   2,
+   2
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-30,-60;30,60]|T6": {
+  "u": null,
+  "v": 50.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 3,
+  "ubound": [
+   80.0,
+   3,
+   3
+  ],
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-30,-60;30,60]|T7": {
+  "u": 55.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 3,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   0.0,
+   3,
+   3
+  ],
+  "n": 3,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-35,-35;35,35]|T1": {
+  "u": -50.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 4,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   45.0,
+   4,
+   4
+  ],
+  "n": 4,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-35,-35;35,35]|T4": {
+  "u": 50.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 4,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -25.0,
+   4,
+   4
+  ],
+  "n": 4,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-35,-35;35,35]|T5": {
+  "u": 40.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 4,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   10.0,
+   4,
+   4
+  ],
+  "n": 4,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-35,-35;35,35]|T7": {
+  "u": 40.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 4,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   30.0,
+   4,
+   4
+  ],
+  "n": 4,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-35,-55;35,55]|T3": {
+  "u": null,
+  "v": -15.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-35,-55;35,55]|T5": {
+  "u": null,
+  "v": 25.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -55.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-40,-25;40,25]|T2": {
+  "u": null,
+  "v": 15.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-40,-25;40,25]|T3": {
+  "u": -60.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   0.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-40,-35;40,35]|T2": {
+  "u": null,
+  "v": -25.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   55.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-40,-35;40,35]|T4": {
+  "u": null,
+  "v": 25.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   55.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConfigurableSubsystem|Frame=[-50,-35;50,35]|T3": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Constant|Frame=[-10,-10;10,10]|T1": {
+  "u": 0.0,
+  "v": -15.0,
+  "npin_u": 65,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 14,
+  "ubound": null,
+  "vbound": null,
+  "n": 108,
+  "unexpl": 0
+ },
+ "Constant|Frame=[-15,-10;15,10]|T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 10,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -25.0,
+   8,
+   15
+  ],
+  "n": 16,
+  "unexpl": 0
+ },
+ "Constant|Frame=[-20,-10;20,10]|T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 8,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -30.0,
+   6,
+   14
+  ],
+  "n": 14,
+  "unexpl": 0
+ },
+ "Constant|Frame=[-25,-10;25,10]|T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 3,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -35.0,
+   1,
+   5
+  ],
+  "n": 5,
+  "unexpl": 0
+ },
+ "Constant|Frame=[-30,-10;30,10]|T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 3,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -40.0,
+   3,
+   9
+  ],
+  "n": 9,
+  "unexpl": 0
+ },
+ "Constant|Frame=[-35,-10;35,10]|T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -45.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Constant|Frame=[-40,-10;40,10]|T1": {
+  "u": 0.0,
+  "v": -45.0,
+  "npin_u": 5,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 3,
+  "ubound": null,
+  "vbound": null,
+  "n": 8,
+  "unexpl": 0
+ },
+ "Constant|Frame=[-55,-10;55,10]|T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Constant|Frame=[-60,-10;60,10]|T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -70.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConstantRelationalOperator|Frame=[-20,-10;20,10]|T1": {
+  "u": 0.0,
+  "v": 35.0,
+  "npin_u": 29,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 32,
+  "unexpl": 0
+ },
+ "ConstantRelationalOperator|Frame=[-20,-10;20,10]|T2": {
+  "u": -0.0,
+  "v": null,
+  "npin_u": 12,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -30.0,
+   4,
+   14
+  ],
+  "n": 14,
+  "unexpl": 0
+ },
+ "ConstantRelationalOperator|Frame=[-25,-10;25,10]|T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   45.0,
+   1,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "ConstantRelationalOperator|Frame=[-25,-10;25,10]|T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -40.0,
+   1,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "ConstantRelationalOperator|Frame=[-30,-10;30,10]|T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConstantRelationalOperator|Frame=[-30,-10;30,10]|T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -60.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConstantRelationalOperator|Frame=[-55,-10;55,10]|T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -70.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "ConstantTemperatureGnd||T1": {
+  "u": -0.0,
+  "v": -20.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 2,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "ControlledForce||T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 4,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -30.0,
+   4,
+   4
+  ],
+  "vbound": null,
+  "n": 4,
+  "unexpl": 0
+ },
+ "ControlledRotationalSpeed||T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 2,
+  "ubound": [
+   -55.0,
+   1,
+   2
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "ControlledRotationalSpeed||T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -55.0,
+   1,
+   1
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "ControlledTorque||T1": {
+  "u": -40.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 6,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   0.0,
+   6,
+   6
+  ],
+  "n": 6,
+  "unexpl": 0
+ },
+ "ControlledTorque||T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -45.0,
+   7,
+   7
+  ],
+  "n": 11,
+  "unexpl": 0
+ },
+ "ControlledTorque||T3": {
+  "u": 25.0,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 6,
+  "forced_v": 4,
+  "ubound": null,
+  "vbound": null,
+  "n": 10,
+  "unexpl": 0
+ },
+ "CurrentSource||T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 16,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   40.0,
+   10,
+   26
+  ],
+  "n": 28,
+  "unexpl": 0
+ },
+ "CurrentSource||T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 12,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -40.0,
+   6,
+   26
+  ],
+  "n": 28,
+  "unexpl": 0
+ },
+ "CurrentSource||T3": {
+  "u": 25.0,
+  "v": -0.0,
+  "npin_u": 0,
+  "npin_v": 4,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 11,
+  "unexpl": 0
+ },
+ "DCVoltageSource||T1": {
+  "u": -0.0,
+  "v": -20.0,
+  "npin_u": 21,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 62,
+  "unexpl": 0
+ },
+ "DCVoltageSource||T2": {
+  "u": -0.0,
+  "v": 20.0,
+  "npin_u": 42,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 66,
+  "unexpl": 0
+ },
+ "Delay||T1": {
+  "u": -0.0,
+  "v": 30.0,
+  "npin_u": 3,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 19,
+  "unexpl": 0
+ },
+ "Delay||T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 3,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -25.0,
+   4,
+   32
+  ],
+  "n": 32,
+  "unexpl": 0
+ },
+ "Diode||T1": {
+  "u": -0.0,
+  "v": -15.0,
+  "npin_u": 105,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 6,
+  "ubound": null,
+  "vbound": null,
+  "n": 241,
+  "unexpl": 0
+ },
+ "Diode||T2": {
+  "u": -0.0,
+  "v": 15.0,
+  "npin_u": 102,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 6,
+  "ubound": null,
+  "vbound": null,
+  "n": 239,
+  "unexpl": 0
+ },
+ "DiscreteTransferFunction|Frame=[-30,-15;30,15]|T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 7,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -45.0,
+   1,
+   7
+  ],
+  "n": 7,
+  "unexpl": 0
+ },
+ "Display|Frame=[-11,-11;11,11]|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -30.0,
+   2,
+   2
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Display|Frame=[-21,-11;21,11]|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 5,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -60.0,
+   4,
+   5
+  ],
+  "vbound": null,
+  "n": 5,
+  "unexpl": 0
+ },
+ "Display|Frame=[-26,-11;26,11]|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -60.0,
+   2,
+   2
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Display|Frame=[-31,-11;31,11]|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -50.0,
+   5,
+   12
+  ],
+  "vbound": null,
+  "n": 14,
+  "unexpl": 0
+ },
+ "Display|Frame=[-31,-31;31,31]|T1": {
+  "u": -55.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   0.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Display|Frame=[-36,-11;36,11]|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -55.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "EdgeDetection||T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   35.0,
+   3,
+   4
+  ],
+  "n": 4,
+  "unexpl": 0
+ },
+ "EdgeDetection||T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 3,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -30.0,
+   1,
+   4
+  ],
+  "n": 4,
+  "unexpl": 0
+ },
+ "ForceSensor||T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 4,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -30.0,
+   2,
+   4
+  ],
+  "vbound": null,
+  "n": 4,
+  "unexpl": 0
+ },
+ "ForceSensor||T2": {
+  "u": -0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -45.0,
+   2,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "From||T1": {
+  "u": 0.0,
+  "v": -9.0,
+  "npin_u": 70,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 2,
+  "ubound": null,
+  "vbound": null,
+  "n": 144,
+  "unexpl": 0
+ },
+ "FsmBlock|Frame=[-35,-15;35,15]|T2": {
+  "u": null,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   55.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 1
+ },
+ "FsmBlock|Frame=[-35,-15;35,15]|T3": {
+  "u": null,
+  "v": -5.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -75.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "FsmBlock|Frame=[-35,-15;35,15]|T4": {
+  "u": null,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -75.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "FsmBlock|Frame=[-60,-30;60,30]|T2": {
+  "u": null,
+  "v": -20.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "FsmBlock|Frame=[-60,-30;60,30]|T3": {
+  "u": null,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "FsmBlock|Frame=[-60,-30;60,30]|T4": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "FsmBlock|Frame=[-60,-30;60,30]|T5": {
+  "u": null,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "FsmBlock|Frame=[-60,-30;60,30]|T6": {
+  "u": null,
+  "v": 20.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "FsmBlock|Frame=[-65,-35;65,35]|T1": {
+  "u": null,
+  "v": -25.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   80.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "FsmBlock|Frame=[-65,-35;65,35]|T2": {
+  "u": null,
+  "v": -15.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "FsmBlock|Frame=[-65,-35;65,35]|T3": {
+  "u": null,
+  "v": -5.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "FsmBlock|Frame=[-65,-35;65,35]|T4": {
+  "u": null,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "FsmBlock|Frame=[-65,-35;65,35]|T5": {
+  "u": null,
+  "v": 15.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "FsmBlock|Frame=[-65,-35;65,35]|T6": {
+  "u": null,
+  "v": 25.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   80.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Function|Frame=[-20,-10;20,10]|T1": {
+  "u": 0.0,
+  "v": 35.0,
+  "npin_u": 61,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 141,
+  "unexpl": 0
+ },
+ "Function|Frame=[-20,-10;20,10]|T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 62,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -30.0,
+   27,
+   73
+  ],
+  "n": 82,
+  "unexpl": 0
+ },
+ "Function|Frame=[-25,-10;25,10]|T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Function|Frame=[-30,-10;30,10]|T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   55.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Function|Frame=[-35,-10;35,10]|T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   55.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Function|Frame=[-35,-10;35,10]|T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -50.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Function|Frame=[-40,-10;40,10]|T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 3,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -70.0,
+   1,
+   1
+  ],
+  "n": 3,
+  "unexpl": 0
+ },
+ "Function|Frame=[-70,-10;70,10]|T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Gain||T1": {
+  "u": 0.0,
+  "v": 30.0,
+  "npin_u": 147,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 10,
+  "ubound": null,
+  "vbound": null,
+  "n": 243,
+  "unexpl": 0
+ },
+ "Gain||T2": {
+  "u": 0.0,
+  "v": -20.0,
+  "npin_u": 56,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 217,
+  "unexpl": 0
+ },
+ "Gear||T1": {
+  "u": -40.0,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 2,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "Gear||T2": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 3,
+  "ubound": [
+   35.0,
+   1,
+   3
+  ],
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "Goto||T1": {
+  "u": 0.0,
+  "v": 20.0,
+  "npin_u": 60,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 177,
+  "unexpl": 0
+ },
+ "Ground||T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 21,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -15.0,
+   9,
+   21
+  ],
+  "n": 21,
+  "unexpl": 0
+ },
+ "HeatSink|Frame=[-102,-97;102,97]|T1": {
+  "u": null,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 1
+ },
+ "HeatSink|Frame=[-107,-107;107,107]|T1": {
+  "u": null,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 1
+ },
+ "HeatSink|Frame=[-12,-22;12,22]|T1": {
+  "u": 10.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -40.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "HeatSink|Frame=[-22,-22;22,22]|T1": {
+  "u": 10.0,
+  "v": 35.0,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 2,
+  "ubound": null,
+  "vbound": null,
+  "n": 6,
+  "unexpl": 1
+ },
+ "HeatSink|Frame=[-37,-32;37,32]|T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 24,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -60.0,
+   24,
+   24
+  ],
+  "n": 24,
+  "unexpl": 0
+ },
+ "HeatSink|Frame=[-37,-37;37,37]|T1": {
+  "u": null,
+  "v": -15.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": [
+   65.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "HeatSink|Frame=[-37,-52;37,52]|T1": {
+  "u": null,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 2
+ },
+ "HeatSink|Frame=[-82,-87;82,87]|T1": {
+  "u": null,
+  "v": -40.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "HeatSink|Frame=[-92,-102;92,102]|T1": {
+  "u": null,
+  "v": -60.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "HitCrossing||T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 4,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -25.0,
+   4,
+   4
+  ],
+  "n": 4,
+  "unexpl": 0
+ },
+ "Igbt||T1": {
+  "u": 0.0,
+  "v": -20.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 52,
+  "forced_v": 4,
+  "ubound": null,
+  "vbound": null,
+  "n": 56,
+  "unexpl": 0
+ },
+ "Igbt||T2": {
+  "u": 0.0,
+  "v": 20.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 51,
+  "forced_v": 4,
+  "ubound": null,
+  "vbound": null,
+  "n": 55,
+  "unexpl": 0
+ },
+ "Igbt||T3": {
+  "u": -35.0,
+  "v": 0.0,
+  "npin_u": 1,
+  "npin_v": 14,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 27,
+  "unexpl": 0
+ },
+ "IgbtWithDiode||T1": {
+  "u": 0.0,
+  "v": -20.0,
+  "npin_u": 11,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 4,
+  "ubound": null,
+  "vbound": null,
+  "n": 75,
+  "unexpl": 0
+ },
+ "IgbtWithDiode||T2": {
+  "u": 0.0,
+  "v": 20.0,
+  "npin_u": 12,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 4,
+  "ubound": null,
+  "vbound": null,
+  "n": 75,
+  "unexpl": 0
+ },
+ "IgbtWithDiode||T3": {
+  "u": -35.0,
+  "v": 0.0,
+  "npin_u": 6,
+  "npin_v": 14,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 25,
+  "unexpl": 0
+ },
+ "Inductor||T1": {
+  "u": -0.0,
+  "v": null,
+  "npin_u": 17,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -20.0,
+   3,
+   94
+  ],
+  "n": 108,
+  "unexpl": 0
+ },
+ "Inductor||T2": {
+  "u": -0.0,
+  "v": null,
+  "npin_u": 16,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   20.0,
+   3,
+   80
+  ],
+  "n": 102,
+  "unexpl": 0
+ },
+ "Inertia||T1": {
+  "u": -45.0,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 3,
+  "forced_v": 12,
+  "ubound": null,
+  "vbound": null,
+  "n": 15,
+  "unexpl": 0
+ },
+ "Inertia||T2": {
+  "u": 50.0,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 6,
+  "forced_v": 7,
+  "ubound": null,
+  "vbound": null,
+  "n": 13,
+  "unexpl": 0
+ },
+ "Input||T1": {
+  "u": 0.0,
+  "v": -20.0,
+  "npin_u": 177,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 419,
+  "unexpl": 0
+ },
+ "Integrator||T1": {
+  "u": 0.0,
+  "v": 40.0,
+  "npin_u": 5,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 6,
+  "unexpl": 0
+ },
+ "Integrator||T2": {
+  "u": 0.0,
+  "v": -20.0,
+  "npin_u": 6,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 37,
+  "unexpl": 0
+ },
+ "Integrator||T3": {
+  "u": 5.0,
+  "v": null,
+  "npin_u": 3,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   40.0,
+   1,
+   3
+  ],
+  "n": 3,
+  "unexpl": 0
+ },
+ "Integrator||T4": {
+  "u": null,
+  "v": -0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -30.0,
+   2,
+   2
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Label||T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   20.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "LogicalOperator|Operator=1,Inputs=2|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 6,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   35.0,
+   5,
+   11
+  ],
+  "vbound": null,
+  "n": 11,
+  "unexpl": 0
+ },
+ "LogicalOperator|Operator=1,Inputs=2|T2": {
+  "u": null,
+  "v": -5.0,
+  "npin_u": 0,
+  "npin_v": 5,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -35.0,
+   7,
+   12
+  ],
+  "vbound": null,
+  "n": 12,
+  "unexpl": 0
+ },
+ "LogicalOperator|Operator=1,Inputs=2|T3": {
+  "u": null,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 10,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -35.0,
+   9,
+   17
+  ],
+  "vbound": null,
+  "n": 17,
+  "unexpl": 0
+ },
+ "LogicalOperator|Operator=1,Inputs=3|T2": {
+  "u": null,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -55.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "LogicalOperator|Operator=1,Inputs=3|T4": {
+  "u": null,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -40.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "LogicalOperator|Operator=2,Inputs=1|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 4,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   35.0,
+   4,
+   4
+  ],
+  "vbound": null,
+  "n": 4,
+  "unexpl": 0
+ },
+ "LogicalOperator|Operator=2,Inputs=2|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   35.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "LogicalOperator|Operator=2,Inputs=2|T2": {
+  "u": null,
+  "v": -5.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -45.0,
+   2,
+   2
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "LogicalOperator|Operator=2,Inputs=2|T3": {
+  "u": null,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -40.0,
+   1,
+   3
+  ],
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "LogicalOperator|Operator=2,Inputs=3|T2": {
+  "u": null,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -50.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "LogicalOperator|Operator=2,Inputs=3|T4": {
+  "u": null,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -50.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "LogicalOperator|Operator=5,Inputs=2|T2": {
+  "u": null,
+  "v": -5.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -35.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "LogicalOperator|Operator=5,Inputs=2|T3": {
+  "u": null,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -35.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "LogicalOperator|Operator=6,Inputs=1|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 12,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   25.0,
+   2,
+   16
+  ],
+  "vbound": null,
+  "n": 16,
+  "unexpl": 0
+ },
+ "LogicalOperator|Operator=6,Inputs=1|T2": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 18,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -35.0,
+   17,
+   19
+  ],
+  "vbound": null,
+  "n": 19,
+  "unexpl": 0
+ },
+ "LogicalOperator|Operator=6,Inputs=2|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   25.0,
+   5,
+   7
+  ],
+  "vbound": null,
+  "n": 7,
+  "unexpl": 0
+ },
+ "LogicalOperator|Operator=6,Inputs=2|T2": {
+  "u": -30.0,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 11,
+  "forced_u": 3,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 17,
+  "unexpl": 0
+ },
+ "Lookup1D||T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 4,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   40.0,
+   3,
+   5
+  ],
+  "n": 5,
+  "unexpl": 0
+ },
+ "Lookup1D||T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 3,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -35.0,
+   1,
+   3
+  ],
+  "n": 3,
+  "unexpl": 0
+ },
+ "Lookup2D||T1": {
+  "u": -5.0,
+  "v": null,
+  "npin_u": 4,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   40.0,
+   4,
+   4
+  ],
+  "n": 4,
+  "unexpl": 0
+ },
+ "Lookup2D||T2": {
+  "u": 5.0,
+  "v": null,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   45.0,
+   2,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "Lookup3D||T1": {
+  "u": -10.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   40.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Lookup3D||T3": {
+  "u": 10.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   40.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "MagneticInterface||T1": {
+  "u": -10.0,
+  "v": -15.0,
+  "npin_u": 0,
+  "npin_v": 12,
+  "forced_u": 6,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 23,
+  "unexpl": 0
+ },
+ "MagneticInterface||T2": {
+  "u": -10.0,
+  "v": 15.0,
+  "npin_u": 2,
+  "npin_v": 12,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 22,
+  "unexpl": 0
+ },
+ "MagneticInterface||T3": {
+  "u": -0.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -25.0,
+   9,
+   22
+  ],
+  "n": 22,
+  "unexpl": 0
+ },
+ "MagneticInterface||T4": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 4,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   25.0,
+   9,
+   23
+  ],
+  "n": 23,
+  "unexpl": 0
+ },
+ "MagneticPermeance||T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -25.0,
+   3,
+   3
+  ],
+  "n": 3,
+  "unexpl": 0
+ },
+ "MagneticResistance||T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 3,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   80.0,
+   3,
+   3
+  ],
+  "n": 3,
+  "unexpl": 0
+ },
+ "ManualSignalSwitch||T2": {
+  "u": -5.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   35.0,
+   1,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "ManualSignalSwitch||T3": {
+  "u": 5.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   35.0,
+   1,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "ManualSwitch||T2": {
+  "u": -0.0,
+  "v": null,
+  "npin_u": 3,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   40.0,
+   1,
+   2
+  ],
+  "n": 4,
+  "unexpl": 0
+ },
+ "Mass||T1": {
+  "u": -35.0,
+  "v": -0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 4,
+  "forced_v": 2,
+  "ubound": null,
+  "vbound": null,
+  "n": 6,
+  "unexpl": 0
+ },
+ "Mass||T2": {
+  "u": 35.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   0.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Math||T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   25.0,
+   2,
+   10
+  ],
+  "vbound": null,
+  "n": 10,
+  "unexpl": 0
+ },
+ "Math||T2": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -45.0,
+   1,
+   2
+  ],
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "Math||T3": {
+  "u": -30.0,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Memory||T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 3,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   35.0,
+   1,
+   3
+  ],
+  "n": 3,
+  "unexpl": 0
+ },
+ "Memory||T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -65.0,
+   1,
+   1
+  ],
+  "n": 3,
+  "unexpl": 0
+ },
+ "MinMax||T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 19,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   25.0,
+   4,
+   22
+  ],
+  "vbound": null,
+  "n": 22,
+  "unexpl": 0
+ },
+ "MinMax||T2": {
+  "u": -30.0,
+  "v": -5.0,
+  "npin_u": 0,
+  "npin_v": 16,
+  "forced_u": 8,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 27,
+  "unexpl": 2
+ },
+ "MinMax||T3": {
+  "u": -30.0,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 18,
+  "forced_u": 8,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 29,
+  "unexpl": 2
+ },
+ "MinMax||T4": {
+  "u": null,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -50.0,
+   2,
+   2
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "ModelReference|Frame=[-20,-30;20,30]|T5": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -45.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "ModelReference|Frame=[-25,-25;25,25]|T1": {
+  "u": null,
+  "v": -15.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   35.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "ModelReference|Frame=[-25,-25;25,25]|T2": {
+  "u": null,
+  "v": 15.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   35.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Monoflop||T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   40.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Mosfet||T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -20.0,
+   25,
+   42
+  ],
+  "n": 43,
+  "unexpl": 0
+ },
+ "Mosfet||T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 3,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   20.0,
+   25,
+   41
+  ],
+  "n": 42,
+  "unexpl": 0
+ },
+ "Mosfet||T3": {
+  "u": -35.0,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 5,
+  "forced_u": 3,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 11,
+  "unexpl": 0
+ },
+ "MosfetWithDiode||T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 11,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -25.0,
+   1,
+   48
+  ],
+  "n": 61,
+  "unexpl": 0
+ },
+ "MosfetWithDiode||T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 11,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   30.0,
+   4,
+   47
+  ],
+  "n": 58,
+  "unexpl": 0
+ },
+ "MosfetWithDiode||T3": {
+  "u": -35.0,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 11,
+  "forced_u": 7,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 24,
+  "unexpl": 0
+ },
+ "MutInductor||T1": {
+  "u": 10.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -35.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "MutInductor||T2": {
+  "u": 10.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   25.0,
+   1,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "MutInductor||T3": {
+  "u": null,
+  "v": -20.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -40.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "MutInductor||T4": {
+  "u": -10.0,
+  "v": 20.0,
+  "npin_u": 1,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Offset|Frame=[-20,-10;20,10]|T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -30.0,
+   2,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "Output||T1": {
+  "u": 0.0,
+  "v": 30.0,
+  "npin_u": 51,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 3,
+  "ubound": null,
+  "vbound": null,
+  "n": 136,
+  "unexpl": 0
+ },
+ "PeriodicAverage||T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 7,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   25.0,
+   2,
+   12
+  ],
+  "vbound": null,
+  "n": 13,
+  "unexpl": 0
+ },
+ "PeriodicAverage||T2": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -35.0,
+   1,
+   3
+  ],
+  "vbound": null,
+  "n": 5,
+  "unexpl": 0
+ },
+ "PeriodicImpulseAverage||T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   35.0,
+   2,
+   2
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "PeriodicImpulseAverage||T2": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -35.0,
+   2,
+   2
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "PiSectionLine||T1": {
+  "u": -40.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   0.0,
+   2,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "PiSectionLine||T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   60.0,
+   2,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "PiSectionLine||T3": {
+  "u": 40.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   0.0,
+   2,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "PlecsProbe||T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 49,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -30.0,
+   10,
+   58
+  ],
+  "n": 64,
+  "unexpl": 0
+ },
+ "Port||T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 16,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -20.0,
+   1,
+   190
+  ],
+  "n": 257,
+  "unexpl": 0
+ },
+ "PositionSensor||T1": {
+  "u": null,
+  "v": -0.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -25.0,
+   1,
+   2
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Product|IconShape=1,Inputs=*|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   30.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Product|IconShape=1,Inputs=*|T2": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -35.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Product|IconShape=1,Inputs=**|T1": {
+  "u": 25.0,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 8,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 9,
+  "unexpl": 0
+ },
+ "Product|IconShape=1,Inputs=**|T2": {
+  "u": null,
+  "v": -5.0,
+  "npin_u": 0,
+  "npin_v": 5,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -45.0,
+   2,
+   10
+  ],
+  "vbound": null,
+  "n": 13,
+  "unexpl": 0
+ },
+ "Product|IconShape=1,Inputs=**|T3": {
+  "u": -30.0,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 7,
+  "forced_u": 8,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 16,
+  "unexpl": 0
+ },
+ "Product|IconShape=1,Inputs=**/|T2": {
+  "u": null,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -40.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Product|IconShape=1,Inputs=**/|T4": {
+  "u": null,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -40.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Product|IconShape=1,Inputs=*/|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 6,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   25.0,
+   6,
+   10
+  ],
+  "vbound": null,
+  "n": 13,
+  "unexpl": 0
+ },
+ "Product|IconShape=1,Inputs=*/|T2": {
+  "u": null,
+  "v": -5.0,
+  "npin_u": 0,
+  "npin_v": 5,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -35.0,
+   4,
+   5
+  ],
+  "vbound": null,
+  "n": 5,
+  "unexpl": 0
+ },
+ "Product|IconShape=1,Inputs=*/|T3": {
+  "u": -30.0,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 27,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 32,
+  "unexpl": 0
+ },
+ "Product|IconShape=1,Inputs=/*|T1": {
+  "u": 40.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   0.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Product|IconShape=1,Inputs=/*|T2": {
+  "u": null,
+  "v": -5.0,
+  "npin_u": 0,
+  "npin_v": 4,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -40.0,
+   1,
+   8
+  ],
+  "vbound": null,
+  "n": 8,
+  "unexpl": 0
+ },
+ "Product|IconShape=1,Inputs=/*|T3": {
+  "u": null,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -50.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Product|IconShape=1,Inputs=2|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 8,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   20.0,
+   1,
+   31
+  ],
+  "vbound": null,
+  "n": 32,
+  "unexpl": 0
+ },
+ "Product|IconShape=1,Inputs=2|T2": {
+  "u": -30.0,
+  "v": -5.0,
+  "npin_u": 1,
+  "npin_v": 50,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 72,
+  "unexpl": 0
+ },
+ "Product|IconShape=1,Inputs=2|T3": {
+  "u": -30.0,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 54,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 74,
+  "unexpl": 0
+ },
+ "Product|IconShape=1,Inputs=3|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 3,
+  "ubound": [
+   65.0,
+   3,
+   3
+  ],
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "Product|IconShape=1,Inputs=3|T2": {
+  "u": null,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 5,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -40.0,
+   5,
+   5
+  ],
+  "vbound": null,
+  "n": 5,
+  "unexpl": 0
+ },
+ "Product|IconShape=1,Inputs=3|T3": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Product|IconShape=1,Inputs=3|T4": {
+  "u": null,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 5,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -35.0,
+   3,
+   5
+  ],
+  "vbound": null,
+  "n": 5,
+  "unexpl": 0
+ },
+ "Product|IconShape=2,Inputs=**||T1": {
+  "u": 45.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   0.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Product|IconShape=2,Inputs=**||T2": {
+  "u": 0.0,
+  "v": -25.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Product|IconShape=2,Inputs=**||T3": {
+  "u": -30.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   0.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Product|IconShape=2,Inputs=|**|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 3,
+  "ubound": [
+   20.0,
+   1,
+   3
+  ],
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "Product|IconShape=2,Inputs=|**|T2": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 2,
+  "ubound": [
+   -25.0,
+   1,
+   2
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Product|IconShape=2,Inputs=|**|T3": {
+  "u": 0.0,
+  "v": 25.0,
+  "npin_u": 1,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 5,
+  "unexpl": 0
+ },
+ "Product|Inputs=**|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Product|Inputs=**|T2": {
+  "u": null,
+  "v": -5.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -50.0,
+   2,
+   2
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Product|Inputs=**|T3": {
+  "u": -30.0,
+  "v": 5.0,
+  "npin_u": 1,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 4,
+  "unexpl": 0
+ },
+ "Product|Inputs=*/|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   25.0,
+   1,
+   3
+  ],
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "Product|Inputs=*/|T2": {
+  "u": null,
+  "v": -5.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -35.0,
+   1,
+   2
+  ],
+  "vbound": null,
+  "n": 4,
+  "unexpl": 0
+ },
+ "Product|Inputs=*/|T3": {
+  "u": null,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 6,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -35.0,
+   1,
+   4
+  ],
+  "vbound": null,
+  "n": 7,
+  "unexpl": 0
+ },
+ "PulseGenerator||T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 3,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -25.0,
+   2,
+   10
+  ],
+  "n": 12,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-10,-10;10,10]|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   25.0,
+   1,
+   3
+  ],
+  "vbound": null,
+  "n": 4,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-10,-10;10,10]|T2": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -20.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-10,-8;10,8]|T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   35.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-100,-70;100,70]|T4": {
+  "u": null,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 1
+ },
+ "Reference|Frame=[-100,-70;100,70]|T6": {
+  "u": null,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 1
+ },
+ "Reference|Frame=[-15,-15;15,15]|T1": {
+  "u": 35.0,
+  "v": -5.0,
+  "npin_u": 0,
+  "npin_v": 18,
+  "forced_u": 7,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 72,
+  "unexpl": 31
+ },
+ "Reference|Frame=[-15,-15;15,15]|T2": {
+  "u": -35.0,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 4,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 42,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-15,-15;15,15]|T3": {
+  "u": -30.0,
+  "v": 5.0,
+  "npin_u": 2,
+  "npin_v": 51,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 72,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-15,-17;15,0]|T2": {
+  "u": -45.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   0.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-15,-17;15,0]|T3": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   45.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-15,-8;15,8]|T1": {
+  "u": -0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 8,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -25.0,
+   1,
+   8
+  ],
+  "n": 8,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-15,-8;15,8]|T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 7,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   25.0,
+   1,
+   7
+  ],
+  "n": 7,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-20,-20;20,20]|T1": {
+  "u": -40.0,
+  "v": -0.0,
+  "npin_u": 0,
+  "npin_v": 9,
+  "forced_u": 8,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 36,
+  "unexpl": 11
+ },
+ "Reference|Frame=[-20,-20;20,20]|T2": {
+  "u": -60.0,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 10,
+  "forced_u": 6,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 36,
+  "unexpl": 20
+ },
+ "Reference|Frame=[-20,-20;20,20]|T3": {
+  "u": null,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 4,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   35.0,
+   1,
+   5
+  ],
+  "vbound": null,
+  "n": 25,
+  "unexpl": 18
+ },
+ "Reference|Frame=[-20,-20;20,20]|T4": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 4,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   60.0,
+   1,
+   4
+  ],
+  "n": 4,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-20,-50;20,50]|T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -60.0,
+   1,
+   3
+  ],
+  "n": 3,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-20,-50;20,50]|T3": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   60.0,
+   1,
+   3
+  ],
+  "n": 3,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-20,-50;20,50]|T4": {
+  "u": 25.0,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-20,-50;20,50]|T5": {
+  "u": null,
+  "v": 30.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -40.0,
+   3,
+   3
+  ],
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-20,-60;20,60]|T1": {
+  "u": null,
+  "v": -20.0,
+  "npin_u": 0,
+  "npin_v": 6,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -40.0,
+   6,
+   6
+  ],
+  "vbound": null,
+  "n": 6,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-20,-60;20,60]|T4": {
+  "u": 60.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 6,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -40.0,
+   6,
+   6
+  ],
+  "n": 6,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-20,-60;20,60]|T5": {
+  "u": null,
+  "v": 20.0,
+  "npin_u": 0,
+  "npin_v": 6,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -40.0,
+   6,
+   6
+  ],
+  "vbound": null,
+  "n": 6,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-20,-60;20,60]|T6": {
+  "u": 60.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 6,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   40.0,
+   6,
+   6
+  ],
+  "n": 6,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-20,-65;20,65]|T1": {
+  "u": null,
+  "v": -30.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -60.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-20,-65;20,65]|T2": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   60.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-20,-65;20,65]|T3": {
+  "u": null,
+  "v": -50.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 3,
+  "ubound": [
+   -75.0,
+   2,
+   2
+  ],
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-20,-65;20,65]|T4": {
+  "u": null,
+  "v": 30.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -50.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-20,-65;20,65]|T5": {
+  "u": null,
+  "v": 50.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 3,
+  "ubound": [
+   -75.0,
+   2,
+   2
+  ],
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-20,-65;20,65]|T6": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 3,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -80.0,
+   3,
+   3
+  ],
+  "n": 3,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-20,-65;20,65]|T7": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   80.0,
+   1,
+   1
+  ],
+  "n": 3,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-25,-15;25,15]|T1": {
+  "u": -30.0,
+  "v": -10.0,
+  "npin_u": 1,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-25,-15;25,15]|T2": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -55.0,
+   3,
+   3
+  ],
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-25,-15;25,15]|T3": {
+  "u": -30.0,
+  "v": 10.0,
+  "npin_u": 1,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-25,-15;25,15]|T4": {
+  "u": -15.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   45.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-25,-15;25,15]|T5": {
+  "u": null,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-25,-15;25,15]|T6": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-25,-15;25,15]|T7": {
+  "u": null,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-25,-18;25,45]|T3": {
+  "u": null,
+  "v": 30.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -50.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-25,-18;25,45]|T4": {
+  "u": null,
+  "v": 30.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   50.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-25,-18;25,45]|T5": {
+  "u": null,
+  "v": 40.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": [
+   75.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-25,-25;25,25]|T1": {
+  "u": 10.0,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 7,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 8,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-25,-25;25,25]|T2": {
+  "u": 0.0,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 7,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 8,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-25,-25;25,25]|T3": {
+  "u": -10.0,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 6,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 8,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-25,-25;25,25]|T4": {
+  "u": -15.0,
+  "v": 0.0,
+  "npin_u": 3,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 15,
+  "unexpl": 6
+ },
+ "Reference|Frame=[-25,-25;25,25]|T5": {
+  "u": -0.0,
+  "v": -0.0,
+  "npin_u": 7,
+  "npin_v": 4,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 16,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-25,-25;25,25]|T6": {
+  "u": -0.0,
+  "v": -0.0,
+  "npin_u": 6,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 15,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-25,-25;25,35]|T1": {
+  "u": null,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": [
+   -80.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-25,-25;25,35]|T2": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-25,-25;25,35]|T3": {
+  "u": 55.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 3,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   30.0,
+   3,
+   3
+  ],
+  "n": 3,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-25,-25;25,35]|T4": {
+  "u": 60.0,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 5,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 14,
+  "unexpl": 8
+ },
+ "Reference|Frame=[-25,-25;25,35]|T5": {
+  "u": null,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   65.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-25,-25;25,35]|T6": {
+  "u": null,
+  "v": 30.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": [
+   65.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-25,-45;25,45]|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   35.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-25,-45;25,45]|T2": {
+  "u": null,
+  "v": -15.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": [
+   65.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-25,-45;25,45]|T3": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -35.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-30,-30;30,30]|T1": {
+  "u": null,
+  "v": -20.0,
+  "npin_u": 0,
+  "npin_v": 7,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -50.0,
+   1,
+   6
+  ],
+  "vbound": null,
+  "n": 7,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-30,-30;30,30]|T2": {
+  "u": null,
+  "v": 20.0,
+  "npin_u": 0,
+  "npin_v": 8,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -50.0,
+   1,
+   3
+  ],
+  "vbound": null,
+  "n": 8,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-30,-30;30,30]|T3": {
+  "u": -45.0,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 7,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-30,-30;30,30]|T4": {
+  "u": 50.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   0.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-40,-20;40,20]|T1": {
+  "u": -55.0,
+  "v": 0.0,
+  "npin_u": 1,
+  "npin_v": 10,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 13,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-40,-20;40,20]|T2": {
+  "u": 45.0,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 12,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-40,-20;40,20]|T5": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -55.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-40,-25;40,25]|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -65.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-40,-25;40,25]|T2": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   60.0,
+   1,
+   6
+  ],
+  "vbound": null,
+  "n": 8,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-40,-25;40,25]|T6": {
+  "u": -55.0,
+  "v": -15.0,
+  "npin_u": 3,
+  "npin_v": 7,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 11,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-40,-25;40,25]|T7": {
+  "u": -55.0,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 3,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 5,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-60,-60;60,60]|T1": {
+  "u": null,
+  "v": -30.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 3,
+  "ubound": null,
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-60,-60;60,60]|T2": {
+  "u": null,
+  "v": -5.0,
+  "npin_u": 0,
+  "npin_v": 5,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   70.0,
+   1,
+   3
+  ],
+  "vbound": null,
+  "n": 5,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-60,-60;60,60]|T3": {
+  "u": null,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 4,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   70.0,
+   4,
+   6
+  ],
+  "vbound": null,
+  "n": 6,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-60,-60;60,60]|T4": {
+  "u": null,
+  "v": -55.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 6,
+  "ubound": null,
+  "vbound": null,
+  "n": 6,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-60,-60;60,60]|T6": {
+  "u": null,
+  "v": 55.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 6,
+  "ubound": null,
+  "vbound": null,
+  "n": 6,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-60,-60;60,60]|T7": {
+  "u": null,
+  "v": -30.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -5.0,
+   2,
+   3
+  ],
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-60,-60;60,60]|T8": {
+  "u": 5.0,
+  "v": 30.0,
+  "npin_u": 2,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-8,-15;8,15]|T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 14,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -25.0,
+   9,
+   14
+  ],
+  "n": 15,
+  "unexpl": 0
+ },
+ "Reference|Frame=[-8,-15;8,15]|T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 12,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   25.0,
+   9,
+   10
+  ],
+  "n": 12,
+  "unexpl": 0
+ },
+ "RelationalOperator||T1": {
+  "u": -5.0,
+  "v": 30.0,
+  "npin_u": 21,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 46,
+  "unexpl": 0
+ },
+ "RelationalOperator||T2": {
+  "u": 5.0,
+  "v": 30.0,
+  "npin_u": 45,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 3,
+  "ubound": null,
+  "vbound": null,
+  "n": 75,
+  "unexpl": 0
+ },
+ "RelationalOperator||T3": {
+  "u": 0.0,
+  "v": -20.0,
+  "npin_u": 18,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 14,
+  "ubound": null,
+  "vbound": null,
+  "n": 48,
+  "unexpl": 0
+ },
+ "Relay||T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 3,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   30.0,
+   1,
+   3
+  ],
+  "n": 5,
+  "unexpl": 0
+ },
+ "Relay||T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 9,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -25.0,
+   7,
+   15
+  ],
+  "n": 15,
+  "unexpl": 0
+ },
+ "Resistor||T1": {
+  "u": 0.0,
+  "v": -20.0,
+  "npin_u": 35,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 4,
+  "ubound": null,
+  "vbound": null,
+  "n": 161,
+  "unexpl": 0
+ },
+ "Resistor||T2": {
+  "u": 0.0,
+  "v": 20.0,
+  "npin_u": 35,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 4,
+  "ubound": null,
+  "vbound": null,
+  "n": 171,
+  "unexpl": 0
+ },
+ "RotationalBacklash||T1": {
+  "u": -50.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   0.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "RotationalBacklash||T2": {
+  "u": 45.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   0.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "RotationalClutch||T1": {
+  "u": null,
+  "v": -0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": [
+   -75.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "RotationalClutch||T3": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -70.0,
+   1,
+   1
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "RotationalDamper||T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 13,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -25.0,
+   2,
+   24
+  ],
+  "vbound": null,
+  "n": 24,
+  "unexpl": 0
+ },
+ "RotationalDamper||T2": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 13,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   25.0,
+   2,
+   13
+  ],
+  "vbound": null,
+  "n": 13,
+  "unexpl": 0
+ },
+ "RotationalFriction||T1": {
+  "u": -35.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 4,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -0.0,
+   4,
+   4
+  ],
+  "n": 4,
+  "unexpl": 0
+ },
+ "RotationalPort||T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 7,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -40.0,
+   4,
+   7
+  ],
+  "n": 7,
+  "unexpl": 0
+ },
+ "RotationalSpeedSensor||T1": {
+  "u": -20.0,
+  "v": -0.0,
+  "npin_u": 0,
+  "npin_v": 4,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 20,
+  "unexpl": 0
+ },
+ "RotationalSpeedSensor||T2": {
+  "u": -0.0,
+  "v": null,
+  "npin_u": 5,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -25.0,
+   3,
+   9
+  ],
+  "n": 10,
+  "unexpl": 0
+ },
+ "RotationalSpring||T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 13,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -25.0,
+   2,
+   13
+  ],
+  "vbound": null,
+  "n": 13,
+  "unexpl": 0
+ },
+ "RotationalSpring||T2": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 13,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   25.0,
+   2,
+   13
+  ],
+  "vbound": null,
+  "n": 13,
+  "unexpl": 0
+ },
+ "Saturation||T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 9,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   30.0,
+   1,
+   23
+  ],
+  "n": 24,
+  "unexpl": 0
+ },
+ "Saturation||T2": {
+  "u": 0.0,
+  "v": -20.0,
+  "npin_u": 11,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 40,
+  "unexpl": 0
+ },
+ "Scope|Nin=1|T1": {
+  "u": -30.0,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 16,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 33,
+  "unexpl": 0
+ },
+ "Scope|Nin=2|T1": {
+  "u": -30.0,
+  "v": -5.0,
+  "npin_u": 0,
+  "npin_v": 23,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 33,
+  "unexpl": 0
+ },
+ "Scope|Nin=2|T2": {
+  "u": -30.0,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 28,
+  "forced_u": 5,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 39,
+  "unexpl": 0
+ },
+ "Scope|Nin=3|T1": {
+  "u": -30.0,
+  "v": -10.0,
+  "npin_u": 1,
+  "npin_v": 13,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 22,
+  "unexpl": 0
+ },
+ "Scope|Nin=3|T2": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 5,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -45.0,
+   1,
+   4
+  ],
+  "vbound": null,
+  "n": 12,
+  "unexpl": 0
+ },
+ "Scope|Nin=3|T3": {
+  "u": -30.0,
+  "v": 10.0,
+  "npin_u": 1,
+  "npin_v": 21,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 24,
+  "unexpl": 0
+ },
+ "Scope|Nin=4|T1": {
+  "u": -30.0,
+  "v": -15.0,
+  "npin_u": 0,
+  "npin_v": 9,
+  "forced_u": 3,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 19,
+  "unexpl": 0
+ },
+ "Scope|Nin=4|T2": {
+  "u": null,
+  "v": -5.0,
+  "npin_u": 0,
+  "npin_v": 10,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -35.0,
+   3,
+   8
+  ],
+  "vbound": null,
+  "n": 11,
+  "unexpl": 0
+ },
+ "Scope|Nin=4|T3": {
+  "u": null,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 12,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -35.0,
+   2,
+   11
+  ],
+  "vbound": null,
+  "n": 13,
+  "unexpl": 0
+ },
+ "Scope|Nin=4|T4": {
+  "u": -30.0,
+  "v": 15.0,
+  "npin_u": 1,
+  "npin_v": 12,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 16,
+  "unexpl": 0
+ },
+ "Scope|Nin=5|T1": {
+  "u": null,
+  "v": -20.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -35.0,
+   2,
+   3
+  ],
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "Scope|Nin=5|T2": {
+  "u": null,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -55.0,
+   2,
+   3
+  ],
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "Scope|Nin=5|T3": {
+  "u": -45.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   0.0,
+   2,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "Scope|Nin=5|T4": {
+  "u": null,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 4,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -45.0,
+   3,
+   4
+  ],
+  "vbound": null,
+  "n": 4,
+  "unexpl": 0
+ },
+ "Scope|Nin=5|T5": {
+  "u": null,
+  "v": 20.0,
+  "npin_u": 0,
+  "npin_v": 4,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -35.0,
+   3,
+   4
+  ],
+  "vbound": null,
+  "n": 4,
+  "unexpl": 0
+ },
+ "Scope|Nin=6|T1": {
+  "u": null,
+  "v": -25.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -45.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Scope|Nin=6|T5": {
+  "u": null,
+  "v": 15.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -45.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Scope|Nin=6|T6": {
+  "u": null,
+  "v": 25.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -45.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=2|T1": {
+  "u": 0.0,
+  "v": -20.0,
+  "npin_u": 8,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 2,
+  "ubound": null,
+  "vbound": null,
+  "n": 17,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=2|T2": {
+  "u": -5.0,
+  "v": null,
+  "npin_u": 39,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   10.0,
+   19,
+   73
+  ],
+  "n": 80,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=2|T3": {
+  "u": 5.0,
+  "v": 5.0,
+  "npin_u": 43,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 76,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=3|T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 7,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -30.0,
+   1,
+   7
+  ],
+  "n": 7,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=3|T2": {
+  "u": -10.0,
+  "v": 5.0,
+  "npin_u": 7,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 25,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=3|T3": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 8,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   15.0,
+   3,
+   18
+  ],
+  "n": 22,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=3|T4": {
+  "u": 10.0,
+  "v": 5.0,
+  "npin_u": 12,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 27,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=4|T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -25.0,
+   1,
+   3
+  ],
+  "n": 4,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=4|T2": {
+  "u": -15.0,
+  "v": null,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   10.0,
+   1,
+   2
+  ],
+  "n": 4,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=4|T3": {
+  "u": -5.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   15.0,
+   1,
+   2
+  ],
+  "n": 4,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=4|T4": {
+  "u": 5.0,
+  "v": null,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   15.0,
+   1,
+   1
+  ],
+  "n": 4,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=4|T5": {
+  "u": 15.0,
+  "v": null,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   10.0,
+   1,
+   3
+  ],
+  "n": 4,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=6|T2": {
+  "u": -25.0,
+  "v": null,
+  "npin_u": 4,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   20.0,
+   1,
+   6
+  ],
+  "n": 7,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=6|T3": {
+  "u": -15.0,
+  "v": null,
+  "npin_u": 5,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   25.0,
+   1,
+   2
+  ],
+  "n": 7,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=6|T4": {
+  "u": -5.0,
+  "v": null,
+  "npin_u": 3,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 6,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=6|T5": {
+  "u": 5.0,
+  "v": null,
+  "npin_u": 5,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   15.0,
+   1,
+   5
+  ],
+  "n": 7,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=6|T6": {
+  "u": 15.0,
+  "v": null,
+  "npin_u": 5,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   25.0,
+   1,
+   3
+  ],
+  "n": 7,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=6|T7": {
+  "u": 25.0,
+  "v": null,
+  "npin_u": 5,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   15.0,
+   1,
+   2
+  ],
+  "n": 7,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=[1 1 2 1 2]|T2": {
+  "u": -20.0,
+  "v": null,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   30.0,
+   2,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=[1 1 2 1 2]|T4": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   30.0,
+   2,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=[1 1 2 1 2]|T5": {
+  "u": 10.0,
+  "v": null,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   20.0,
+   2,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=[1 1 2 1 2]|T6": {
+  "u": 20.0,
+  "v": null,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   10.0,
+   2,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=[1 1 2]|T4": {
+  "u": 10.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   15.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=[2 1 2 1]|T2": {
+  "u": -15.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   10.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=[2 1 2 1]|T3": {
+  "u": -5.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   15.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=[2 1 2 1]|T5": {
+  "u": 15.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   15.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=[2 1]|T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -40.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=[2 1]|T3": {
+  "u": 5.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   10.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=[2 2 2]|T2": {
+  "u": -10.0,
+  "v": null,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   15.0,
+   2,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=[2 2 2]|T3": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=[2 2 2]|T4": {
+  "u": 10.0,
+  "v": null,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   15.0,
+   1,
+   1
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=[3 1 3 2]|T2": {
+  "u": -15.0,
+  "v": null,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   35.0,
+   2,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=[3 1 3 2]|T5": {
+  "u": 15.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   25.0,
+   2,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=[3 2 3]|T2": {
+  "u": -10.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   40.0,
+   2,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=[3 2 3]|T3": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   30.0,
+   2,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=[3 2 3]|T4": {
+  "u": 10.0,
+  "v": null,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   20.0,
+   2,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=[3 3]|T2": {
+  "u": -5.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   10.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=[3 3]|T3": {
+  "u": 5.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=[4 4]|T3": {
+  "u": 5.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=[5 5]|T3": {
+  "u": 5.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=[6 2 2]|T2": {
+  "u": -10.0,
+  "v": null,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   45.0,
+   2,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=[6 2 2]|T4": {
+  "u": 10.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   15.0,
+   2,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=[num_sm num_sm num_sm num_sm]|T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 3,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -75.0,
+   3,
+   3
+  ],
+  "n": 3,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=[num_sm num_sm num_sm num_sm]|T2": {
+  "u": -15.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 3,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=[num_sm num_sm num_sm num_sm]|T4": {
+  "u": 5.0,
+  "v": null,
+  "npin_u": 3,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   40.0,
+   3,
+   3
+  ],
+  "n": 3,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=[num_sm num_sm num_sm num_sm]|T5": {
+  "u": 15.0,
+  "v": null,
+  "npin_u": 3,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   30.0,
+   3,
+   3
+  ],
+  "n": 3,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=[num_sm num_sm]|T2": {
+  "u": -5.0,
+  "v": null,
+  "npin_u": 9,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   10.0,
+   6,
+   9
+  ],
+  "n": 9,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=[num_sm num_sm]|T3": {
+  "u": 5.0,
+  "v": null,
+  "npin_u": 9,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   10.0,
+   6,
+   9
+  ],
+  "n": 9,
+  "unexpl": 0
+ },
+ "SignalDemux|Width=[phase phase]|T3": {
+  "u": 5.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "SignalMux|Width=2|T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 26,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -10.0,
+   1,
+   44
+  ],
+  "n": 45,
+  "unexpl": 0
+ },
+ "SignalMux|Width=2|T2": {
+  "u": -5.0,
+  "v": 15.0,
+  "npin_u": 100,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 135,
+  "unexpl": 0
+ },
+ "SignalMux|Width=2|T3": {
+  "u": 5.0,
+  "v": 15.0,
+  "npin_u": 82,
+  "npin_v": 4,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 122,
+  "unexpl": 0
+ },
+ "SignalMux|Width=3|T1": {
+  "u": -0.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -10.0,
+   1,
+   3
+  ],
+  "n": 3,
+  "unexpl": 0
+ },
+ "SignalMux|Width=3|T2": {
+  "u": -10.0,
+  "v": 15.0,
+  "npin_u": 11,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 17,
+  "unexpl": 0
+ },
+ "SignalMux|Width=3|T3": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 5,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   25.0,
+   2,
+   4
+  ],
+  "n": 6,
+  "unexpl": 0
+ },
+ "SignalMux|Width=3|T4": {
+  "u": 10.0,
+  "v": 15.0,
+  "npin_u": 15,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 18,
+  "unexpl": 0
+ },
+ "SignalMux|Width=4|T2": {
+  "u": -15.0,
+  "v": 15.0,
+  "npin_u": 1,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 4,
+  "unexpl": 0
+ },
+ "SignalMux|Width=4|T3": {
+  "u": -5.0,
+  "v": null,
+  "npin_u": 4,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   25.0,
+   3,
+   4
+  ],
+  "n": 4,
+  "unexpl": 0
+ },
+ "SignalMux|Width=4|T4": {
+  "u": 5.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   30.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "SignalMux|Width=4|T5": {
+  "u": 15.0,
+  "v": null,
+  "npin_u": 4,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   20.0,
+   1,
+   4
+  ],
+  "n": 4,
+  "unexpl": 0
+ },
+ "SignalMux|Width=6|T2": {
+  "u": -25.0,
+  "v": 15.0,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "SignalMux|Width=6|T3": {
+  "u": -15.0,
+  "v": null,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   20.0,
+   1,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "SignalMux|Width=6|T4": {
+  "u": -5.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   25.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "SignalMux|Width=6|T5": {
+  "u": 5.0,
+  "v": null,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   25.0,
+   1,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "SignalMux|Width=6|T6": {
+  "u": 15.0,
+  "v": null,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   20.0,
+   1,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "SignalMux|Width=6|T7": {
+  "u": 25.0,
+  "v": 15.0,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[1 1 1 3]|T2": {
+  "u": -15.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 5,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 5,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[1 1 1 3]|T3": {
+  "u": -5.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 5,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 5,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[1 1 1 3]|T4": {
+  "u": 5.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 5,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 5,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[1 1 1 3]|T5": {
+  "u": 15.0,
+  "v": null,
+  "npin_u": 5,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   20.0,
+   3,
+   5
+  ],
+  "n": 5,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[1 1 1 6]|T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -60.0,
+   2,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[1 1 1 6]|T2": {
+  "u": -15.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[1 1 1 6]|T3": {
+  "u": -5.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[1 1 1 6]|T4": {
+  "u": 5.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[1 1 1 6]|T5": {
+  "u": 15.0,
+  "v": null,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   20.0,
+   2,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[1 2]|T2": {
+  "u": -5.0,
+  "v": 15.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 6,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[1 2]|T3": {
+  "u": 25.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   15.0,
+   2,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[2 1 1]|T3": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   35.0,
+   2,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[2 1 1]|T4": {
+  "u": 10.0,
+  "v": null,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   25.0,
+   2,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[2 1]|T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -25.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[2 1]|T2": {
+  "u": -5.0,
+  "v": 15.0,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[2 1]|T3": {
+  "u": 5.0,
+  "v": 15.0,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[2 2 2]|T2": {
+  "u": -10.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   35.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[2 2 2]|T4": {
+  "u": 10.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   35.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[2 2]|T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -15.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[2 2]|T2": {
+  "u": -5.0,
+  "v": 15.0,
+  "npin_u": 8,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 3,
+  "ubound": null,
+  "vbound": null,
+  "n": 12,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[2 2]|T3": {
+  "u": 5.0,
+  "v": 15.0,
+  "npin_u": 6,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 3,
+  "ubound": null,
+  "vbound": null,
+  "n": 12,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[2,1,2,2]|T2": {
+  "u": -15.0,
+  "v": null,
+  "npin_u": 8,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   35.0,
+   8,
+   8
+  ],
+  "n": 8,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[2,1,2,2]|T3": {
+  "u": -5.0,
+  "v": null,
+  "npin_u": 8,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   45.0,
+   8,
+   8
+  ],
+  "n": 8,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[2,1,2,2]|T4": {
+  "u": 5.0,
+  "v": null,
+  "npin_u": 8,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   45.0,
+   8,
+   8
+  ],
+  "n": 8,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[2,1,2,2]|T5": {
+  "u": 15.0,
+  "v": null,
+  "npin_u": 8,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   35.0,
+   8,
+   8
+  ],
+  "n": 8,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[3 1 1]|T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -20.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[3 1 1]|T3": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 3,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   25.0,
+   1,
+   3
+  ],
+  "n": 3,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[3 1 1]|T4": {
+  "u": 10.0,
+  "v": 15.0,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[3 1]|T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 5,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -10.0,
+   1,
+   5
+  ],
+  "n": 5,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[3 1]|T2": {
+  "u": -5.0,
+  "v": null,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   40.0,
+   2,
+   5
+  ],
+  "n": 5,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[3 1]|T3": {
+  "u": 5.0,
+  "v": null,
+  "npin_u": 3,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   20.0,
+   1,
+   5
+  ],
+  "n": 5,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[3 3]|T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 3,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -15.0,
+   3,
+   3
+  ],
+  "n": 3,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[3 3]|T2": {
+  "u": -5.0,
+  "v": null,
+  "npin_u": 4,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   20.0,
+   1,
+   9
+  ],
+  "n": 10,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[3 3]|T3": {
+  "u": 5.0,
+  "v": null,
+  "npin_u": 5,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   20.0,
+   4,
+   8
+  ],
+  "n": 9,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[4 4]|T2": {
+  "u": -5.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   25.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[4 4]|T3": {
+  "u": 5.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   25.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[5 5]|T2": {
+  "u": -5.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   25.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[5 5]|T3": {
+  "u": 5.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   25.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[6 1]|T2": {
+  "u": -5.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   20.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[6 1]|T3": {
+  "u": 5.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   20.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[num_module num_module 1]|T2": {
+  "u": -10.0,
+  "v": null,
+  "npin_u": 6,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   25.0,
+   6,
+   6
+  ],
+  "n": 6,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[num_module num_module 1]|T4": {
+  "u": 10.0,
+  "v": null,
+  "npin_u": 6,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   25.0,
+   6,
+   6
+  ],
+  "n": 6,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[num_sm num_sm num_sm num_sm num_sm num_sm]|T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -20.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[num_sm num_sm num_sm num_sm]|T2": {
+  "u": -15.0,
+  "v": null,
+  "npin_u": 3,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   80.0,
+   3,
+   3
+  ],
+  "n": 3,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[num_sm num_sm num_sm num_sm]|T3": {
+  "u": -5.0,
+  "v": null,
+  "npin_u": 3,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   20.0,
+   3,
+   3
+  ],
+  "n": 3,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[num_sm num_sm num_sm num_sm]|T4": {
+  "u": 5.0,
+  "v": null,
+  "npin_u": 3,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   20.0,
+   3,
+   3
+  ],
+  "n": 3,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[num_sm num_sm num_sm num_sm]|T5": {
+  "u": 15.0,
+  "v": null,
+  "npin_u": 3,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   80.0,
+   3,
+   3
+  ],
+  "n": 3,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[num_sm num_sm]|T2": {
+  "u": -5.0,
+  "v": null,
+  "npin_u": 6,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   20.0,
+   6,
+   6
+  ],
+  "n": 6,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[num_sm num_sm]|T3": {
+  "u": 5.0,
+  "v": null,
+  "npin_u": 6,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   20.0,
+   6,
+   6
+  ],
+  "n": 6,
+  "unexpl": 0
+ },
+ "SignalMux|Width=[phase phase]|T2": {
+  "u": -5.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   20.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "SignalSelector||T1": {
+  "u": 0.0,
+  "v": 30.0,
+  "npin_u": 5,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 14,
+  "unexpl": 0
+ },
+ "SignalSelector||T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 12,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -25.0,
+   2,
+   8
+  ],
+  "n": 14,
+  "unexpl": 0
+ },
+ "SignalSwitch||T1": {
+  "u": -0.0,
+  "v": null,
+  "npin_u": 6,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -25.0,
+   2,
+   9
+  ],
+  "n": 9,
+  "unexpl": 0
+ },
+ "SignalSwitch||T2": {
+  "u": -5.0,
+  "v": 30.0,
+  "npin_u": 20,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 26,
+  "unexpl": 0
+ },
+ "SignalSwitch||T3": {
+  "u": 5.0,
+  "v": 30.0,
+  "npin_u": 28,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 5,
+  "ubound": null,
+  "vbound": null,
+  "n": 33,
+  "unexpl": 0
+ },
+ "SignalSwitch||T4": {
+  "u": -30.0,
+  "v": -0.0,
+  "npin_u": 1,
+  "npin_v": 5,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 40,
+  "unexpl": 0
+ },
+ "Signum||T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   35.0,
+   2,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "Signum||T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "SineGenerator||T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 5,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -40.0,
+   4,
+   7
+  ],
+  "n": 7,
+  "unexpl": 0
+ },
+ "SmallSignalPerturbation||T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -35.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "SmallSignalPerturbation||T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   35.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "SmallSignalResponse||T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 4,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   30.0,
+   1,
+   2
+  ],
+  "n": 5,
+  "unexpl": 1
+ },
+ "SmallSignalResponse||T2": {
+  "u": -5.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Step||T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 11,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -25.0,
+   6,
+   32
+  ],
+  "n": 32,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-10,-10;10,10]|T1": {
+  "u": -0.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -45.0,
+   2,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-10,-20;10,20]|T1": {
+  "u": -0.0,
+  "v": null,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -30.0,
+   4,
+   5
+  ],
+  "n": 5,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-10,-20;10,20]|T2": {
+  "u": -0.0,
+  "v": null,
+  "npin_u": 3,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   30.0,
+   4,
+   5
+  ],
+  "n": 5,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-10,-20;10,20]|T3": {
+  "u": -30.0,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 3,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 5,
+  "unexpl": 1
+ },
+ "Subsystem|Frame=[-10,-20;10,20]|T4": {
+  "u": -25.0,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-120,-75;120,75]|T1": {
+  "u": null,
+  "v": -60.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-120,-75;120,75]|T2": {
+  "u": null,
+  "v": 60.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-120,-75;120,75]|T3": {
+  "u": null,
+  "v": -60.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-120,-75;120,75]|T4": {
+  "u": null,
+  "v": 60.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-120,-75;120,75]|T5": {
+  "u": -5.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-140,-60;140,60]|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 2,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-140,-60;140,60]|T2": {
+  "u": 70.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-15,-10;15,10]|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   30.0,
+   1,
+   2
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-15,-10;15,10]|T2": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -35.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-15,-15;15,15]|T1": {
+  "u": -0.0,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 4,
+  "forced_u": 4,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 11,
+  "unexpl": 2
+ },
+ "Subsystem|Frame=[-15,-15;15,15]|T2": {
+  "u": -45.0,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 13,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 16,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-15,-15;15,15]|T3": {
+  "u": 25.0,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 4,
+  "unexpl": 1
+ },
+ "Subsystem|Frame=[-15,-15;15,15]|T4": {
+  "u": null,
+  "v": -5.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -40.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-20,-10;20,10]|T1": {
+  "u": 0.0,
+  "v": 0.0,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 10,
+  "ubound": null,
+  "vbound": null,
+  "n": 14,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-20,-10;20,10]|T2": {
+  "u": -0.0,
+  "v": 0.0,
+  "npin_u": 2,
+  "npin_v": 8,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 13,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-20,-10;20,10]|T3": {
+  "u": -30.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 4,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   0.0,
+   4,
+   4
+  ],
+  "n": 4,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-20,-15;20,15]|T1": {
+  "u": 0.0,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-20,-15;20,15]|T2": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -55.0,
+   2,
+   2
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-20,-15;20,15]|T3": {
+  "u": 0.0,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-20,-20;20,20]|T1": {
+  "u": 0.0,
+  "v": 0.0,
+  "npin_u": 5,
+  "npin_v": 6,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 47,
+  "unexpl": 3
+ },
+ "Subsystem|Frame=[-20,-20;20,20]|T2": {
+  "u": 0.0,
+  "v": 10.0,
+  "npin_u": 6,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 44,
+  "unexpl": 14
+ },
+ "Subsystem|Frame=[-20,-20;20,20]|T3": {
+  "u": 0.0,
+  "v": -10.0,
+  "npin_u": 11,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 59,
+  "unexpl": 2
+ },
+ "Subsystem|Frame=[-20,-20;20,20]|T4": {
+  "u": 0.0,
+  "v": -5.0,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-20,-20;20,20]|T5": {
+  "u": -35.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   0.0,
+   1,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-20,-30;20,30]|T5": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -45.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-25,-10;25,10]|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   35.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-25,-15;25,15]|T1": {
+  "u": -0.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   55.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-25,-15;25,15]|T3": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -40.0,
+   4,
+   5
+  ],
+  "n": 5,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-25,-20;25,20]|T1": {
+  "u": null,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -50.0,
+   2,
+   3
+  ],
+  "vbound": null,
+  "n": 15,
+  "unexpl": 12
+ },
+ "Subsystem|Frame=[-25,-20;25,20]|T2": {
+  "u": 40.0,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 6,
+  "forced_u": 8,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 22,
+  "unexpl": 7
+ },
+ "Subsystem|Frame=[-25,-20;25,20]|T3": {
+  "u": -40.0,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 8,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 21,
+  "unexpl": 10
+ },
+ "Subsystem|Frame=[-25,-20;25,20]|T4": {
+  "u": 45.0,
+  "v": -5.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 3,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 10,
+  "unexpl": 3
+ },
+ "Subsystem|Frame=[-25,-25;25,25]|T1": {
+  "u": null,
+  "v": -15.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   35.0,
+   1,
+   2
+  ],
+  "vbound": null,
+  "n": 4,
+  "unexpl": 2
+ },
+ "Subsystem|Frame=[-25,-25;25,25]|T2": {
+  "u": null,
+  "v": 15.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   35.0,
+   1,
+   3
+  ],
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-25,-25;25,25]|T3": {
+  "u": 10.0,
+  "v": 10.0,
+  "npin_u": 1,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 7,
+  "unexpl": 5
+ },
+ "Subsystem|Frame=[-25,-25;25,25]|T4": {
+  "u": -0.0,
+  "v": null,
+  "npin_u": 5,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -35.0,
+   1,
+   5
+  ],
+  "n": 10,
+  "unexpl": 5
+ },
+ "Subsystem|Frame=[-25,-25;25,25]|T5": {
+  "u": -0.0,
+  "v": null,
+  "npin_u": 9,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   40.0,
+   1,
+   9
+  ],
+  "n": 9,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-25,-25;25,25]|T6": {
+  "u": -0.0,
+  "v": null,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   50.0,
+   1,
+   4
+  ],
+  "n": 5,
+  "unexpl": 1
+ },
+ "Subsystem|Frame=[-25,-25;25,25]|T7": {
+  "u": 60.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   0.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-25,-30;25,30]|T4": {
+  "u": -15.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   45.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-25,-30;25,30]|T8": {
+  "u": null,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": [
+   65.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-25,-30;25,30]|T9": {
+  "u": null,
+  "v": 15.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": [
+   75.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-25,-30;25,30]|T10": {
+  "u": null,
+  "v": 25.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-25,-30;25,30]|T11": {
+  "u": 15.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   45.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-25,-35;25,35]|T1": {
+  "u": 40.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   0.0,
+   2,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-25,-35;25,35]|T2": {
+  "u": null,
+  "v": -15.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -45.0,
+   2,
+   2
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-30,-15;30,15]|T1": {
+  "u": -0.0,
+  "v": -40.0,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-30,-15;30,15]|T2": {
+  "u": -45.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 6,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -0.0,
+   6,
+   6
+  ],
+  "n": 7,
+  "unexpl": 1
+ },
+ "Subsystem|Frame=[-30,-15;30,15]|T3": {
+  "u": 40.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   5.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-30,-15;30,15]|T4": {
+  "u": -10.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -30.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-30,-20;30,20]|T1": {
+  "u": 0.0,
+  "v": -10.0,
+  "npin_u": 2,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 10,
+  "unexpl": 7
+ },
+ "Subsystem|Frame=[-30,-20;30,20]|T2": {
+  "u": -45.0,
+  "v": -10.0,
+  "npin_u": 2,
+  "npin_v": 6,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 13,
+  "unexpl": 3
+ },
+ "Subsystem|Frame=[-30,-20;30,20]|T3": {
+  "u": -0.0,
+  "v": -0.0,
+  "npin_u": 1,
+  "npin_v": 6,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 13,
+  "unexpl": 3
+ },
+ "Subsystem|Frame=[-30,-20;30,20]|T4": {
+  "u": 10.0,
+  "v": 10.0,
+  "npin_u": 1,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 5,
+  "unexpl": 1
+ },
+ "Subsystem|Frame=[-30,-30;30,30]|T1": {
+  "u": -45.0,
+  "v": 0.0,
+  "npin_u": 1,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 16,
+  "unexpl": 8
+ },
+ "Subsystem|Frame=[-30,-30;30,30]|T2": {
+  "u": 10.0,
+  "v": -20.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 3,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 14,
+  "unexpl": 5
+ },
+ "Subsystem|Frame=[-30,-30;30,30]|T3": {
+  "u": -45.0,
+  "v": 20.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 12,
+  "unexpl": 4
+ },
+ "Subsystem|Frame=[-30,-30;30,30]|T4": {
+  "u": -50.0,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 6,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 12,
+  "unexpl": 3
+ },
+ "Subsystem|Frame=[-30,-30;30,30]|T5": {
+  "u": null,
+  "v": 20.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   40.0,
+   1,
+   8
+  ],
+  "vbound": null,
+  "n": 10,
+  "unexpl": 2
+ },
+ "Subsystem|Frame=[-30,-30;30,30]|T6": {
+  "u": null,
+  "v": -20.0,
+  "npin_u": 0,
+  "npin_v": 4,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -45.0,
+   1,
+   3
+  ],
+  "vbound": null,
+  "n": 4,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-30,-30;30,30]|T7": {
+  "u": null,
+  "v": 20.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -45.0,
+   1,
+   2
+  ],
+  "vbound": null,
+  "n": 5,
+  "unexpl": 2
+ },
+ "Subsystem|Frame=[-30,-35;30,35]|T4": {
+  "u": null,
+  "v": 25.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-30,-35;30,35]|T5": {
+  "u": null,
+  "v": -25.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-30,-40;30,40]|T1": {
+  "u": null,
+  "v": -30.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -50.0,
+   1,
+   2
+  ],
+  "vbound": null,
+  "n": 4,
+  "unexpl": 2
+ },
+ "Subsystem|Frame=[-30,-40;30,40]|T2": {
+  "u": -45.0,
+  "v": 30.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 4,
+  "unexpl": 1
+ },
+ "Subsystem|Frame=[-30,-40;30,40]|T3": {
+  "u": -45.0,
+  "v": 30.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 5,
+  "unexpl": 1
+ },
+ "Subsystem|Frame=[-30,-40;30,40]|T4": {
+  "u": 0.0,
+  "v": 15.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 3,
+  "unexpl": 1
+ },
+ "Subsystem|Frame=[-30,-40;30,40]|T5": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -65.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 4,
+  "unexpl": 3
+ },
+ "Subsystem|Frame=[-30,-40;30,40]|T6": {
+  "u": null,
+  "v": -15.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -60.0,
+   1,
+   2
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-30,-60;30,60]|T6": {
+  "u": 40.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   10.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-35,-10;35,10]|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 4,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   55.0,
+   1,
+   2
+  ],
+  "vbound": null,
+  "n": 4,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-35,-10;35,10]|T2": {
+  "u": -55.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   0.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-35,-15;35,15]|T1": {
+  "u": null,
+  "v": -0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   40.0,
+   1,
+   2
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-35,-15;35,15]|T2": {
+  "u": null,
+  "v": -0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   50.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-35,-20;35,20]|T1": {
+  "u": 45.0,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-35,-20;35,20]|T2": {
+  "u": null,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -55.0,
+   2,
+   6
+  ],
+  "vbound": null,
+  "n": 9,
+  "unexpl": 2
+ },
+ "Subsystem|Frame=[-35,-20;35,20]|T3": {
+  "u": 55.0,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 4,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 8,
+  "unexpl": 2
+ },
+ "Subsystem|Frame=[-35,-25;35,25]|T1": {
+  "u": null,
+  "v": -15.0,
+  "npin_u": 0,
+  "npin_v": 8,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -60.0,
+   8,
+   8
+  ],
+  "vbound": null,
+  "n": 8,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-35,-25;35,25]|T2": {
+  "u": null,
+  "v": -5.0,
+  "npin_u": 0,
+  "npin_v": 8,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 8,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-35,-25;35,25]|T3": {
+  "u": null,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 8,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -60.0,
+   7,
+   8
+  ],
+  "vbound": null,
+  "n": 10,
+  "unexpl": 2
+ },
+ "Subsystem|Frame=[-35,-25;35,25]|T4": {
+  "u": -50.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   50.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-35,-30;35,30]|T1": {
+  "u": 55.0,
+  "v": -20.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 7,
+  "unexpl": 5
+ },
+ "Subsystem|Frame=[-35,-30;35,30]|T2": {
+  "u": -55.0,
+  "v": -20.0,
+  "npin_u": 0,
+  "npin_v": 4,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 9,
+  "unexpl": 2
+ },
+ "Subsystem|Frame=[-35,-30;35,30]|T3": {
+  "u": 60.0,
+  "v": 20.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 4,
+  "unexpl": 1
+ },
+ "Subsystem|Frame=[-35,-30;35,30]|T4": {
+  "u": null,
+  "v": 20.0,
+  "npin_u": 0,
+  "npin_v": 4,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -60.0,
+   4,
+   4
+  ],
+  "vbound": null,
+  "n": 7,
+  "unexpl": 3
+ },
+ "Subsystem|Frame=[-35,-30;35,30]|T5": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-35,-30;35,30]|T6": {
+  "u": null,
+  "v": -20.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -55.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-35,-40;35,40]|T1": {
+  "u": null,
+  "v": -0.0,
+  "npin_u": 0,
+  "npin_v": 5,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   50.0,
+   4,
+   5
+  ],
+  "vbound": null,
+  "n": 11,
+  "unexpl": 5
+ },
+ "Subsystem|Frame=[-35,-40;35,40]|T2": {
+  "u": -55.0,
+  "v": 30.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 10,
+  "unexpl": 5
+ },
+ "Subsystem|Frame=[-35,-40;35,40]|T3": {
+  "u": null,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -75.0,
+   2,
+   2
+  ],
+  "vbound": null,
+  "n": 10,
+  "unexpl": 7
+ },
+ "Subsystem|Frame=[-35,-40;35,40]|T4": {
+  "u": -55.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   30.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-35,-40;35,40]|T5": {
+  "u": -50.0,
+  "v": 10.0,
+  "npin_u": 1,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 7,
+  "unexpl": 3
+ },
+ "Subsystem|Frame=[-35,-40;35,40]|T6": {
+  "u": null,
+  "v": 30.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 3,
+  "ubound": [
+   75.0,
+   2,
+   2
+  ],
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-35,-45;35,45]|T2": {
+  "u": null,
+  "v": -15.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -55.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-35,-50;35,50]|T1": {
+  "u": 45.0,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 6,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 8,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-35,-50;35,50]|T2": {
+  "u": -55.0,
+  "v": 40.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 8,
+  "unexpl": 4
+ },
+ "Subsystem|Frame=[-35,-50;35,50]|T3": {
+  "u": null,
+  "v": -20.0,
+  "npin_u": 0,
+  "npin_v": 4,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 7,
+  "unexpl": 3
+ },
+ "Subsystem|Frame=[-35,-50;35,50]|T5": {
+  "u": null,
+  "v": 20.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -65.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 7,
+  "unexpl": 4
+ },
+ "Subsystem|Frame=[-35,-50;35,50]|T6": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -75.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 8,
+  "unexpl": 5
+ },
+ "Subsystem|Frame=[-35,-50;35,50]|T8": {
+  "u": 55.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   0.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-35,-55;35,55]|T2": {
+  "u": null,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-35,-55;35,55]|T5": {
+  "u": null,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-35,-55;35,55]|T6": {
+  "u": null,
+  "v": -35.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-35,-55;35,55]|T7": {
+  "u": null,
+  "v": 35.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-35,-60;35,60]|T1": {
+  "u": 55.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   0.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-35,-60;35,60]|T2": {
+  "u": null,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-35,-60;35,60]|T3": {
+  "u": null,
+  "v": 50.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-35,-60;35,60]|T5": {
+  "u": null,
+  "v": 30.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-35,-60;35,60]|T6": {
+  "u": null,
+  "v": -30.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -65.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-35,-60;35,60]|T7": {
+  "u": null,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-40,-10;40,10]|T2": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -70.0,
+   3,
+   3
+  ],
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-40,-15;40,15]|T1": {
+  "u": -55.0,
+  "v": -5.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 4,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 7,
+  "unexpl": 1
+ },
+ "Subsystem|Frame=[-40,-15;40,15]|T2": {
+  "u": -55.0,
+  "v": -5.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 4,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 5,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-40,-15;40,15]|T3": {
+  "u": null,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 5,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   50.0,
+   4,
+   5
+  ],
+  "vbound": null,
+  "n": 5,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-40,-20;40,20]|T1": {
+  "u": null,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 4,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -65.0,
+   1,
+   3
+  ],
+  "vbound": null,
+  "n": 8,
+  "unexpl": 3
+ },
+ "Subsystem|Frame=[-40,-20;40,20]|T2": {
+  "u": -55.0,
+  "v": 10.0,
+  "npin_u": 2,
+  "npin_v": 9,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 17,
+  "unexpl": 5
+ },
+ "Subsystem|Frame=[-40,-20;40,20]|T3": {
+  "u": 0.0,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 4,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 9,
+  "unexpl": 3
+ },
+ "Subsystem|Frame=[-40,-20;40,20]|T4": {
+  "u": null,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -65.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 1
+ },
+ "Subsystem|Frame=[-40,-20;40,20]|T5": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -40.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-40,-25;40,25]|T1": {
+  "u": 50.0,
+  "v": -5.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-40,-25;40,25]|T2": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-40,-25;40,25]|T3": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   50.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-40,-30;40,30]|T1": {
+  "u": 50.0,
+  "v": -20.0,
+  "npin_u": 0,
+  "npin_v": 4,
+  "forced_u": 3,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 9,
+  "unexpl": 2
+ },
+ "Subsystem|Frame=[-40,-30;40,30]|T2": {
+  "u": null,
+  "v": -20.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -60.0,
+   3,
+   3
+  ],
+  "vbound": null,
+  "n": 5,
+  "unexpl": 2
+ },
+ "Subsystem|Frame=[-40,-30;40,30]|T3": {
+  "u": 60.0,
+  "v": 20.0,
+  "npin_u": 0,
+  "npin_v": 4,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 10,
+  "unexpl": 1
+ },
+ "Subsystem|Frame=[-40,-30;40,30]|T4": {
+  "u": -55.0,
+  "v": 20.0,
+  "npin_u": 2,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 11,
+  "unexpl": 8
+ },
+ "Subsystem|Frame=[-40,-30;40,30]|T5": {
+  "u": null,
+  "v": 20.0,
+  "npin_u": 0,
+  "npin_v": 4,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   50.0,
+   4,
+   4
+  ],
+  "vbound": null,
+  "n": 7,
+  "unexpl": 3
+ },
+ "Subsystem|Frame=[-40,-30;40,30]|T6": {
+  "u": 50.0,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 4,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-40,-40;40,40]|T1": {
+  "u": -60.0,
+  "v": -20.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 12,
+  "unexpl": 8
+ },
+ "Subsystem|Frame=[-40,-40;40,40]|T2": {
+  "u": -60.0,
+  "v": -20.0,
+  "npin_u": 0,
+  "npin_v": 6,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 11,
+  "unexpl": 4
+ },
+ "Subsystem|Frame=[-40,-40;40,40]|T3": {
+  "u": 55.0,
+  "v": 20.0,
+  "npin_u": 0,
+  "npin_v": 4,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 6,
+  "unexpl": 1
+ },
+ "Subsystem|Frame=[-40,-40;40,40]|T4": {
+  "u": null,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 8,
+  "unexpl": 3
+ },
+ "Subsystem|Frame=[-40,-40;40,40]|T5": {
+  "u": null,
+  "v": 30.0,
+  "npin_u": 0,
+  "npin_v": 7,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   50.0,
+   1,
+   4
+  ],
+  "vbound": null,
+  "n": 10,
+  "unexpl": 3
+ },
+ "Subsystem|Frame=[-40,-40;40,40]|T6": {
+  "u": null,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   60.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 4,
+  "unexpl": 3
+ },
+ "Subsystem|Frame=[-40,-40;40,40]|T7": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 6,
+  "unexpl": 1
+ },
+ "Subsystem|Frame=[-40,-40;40,40]|T8": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -60.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-40,-50;40,50]|T1": {
+  "u": 60.0,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-40,-50;40,50]|T2": {
+  "u": null,
+  "v": 15.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 1
+ },
+ "Subsystem|Frame=[-40,-50;40,50]|T4": {
+  "u": null,
+  "v": -35.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-40,-50;40,50]|T5": {
+  "u": null,
+  "v": 35.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   75.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-40,-50;40,50]|T7": {
+  "u": null,
+  "v": -35.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   60.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 1
+ },
+ "Subsystem|Frame=[-40,-50;40,50]|T8": {
+  "u": null,
+  "v": 35.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   60.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-40,-60;40,60]|T1": {
+  "u": -55.0,
+  "v": -20.0,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 2,
+  "ubound": null,
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-40,-60;40,60]|T2": {
+  "u": null,
+  "v": 20.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 2,
+  "ubound": null,
+  "vbound": null,
+  "n": 3,
+  "unexpl": 1
+ },
+ "Subsystem|Frame=[-40,-60;40,60]|T6": {
+  "u": null,
+  "v": 40.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 2,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-40,-60;40,60]|T8": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 2,
+  "ubound": [
+   70.0,
+   2,
+   2
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-40,-80;40,80]|T1": {
+  "u": null,
+  "v": -40.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-40,-80;40,80]|T2": {
+  "u": null,
+  "v": -20.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-40,-80;40,80]|T3": {
+  "u": 60.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   0.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-40,-80;40,80]|T4": {
+  "u": null,
+  "v": 60.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-40,-80;40,80]|T5": {
+  "u": null,
+  "v": 40.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-40,-80;40,80]|T12": {
+  "u": null,
+  "v": -60.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   60.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-45,-20;45,20]|T1": {
+  "u": null,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": [
+   -75.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-45,-20;45,20]|T2": {
+  "u": null,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-45,-20;45,20]|T3": {
+  "u": -60.0,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 7,
+  "unexpl": 2
+ },
+ "Subsystem|Frame=[-45,-20;45,20]|T4": {
+  "u": 55.0,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 5,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 6,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-45,-20;45,20]|T5": {
+  "u": null,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -70.0,
+   2,
+   2
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-45,-25;45,25]|T3": {
+  "u": null,
+  "v": -5.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-45,-25;45,25]|T5": {
+  "u": null,
+  "v": -15.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   65.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-45,-25;45,25]|T6": {
+  "u": null,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -75.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-45,-30;45,30]|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -65.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 4,
+  "unexpl": 3
+ },
+ "Subsystem|Frame=[-45,-30;45,30]|T2": {
+  "u": 60.0,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 3,
+  "unexpl": 1
+ },
+ "Subsystem|Frame=[-45,-30;45,30]|T3": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   70.0,
+   1,
+   5
+  ],
+  "vbound": null,
+  "n": 6,
+  "unexpl": 1
+ },
+ "Subsystem|Frame=[-45,-30;45,30]|T4": {
+  "u": null,
+  "v": 20.0,
+  "npin_u": 0,
+  "npin_v": 6,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -65.0,
+   1,
+   2
+  ],
+  "vbound": null,
+  "n": 7,
+  "unexpl": 1
+ },
+ "Subsystem|Frame=[-45,-30;45,30]|T5": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   60.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-45,-35;45,35]|T1": {
+  "u": null,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   55.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 3,
+  "unexpl": 2
+ },
+ "Subsystem|Frame=[-45,-35;45,35]|T2": {
+  "u": 55.0,
+  "v": 20.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-45,-35;45,35]|T3": {
+  "u": 55.0,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 3,
+  "unexpl": 1
+ },
+ "Subsystem|Frame=[-45,-35;45,35]|T4": {
+  "u": 0.0,
+  "v": -5.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-45,-35;45,35]|T5": {
+  "u": null,
+  "v": -25.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -65.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-45,-65;45,65]|T1": {
+  "u": null,
+  "v": -40.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-45,-65;45,65]|T2": {
+  "u": null,
+  "v": -55.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-45,-65;45,65]|T3": {
+  "u": null,
+  "v": -25.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-45,-65;45,65]|T4": {
+  "u": null,
+  "v": -20.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-45,-65;45,65]|T5": {
+  "u": null,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-45,-65;45,65]|T6": {
+  "u": null,
+  "v": 20.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -65.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-45,-65;45,65]|T7": {
+  "u": null,
+  "v": 40.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   70.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-45,-65;45,65]|T8": {
+  "u": 60.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   55.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-45,-65;45,65]|T9": {
+  "u": null,
+  "v": 25.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   80.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-45,-65;45,65]|T10": {
+  "u": null,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-5,-10;5,10]|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-5,-10;5,10]|T2": {
+  "u": null,
+  "v": -0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-50,-10;50,10]|T2": {
+  "u": null,
+  "v": -0.0,
+  "npin_u": 0,
+  "npin_v": 4,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 4,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-50,-15;50,15]|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-50,-15;50,15]|T2": {
+  "u": null,
+  "v": -5.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -70.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-50,-15;50,15]|T4": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -35.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-50,-20;50,20]|T1": {
+  "u": null,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 4,
+  "unexpl": 2
+ },
+ "Subsystem|Frame=[-50,-20;50,20]|T2": {
+  "u": null,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   80.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 4,
+  "unexpl": 3
+ },
+ "Subsystem|Frame=[-50,-20;50,20]|T3": {
+  "u": null,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -70.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 7,
+  "unexpl": 4
+ },
+ "Subsystem|Frame=[-50,-20;50,20]|T4": {
+  "u": null,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -70.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 5,
+  "unexpl": 2
+ },
+ "Subsystem|Frame=[-50,-20;50,20]|T5": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -55.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-50,-30;50,30]|T3": {
+  "u": null,
+  "v": 15.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-50,-30;50,30]|T4": {
+  "u": null,
+  "v": -15.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -80.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-50,-35;50,35]|T1": {
+  "u": 60.0,
+  "v": 20.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 3,
+  "unexpl": 1
+ },
+ "Subsystem|Frame=[-50,-35;50,35]|T2": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   70.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 3,
+  "unexpl": 1
+ },
+ "Subsystem|Frame=[-50,-35;50,35]|T3": {
+  "u": null,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 1
+ },
+ "Subsystem|Frame=[-50,-35;50,35]|T4": {
+  "u": null,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -80.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-50,-35;50,35]|T5": {
+  "u": null,
+  "v": -20.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -75.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 1
+ },
+ "Subsystem|Frame=[-50,-35;50,35]|T6": {
+  "u": null,
+  "v": -25.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   70.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-50,-35;50,35]|T7": {
+  "u": null,
+  "v": -25.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -70.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 1
+ },
+ "Subsystem|Frame=[-50,-35;50,35]|T9": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -60.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-50,-45;50,45]|T1": {
+  "u": 30.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   70.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-50,-45;50,45]|T2": {
+  "u": null,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 2
+ },
+ "Subsystem|Frame=[-50,-45;50,45]|T3": {
+  "u": -40.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -75.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-50,-45;50,45]|T4": {
+  "u": -0.0,
+  "v": 20.0,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-50,-45;50,45]|T5": {
+  "u": -35.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   70.0,
+   1,
+   1
+  ],
+  "n": 3,
+  "unexpl": 2
+ },
+ "Subsystem|Frame=[-50,-45;50,45]|T6": {
+  "u": null,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 2
+ },
+ "Subsystem|Frame=[-50,-45;50,45]|T7": {
+  "u": 35.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -60.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-50,-45;50,45]|T8": {
+  "u": -10.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   75.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-50,-45;50,45]|T9": {
+  "u": 5.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   75.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-50,-60;50,60]|T6": {
+  "u": null,
+  "v": 30.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-50,-60;50,60]|T7": {
+  "u": null,
+  "v": 45.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-50,-60;50,60]|T8": {
+  "u": null,
+  "v": -45.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -70.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-55,-20;55,20]|T1": {
+  "u": -0.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-55,-20;55,20]|T2": {
+  "u": -5.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-55,-20;55,20]|T3": {
+  "u": 10.0,
+  "v": 10.0,
+  "npin_u": 1,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-55,-20;55,20]|T4": {
+  "u": null,
+  "v": -5.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-55,-30;55,30]|T1": {
+  "u": null,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-60,-25;60,25]|T1": {
+  "u": null,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-60,-25;60,25]|T2": {
+  "u": null,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-60,-25;60,25]|T3": {
+  "u": null,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-60,-30;60,30]|T1": {
+  "u": null,
+  "v": 20.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-60,-30;60,30]|T2": {
+  "u": null,
+  "v": -20.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-60,-30;60,30]|T3": {
+  "u": null,
+  "v": 20.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-60,-30;60,30]|T5": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   55.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-60,-45;60,45]|T8": {
+  "u": -20.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -65.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-60,-60;60,60]|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-65,-25;65,25]|T2": {
+  "u": -15.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-65,-25;65,25]|T4": {
+  "u": 15.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-65,-25;65,25]|T5": {
+  "u": 55.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   10.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-70,-45;70,45]|T1": {
+  "u": null,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 1
+ },
+ "Subsystem|Frame=[-70,-45;70,45]|T2": {
+  "u": null,
+  "v": -20.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-70,-45;70,45]|T5": {
+  "u": null,
+  "v": 30.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-70,-45;70,45]|T6": {
+  "u": null,
+  "v": -30.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": [
+   80.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-70,-45;70,45]|T8": {
+  "u": null,
+  "v": 60.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-80,-35;80,35]|T1": {
+  "u": null,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-80,-35;80,35]|T2": {
+  "u": null,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-80,-35;80,35]|T3": {
+  "u": null,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Subsystem|Frame=[-85,-50;85,50]|T3": {
+  "u": null,
+  "v": -30.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 4,
+  "ubound": null,
+  "vbound": null,
+  "n": 4,
+  "unexpl": 0
+ },
+ "Sum|IconShape=1,Inputs=++|T1": {
+  "u": 20.0,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 5,
+  "unexpl": 0
+ },
+ "Sum|IconShape=1,Inputs=++|T2": {
+  "u": -30.0,
+  "v": -5.0,
+  "npin_u": 0,
+  "npin_v": 5,
+  "forced_u": 7,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 13,
+  "unexpl": 0
+ },
+ "Sum|IconShape=1,Inputs=++|T3": {
+  "u": -30.0,
+  "v": 5.0,
+  "npin_u": 1,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 12,
+  "unexpl": 0
+ },
+ "Sum|IconShape=1,Inputs=+++|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   25.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Sum|IconShape=1,Inputs=+++|T2": {
+  "u": null,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -35.0,
+   1,
+   2
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Sum|IconShape=1,Inputs=+++|T4": {
+  "u": null,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -35.0,
+   1,
+   2
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Sum|IconShape=1,Inputs=++-|T2": {
+  "u": -30.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -70.0,
+   2,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "Sum|IconShape=1,Inputs=++-|T4": {
+  "u": -30.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Sum|IconShape=1,Inputs=+-|T1": {
+  "u": 20.0,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 8,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 14,
+  "unexpl": 0
+ },
+ "Sum|IconShape=1,Inputs=+-|T2": {
+  "u": -30.0,
+  "v": -5.0,
+  "npin_u": 1,
+  "npin_v": 24,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 33,
+  "unexpl": 0
+ },
+ "Sum|IconShape=1,Inputs=+-|T3": {
+  "u": -30.0,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 26,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 32,
+  "unexpl": 0
+ },
+ "Sum|IconShape=1,Inputs=+--+|T2": {
+  "u": null,
+  "v": -15.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -45.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Sum|IconShape=1,Inputs=+--+|T4": {
+  "u": null,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -45.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Sum|IconShape=1,Inputs=+--+|T5": {
+  "u": null,
+  "v": 15.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -35.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Sum|IconShape=1,Inputs=-+|T2": {
+  "u": -30.0,
+  "v": -5.0,
+  "npin_u": 0,
+  "npin_v": 10,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 11,
+  "unexpl": 0
+ },
+ "Sum|IconShape=1,Inputs=-+|T3": {
+  "u": -30.0,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 8,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 12,
+  "unexpl": 0
+ },
+ "Sum|IconShape=1,Inputs=|++|T1": {
+  "u": null,
+  "v": -0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   45.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Sum|IconShape=1,Inputs=|++|T2": {
+  "u": null,
+  "v": -5.0,
+  "npin_u": 0,
+  "npin_v": 6,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -35.0,
+   1,
+   5
+  ],
+  "vbound": null,
+  "n": 6,
+  "unexpl": 0
+ },
+ "Sum|IconShape=1,Inputs=|++|T3": {
+  "u": null,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 7,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -35.0,
+   2,
+   7
+  ],
+  "vbound": null,
+  "n": 7,
+  "unexpl": 0
+ },
+ "Sum|IconShape=1,Inputs=|+-|T1": {
+  "u": 30.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   0.0,
+   2,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "Sum|IconShape=1,Inputs=|+-|T2": {
+  "u": -30.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -55.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Sum|IconShape=1,Inputs=|+-|T3": {
+  "u": null,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 7,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -35.0,
+   6,
+   7
+  ],
+  "vbound": null,
+  "n": 7,
+  "unexpl": 0
+ },
+ "Sum|IconShape=1,Inputs=|-+|T2": {
+  "u": null,
+  "v": -5.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -40.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Sum|IconShape=1,Inputs=|-+|T3": {
+  "u": null,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -40.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=+|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   20.0,
+   2,
+   2
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=+|T2": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -25.0,
+   3,
+   5
+  ],
+  "vbound": null,
+  "n": 5,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=++|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 6,
+  "ubound": null,
+  "vbound": null,
+  "n": 6,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=++|T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 6,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -40.0,
+   6,
+   6
+  ],
+  "n": 6,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=++|T3": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 6,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   40.0,
+   6,
+   6
+  ],
+  "n": 6,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=+++|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 4,
+  "ubound": [
+   70.0,
+   2,
+   2
+  ],
+  "vbound": null,
+  "n": 4,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=+++|T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 20,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -40.0,
+   4,
+   17
+  ],
+  "n": 20,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=+++|T4": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 19,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   40.0,
+   4,
+   4
+  ],
+  "n": 19,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=++||T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   20.0,
+   1,
+   9
+  ],
+  "vbound": null,
+  "n": 9,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=++||T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -30.0,
+   2,
+   6
+  ],
+  "n": 13,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=++||T3": {
+  "u": -40.0,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 6,
+  "forced_v": 5,
+  "ubound": null,
+  "vbound": null,
+  "n": 11,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=+-+|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 2,
+  "ubound": [
+   45.0,
+   1,
+   2
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=+-+|T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 8,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -35.0,
+   2,
+   8
+  ],
+  "n": 8,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=+-+|T3": {
+  "u": -60.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 2,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   0.0,
+   2,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=+-+|T4": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 6,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   45.0,
+   6,
+   6
+  ],
+  "n": 8,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=+-||T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   40.0,
+   8,
+   15
+  ],
+  "vbound": null,
+  "n": 16,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=+-||T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -30.0,
+   1,
+   24
+  ],
+  "n": 25,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=+-||T3": {
+  "u": -35.0,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 14,
+  "forced_v": 5,
+  "ubound": null,
+  "vbound": null,
+  "n": 19,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=+|+|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   30.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 7,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=+|+|T2": {
+  "u": 0.0,
+  "v": -25.0,
+  "npin_u": 5,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 37,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=+|+|T3": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 37,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   30.0,
+   25,
+   37
+  ],
+  "n": 37,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=+|-|T1": {
+  "u": 55.0,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 2,
+  "ubound": null,
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=+|-|T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -30.0,
+   1,
+   3
+  ],
+  "n": 3,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=+|-|T3": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   30.0,
+   1,
+   3
+  ],
+  "n": 3,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=-++|T3": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=-+-|T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 3,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -30.0,
+   3,
+   3
+  ],
+  "n": 3,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=-+-|T4": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 3,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   55.0,
+   2,
+   3
+  ],
+  "n": 3,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=-+||T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   25.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=-+||T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 3,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -30.0,
+   1,
+   10
+  ],
+  "n": 10,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=-|+|T1": {
+  "u": null,
+  "v": -0.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   20.0,
+   2,
+   5
+  ],
+  "vbound": null,
+  "n": 5,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=-|+|T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 5,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -30.0,
+   1,
+   5
+  ],
+  "n": 5,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=-|+|T3": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 5,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   35.0,
+   1,
+   5
+  ],
+  "n": 5,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=|+|T1": {
+  "u": 20.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 3,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   0.0,
+   3,
+   3
+  ],
+  "n": 3,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=|++|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 20,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   20.0,
+   11,
+   22
+  ],
+  "vbound": null,
+  "n": 30,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=|++|T2": {
+  "u": null,
+  "v": -0.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -30.0,
+   3,
+   5
+  ],
+  "vbound": null,
+  "n": 13,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=|++|T3": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 12,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   30.0,
+   13,
+   63
+  ],
+  "n": 73,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=|+-|T1": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 13,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   20.0,
+   3,
+   25
+  ],
+  "vbound": null,
+  "n": 30,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=|+-|T2": {
+  "u": -25.0,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 11,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 30,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=|+-|T3": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 22,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   30.0,
+   6,
+   67
+  ],
+  "n": 96,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=|-+|T1": {
+  "u": null,
+  "v": -0.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   20.0,
+   2,
+   5
+  ],
+  "vbound": null,
+  "n": 5,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=|-+|T2": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -45.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "Sum|IconShape=2,Inputs=|-+|T3": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 6,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   30.0,
+   3,
+   14
+  ],
+  "n": 15,
+  "unexpl": 0
+ },
+ "Switch||T1": {
+  "u": -0.0,
+  "v": null,
+  "npin_u": 5,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -20.0,
+   2,
+   26
+  ],
+  "n": 26,
+  "unexpl": 0
+ },
+ "Switch||T2": {
+  "u": -0.0,
+  "v": 20.0,
+  "npin_u": 5,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 20,
+  "unexpl": 0
+ },
+ "Switch||T3": {
+  "u": 20.0,
+  "v": -0.0,
+  "npin_u": 1,
+  "npin_v": 5,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 19,
+  "unexpl": 0
+ },
+ "SwitchLossCalculator||T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 9,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -50.0,
+   3,
+   9
+  ],
+  "n": 9,
+  "unexpl": 0
+ },
+ "ThermalChain||T1": {
+  "u": -60.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   0.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "ThermalChain||T2": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": [
+   65.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "ThermalResistor||T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -20.0,
+   1,
+   8
+  ],
+  "n": 8,
+  "unexpl": 0
+ },
+ "ThermalResistor||T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 4,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   25.0,
+   3,
+   6
+  ],
+  "n": 6,
+  "unexpl": 0
+ },
+ "ThreePhaseMeter||T1": {
+  "u": -15.0,
+  "v": -10.0,
+  "npin_u": 2,
+  "npin_v": 8,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 15,
+  "unexpl": 0
+ },
+ "ThreePhaseMeter||T2": {
+  "u": -15.0,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 12,
+  "unexpl": 0
+ },
+ "ThreePhaseMeter||T3": {
+  "u": -15.0,
+  "v": 10.0,
+  "npin_u": 2,
+  "npin_v": 8,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 17,
+  "unexpl": 0
+ },
+ "ThreePhaseMeter||T4": {
+  "u": null,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 17,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   20.0,
+   3,
+   19
+  ],
+  "vbound": null,
+  "n": 20,
+  "unexpl": 0
+ },
+ "ThreePhaseMeter||T5": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   35.0,
+   1,
+   5
+  ],
+  "vbound": null,
+  "n": 6,
+  "unexpl": 0
+ },
+ "ThreePhaseMeter||T6": {
+  "u": null,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 17,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   20.0,
+   3,
+   17
+  ],
+  "vbound": null,
+  "n": 20,
+  "unexpl": 0
+ },
+ "ThreePhaseMeter||T7": {
+  "u": -5.0,
+  "v": null,
+  "npin_u": 3,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -30.0,
+   3,
+   22
+  ],
+  "n": 26,
+  "unexpl": 0
+ },
+ "ThreePhaseMeter||T8": {
+  "u": 5.0,
+  "v": null,
+  "npin_u": 3,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -25.0,
+   1,
+   30
+  ],
+  "n": 34,
+  "unexpl": 0
+ },
+ "ThreePhaseMeter||T9": {
+  "u": 0.0,
+  "v": 20.0,
+  "npin_u": 19,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 25,
+  "unexpl": 0
+ },
+ "ThreePhaseVoltageSource||T1": {
+  "u": null,
+  "v": -10.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   25.0,
+   2,
+   2
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "ThreePhaseVoltageSource||T3": {
+  "u": null,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 2,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   25.0,
+   2,
+   2
+  ],
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "ThreePhaseVoltageSource||T4": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 8,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -25.0,
+   4,
+   9
+  ],
+  "vbound": null,
+  "n": 9,
+  "unexpl": 0
+ },
+ "Thyristor||T1": {
+  "u": -0.0,
+  "v": null,
+  "npin_u": 3,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -20.0,
+   3,
+   15
+  ],
+  "n": 17,
+  "unexpl": 0
+ },
+ "Thyristor||T2": {
+  "u": -0.0,
+  "v": null,
+  "npin_u": 3,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   25.0,
+   3,
+   13
+  ],
+  "n": 17,
+  "unexpl": 0
+ },
+ "Thyristor||T3": {
+  "u": 30.0,
+  "v": 10.0,
+  "npin_u": 1,
+  "npin_v": 9,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 17,
+  "unexpl": 0
+ },
+ "TransferFunction|Frame=[-30,-15;30,15]|T1": {
+  "u": -0.0,
+  "v": null,
+  "npin_u": 3,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   55.0,
+   3,
+   3
+  ],
+  "n": 5,
+  "unexpl": 0
+ },
+ "TransferFunction|Frame=[-30,-15;30,15]|T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 6,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -40.0,
+   1,
+   8
+  ],
+  "n": 10,
+  "unexpl": 0
+ },
+ "TransferFunction|Frame=[-35,-15;35,15]|T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -65.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Transformer||T1": {
+  "u": -20.0,
+  "v": -10.0,
+  "npin_u": 2,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 6,
+  "unexpl": 1
+ },
+ "Transformer||T2": {
+  "u": 10.0,
+  "v": -10.0,
+  "npin_u": 2,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 6,
+  "unexpl": 1
+ },
+ "Transformer||T3": {
+  "u": -20.0,
+  "v": 10.0,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 3,
+  "ubound": null,
+  "vbound": null,
+  "n": 6,
+  "unexpl": 1
+ },
+ "Transformer||T4": {
+  "u": 10.0,
+  "v": 10.0,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 3,
+  "ubound": null,
+  "vbound": null,
+  "n": 6,
+  "unexpl": 1
+ },
+ "Transformer||T5": {
+  "u": -20.0,
+  "v": 10.0,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 2,
+  "ubound": null,
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "Transformer||T6": {
+  "u": 10.0,
+  "v": 10.0,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "Transformer||T7": {
+  "u": 20.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   25.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "Transformer||T8": {
+  "u": null,
+  "v": 10.0,
+  "npin_u": 0,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   80.0,
+   1,
+   1
+  ],
+  "vbound": null,
+  "n": 1,
+  "unexpl": 0
+ },
+ "TranslationalFriction||T2": {
+  "u": 25.0,
+  "v": -0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 1,
+  "ubound": null,
+  "vbound": null,
+  "n": 2,
+  "unexpl": 0
+ },
+ "TranslationalHardStop||T1": {
+  "u": -30.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -0.0,
+   1,
+   1
+  ],
+  "n": 1,
+  "unexpl": 0
+ },
+ "TranslationalSpeedSensor||T1": {
+  "u": -25.0,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 1,
+  "forced_v": 4,
+  "ubound": null,
+  "vbound": null,
+  "n": 5,
+  "unexpl": 0
+ },
+ "TranslationalSpeedSensor||T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 4,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 4,
+  "unexpl": 0
+ },
+ "TriangleGenerator||T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 30,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -25.0,
+   15,
+   36
+  ],
+  "n": 37,
+  "unexpl": 0
+ },
+ "Trigonometry||T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   40.0,
+   2,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "Trigonometry||T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 1,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -30.0,
+   1,
+   2
+  ],
+  "n": 2,
+  "unexpl": 0
+ },
+ "VoltageSource||T1": {
+  "u": -0.0,
+  "v": null,
+  "npin_u": 8,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -35.0,
+   2,
+   14
+  ],
+  "n": 16,
+  "unexpl": 0
+ },
+ "VoltageSource||T2": {
+  "u": -0.0,
+  "v": null,
+  "npin_u": 38,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   30.0,
+   6,
+   41
+  ],
+  "n": 47,
+  "unexpl": 0
+ },
+ "VoltageSource||T3": {
+  "u": null,
+  "v": 0.0,
+  "npin_u": 0,
+  "npin_v": 7,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   30.0,
+   8,
+   24
+  ],
+  "vbound": null,
+  "n": 39,
+  "unexpl": 0
+ },
+ "Voltmeter||T1": {
+  "u": 0.0,
+  "v": -20.0,
+  "npin_u": 83,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 189,
+  "unexpl": 0
+ },
+ "Voltmeter||T2": {
+  "u": 0.0,
+  "v": 20.0,
+  "npin_u": 88,
+  "npin_v": 1,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 184,
+  "unexpl": 0
+ },
+ "Voltmeter||T3": {
+  "u": 15.0,
+  "v": 0.0,
+  "npin_u": 1,
+  "npin_v": 60,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 113,
+  "unexpl": 0
+ },
+ "WireMux||T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 6,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -15.0,
+   3,
+   6
+  ],
+  "n": 6,
+  "unexpl": 0
+ },
+ "WireMux||T2": {
+  "u": -10.0,
+  "v": 5.0,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 8,
+  "ubound": null,
+  "vbound": null,
+  "n": 14,
+  "unexpl": 0
+ },
+ "WireMux||T3": {
+  "u": 0.0,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 6,
+  "forced_v": 8,
+  "ubound": null,
+  "vbound": null,
+  "n": 14,
+  "unexpl": 0
+ },
+ "WireMux||T4": {
+  "u": 10.0,
+  "v": 5.0,
+  "npin_u": 2,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 12,
+  "ubound": null,
+  "vbound": null,
+  "n": 14,
+  "unexpl": 0
+ },
+ "WireMux||T5": {
+  "u": null,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 8,
+  "ubound": [
+   5.0,
+   4,
+   8
+  ],
+  "vbound": null,
+  "n": 8,
+  "unexpl": 0
+ },
+ "WireMux||T6": {
+  "u": 10.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 4,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   5.0,
+   4,
+   4
+  ],
+  "n": 4,
+  "unexpl": 0
+ },
+ "WireSelector||T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 0,
+  "npin_v": 0,
+  "forced_u": 3,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "XYPlot|Nin=2|T1": {
+  "u": null,
+  "v": 5.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -35.0,
+   2,
+   3
+  ],
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "XYPlot|Nin=2|T2": {
+  "u": null,
+  "v": -5.0,
+  "npin_u": 0,
+  "npin_v": 3,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": [
+   -35.0,
+   2,
+   3
+  ],
+  "vbound": null,
+  "n": 3,
+  "unexpl": 0
+ },
+ "ZeroOrderHold||T1": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 7,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   35.0,
+   1,
+   10
+  ],
+  "n": 16,
+  "unexpl": 0
+ },
+ "ZeroOrderHold||T2": {
+  "u": 0.0,
+  "v": null,
+  "npin_u": 11,
+  "npin_v": 0,
+  "forced_u": 0,
+  "forced_v": 0,
+  "ubound": null,
+  "vbound": [
+   -25.0,
+   7,
+   28
+  ],
+  "n": 47,
+  "unexpl": 0
+ }
+}
